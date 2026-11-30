@@ -1,18 +1,48 @@
-- title: "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token"
-  url: "https://github.com/google-antigravity/antigravity-cli/issues/1890"
-  date: 2026-11-29
+- title: "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)"
+  url: "https://weights-as-code.pages.dev/"
+  date: 2026-11-30
   source: Hacker News Best
   category: programming
-- title: "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail"
-  url: "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail"
-  date: 2026-11-29
+- title: "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs"
+  url: "https://github.com/QuixiAI/nvdriver"
+  date: 2026-11-30
   source: Hacker News Best
   category: programming
-- title: Attention Kmart shoppers – music played over the store PA
-  url: "https://www.attentionshoppers.net/"
-  date: 2026-11-29
+- title: "Roc version 0.1.0, eight years in the making"
+  url: "https://rtfeldman.com/roc-0.1.0"
+  date: 2026-11-30
   source: Hacker News Best
   category: programming
+- title: People report Claude sabotages any ML-related projects/tasks
+  url: "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/"
+  date: 2026-11-30
+  source: Hacker News Best
+  category: programming
+- title: "Ask HN: Apple suspended my dev account 69 days ago and no human will respond"
+  url: "https://news.ycombinator.com/item?id=50697631"
+  date: 2026-11-30
+  source: Hacker News Best
+  category: programming
+- title: "Cricket, grasshopper and beetle jumps"
+  url: "https://aeon.co/videos/in-slo-mo-grasshopper-leaps-are-a-thing-of-rare-biological-beauty"
+  date: 2026-11-30
+  source: Aeon
+  category: philosophy
+- title: Striving blind and raw
+  url: "https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation"
+  date: 2026-11-30
+  source: Aeon
+  category: philosophy
+- title: "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison"
+  url: "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+  date: 2026-11-29
+  source: Simon Willison
+  category: ai
+- title: sqlite-utils 4.2.2
+  url: "https://simonwillison.net/2026/Nov/29/sqlite-utils/"
+  date: 2026-11-29
+  source: Simon Willison
+  category: ai
 - title: Code-driven AI illustrations are more useful than images from dedicated image models
   url: "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
   date: 2026-11-28
@@ -23,31 +53,16 @@
   date: 2026-11-28
   source: Simon Willison
   category: ai
-- title: PocketBase has moved off GitHub
-  url: "https://github.com/pocketbase/pocketbase/issues/7872"
+- title: datasette-charts 0.5a0
+  url: "https://simonwillison.net/2026/Nov/28/datasette-charts/"
   date: 2026-11-28
-  source: Hacker News Best
-  category: programming
-- title: The importance of understanding what the fuck is going on
-  url: "https://blog.jsbarretto.com/post/understanding"
-  date: 2026-11-28
-  source: Hacker News Best
-  category: programming
+  source: Simon Willison
+  category: ai
 - title: "The Dark Wood of the Golden Birds: Margaret Wise Brown’s Lost Masterpiece about Mortality and the Meaning of Life, Newly Illustrated"
   url: "https://www.themarginalian.org/2026/11/27/dark-wood-margaret-wise-brown-ofra-amit/"
   date: 2026-11-28
   source: The Marginalian
   category: philosophy
-- title: datasette-charts 0.4a0
-  url: "https://simonwillison.net/2026/Nov/27/datasette-charts/"
-  date: 2026-11-27
-  source: Simon Willison
-  category: ai
-- title: datasette-mcp 0.4
-  url: "https://simonwillison.net/2026/Nov/27/datasette-mcp/"
-  date: 2026-11-27
-  source: Simon Willison
-  category: ai
 - title: The energy of thought
   url: "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something"
   date: 2026-11-27
@@ -68,11 +83,6 @@
   date: 2026-11-27
   source: The Marginalian
   category: philosophy
-- title: Quoting Jack Despain Zhou
-  url: "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/"
-  date: 2026-11-26
-  source: Simon Willison
-  category: ai
 - title: "Lina Ghotmeh: archaeology of the future"
   url: "https://aeon.co/videos/a-lebanese-architects-mission-to-build-structures-that-heal"
   date: 2026-11-26
@@ -87,16 +97,6 @@
   url: "https://www.themarginalian.org/2026/11/26/donald-hall-the-third-thing/"
   date: 2026-11-26
   source: The Marginalian
-  category: philosophy
-- title: The passing
-  url: "https://aeon.co/videos/a-veterinarian-helps-cindy-say-goodbye-to-fiona-her-17-year-old-dog"
-  date: 2026-11-25
-  source: Aeon
-  category: philosophy
-- title: "Is mental illness universal?"
-  url: "https://aeon.co/essays/are-mental-illnesses-universal-or-are-they-culturally-specific"
-  date: 2026-11-24
-  source: Aeon
   category: philosophy
 - title: Notes on the discrete Fourier transform (DFT)
   url: "https://eli.thegreenplace.net/2026/notes-on-the-discrete-fourier-transform-dft/"
