@@ -1,28 +1,63 @@
-- title: "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)"
-  url: "https://weights-as-code.pages.dev/"
-  date: 2026-11-30
+- title: Large CSV imports in Datasette (Datasette Advent Day 1)
+  url: "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/"
+  date: 2026-12-01
+  source: Simon Willison
+  category: ai
+- title: ty 1.0
+  url: "https://simonwillison.net/2026/Dec/1/ty/"
+  date: 2026-12-01
+  source: Simon Willison
+  category: ai
+- title: "AT Protocol: The Spaces Public Beta is Now Live"
+  url: "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/"
+  date: 2026-12-01
+  source: Simon Willison
+  category: ai
+- title: Quoting Josh Dunsterville
+  url: "https://simonwillison.net/2026/Dec/1/josh-dunsterville/"
+  date: 2026-12-01
+  source: Simon Willison
+  category: ai
+- title: datasette 1.0a45
+  url: "https://simonwillison.net/2026/Dec/1/datasette/"
+  date: 2026-12-01
+  source: Simon Willison
+  category: ai
+- title: Warren Buffett has died
+  url: "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+  date: 2026-12-01
   source: Hacker News Best
   category: programming
-- title: "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs"
-  url: "https://github.com/QuixiAI/nvdriver"
-  date: 2026-11-30
+- title: "Amazon Ergo: A fast, cost-effective open-weights model"
+  url: "https://www.aboutamazon.com/amazon-ergo"
+  date: 2026-12-01
   source: Hacker News Best
   category: programming
-- title: "Roc version 0.1.0, eight years in the making"
-  url: "https://rtfeldman.com/roc-0.1.0"
-  date: 2026-11-30
+- title: Michael Caine has died
+  url: "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/"
+  date: 2026-12-01
   source: Hacker News Best
   category: programming
-- title: People report Claude sabotages any ML-related projects/tasks
-  url: "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/"
-  date: 2026-11-30
+- title: "Ty 1.0: Fast Python type checker and language server"
+  url: "https://astral.sh/blog/ty-1.0"
+  date: 2026-12-01
   source: Hacker News Best
   category: programming
-- title: "Ask HN: Apple suspended my dev account 69 days ago and no human will respond"
-  url: "https://news.ycombinator.com/item?id=50697631"
-  date: 2026-11-30
+- title: Anthropic suspended us in the busiest week of the year
+  url: "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/"
+  date: 2026-12-01
   source: Hacker News Best
   category: programming
+- title: "What was coding?"
+  url: "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too"
+  date: 2026-12-01
+  source: Aeon
+  category: philosophy
+- title: The Pleasure of Being Left Alone
+  url: "https://www.themarginalian.org/2026/11/30/rose-macaulay-personal-pleasures/"
+  date: 2026-12-01
+  source: The Marginalian
+  category: philosophy
 - title: "Cricket, grasshopper and beetle jumps"
   url: "https://aeon.co/videos/in-slo-mo-grasshopper-leaps-are-a-thing-of-rare-biological-beauty"
   date: 2026-11-30
@@ -33,31 +68,21 @@
   date: 2026-11-30
   source: Aeon
   category: philosophy
-- title: "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison"
-  url: "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
-  date: 2026-11-29
-  source: Simon Willison
-  category: ai
-- title: sqlite-utils 4.2.2
-  url: "https://simonwillison.net/2026/Nov/29/sqlite-utils/"
-  date: 2026-11-29
-  source: Simon Willison
-  category: ai
-- title: Code-driven AI illustrations are more useful than images from dedicated image models
-  url: "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
-  date: 2026-11-28
-  source: Simon Willison
-  category: ai
-- title: datasette-charts-pie 0.1a0
-  url: "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
-  date: 2026-11-28
-  source: Simon Willison
-  category: ai
-- title: datasette-charts 0.5a0
-  url: "https://simonwillison.net/2026/Nov/28/datasette-charts/"
-  date: 2026-11-28
-  source: Simon Willison
-  category: ai
+- title: "Gravity and Other Substances: A Breathtaking Visual Poem about How to Hold Your Happiness and How to Bear Your Dreams"
+  url: "https://www.themarginalian.org/2026/11/30/gravity-and-other-substances/"
+  date: 2026-11-30
+  source: The Marginalian
+  category: philosophy
+- title: "How to See the Light: A Blind Hero of the French Resistance on Contacting the Heart of Life"
+  url: "https://www.themarginalian.org/2026/11/30/and-there-was-light-jacques-lusseyran/"
+  date: 2026-11-30
+  source: The Marginalian
+  category: philosophy
+- title: "Sleep and the Meaning of Life: Fernando Pessoa on the Existential Dimension of the Horizontal Hours"
+  url: "https://www.themarginalian.org/2026/11/30/fernando-pessoa-sleep/"
+  date: 2026-11-30
+  source: The Marginalian
+  category: philosophy
 - title: "The Dark Wood of the Golden Birds: Margaret Wise Brown’s Lost Masterpiece about Mortality and the Meaning of Life, Newly Illustrated"
   url: "https://www.themarginalian.org/2026/11/27/dark-wood-margaret-wise-brown-ofra-amit/"
   date: 2026-11-28
@@ -68,35 +93,10 @@
   date: 2026-11-27
   source: Aeon
   category: philosophy
-- title: "The Pain in You and the God in You: Carl Jung on the Relationship Between Psychological Suffering and Creativity"
-  url: "https://www.themarginalian.org/2026/11/27/carl-jung-neurosis-creativity/"
-  date: 2026-11-27
-  source: The Marginalian
-  category: philosophy
-- title: Nobel-Winning Biochemist Gerty Cori on the Single Most Important Element of a Meaningful Life
-  url: "https://www.themarginalian.org/2026/11/27/gerty-cori-this-i-believe/"
-  date: 2026-11-27
-  source: The Marginalian
-  category: philosophy
-- title: Vladimir Nabokov on What Makes a Good Reader
-  url: "https://www.themarginalian.org/2026/11/26/nabokov-on-what-makes-a-good-reader/"
-  date: 2026-11-27
-  source: The Marginalian
-  category: philosophy
 - title: "Lina Ghotmeh: archaeology of the future"
   url: "https://aeon.co/videos/a-lebanese-architects-mission-to-build-structures-that-heal"
   date: 2026-11-26
   source: Aeon
-  category: philosophy
-- title: The pretendian wars
-  url: "https://aeon.co/essays/falsely-claiming-indigenous-identity-is-a-grave-form-of-theft"
-  date: 2026-11-26
-  source: Aeon
-  category: philosophy
-- title: "The Third Thing: Poet Donald Hall on the Secret to Lasting Love"
-  url: "https://www.themarginalian.org/2026/11/26/donald-hall-the-third-thing/"
-  date: 2026-11-26
-  source: The Marginalian
   category: philosophy
 - title: Notes on the discrete Fourier transform (DFT)
   url: "https://eli.thegreenplace.net/2026/notes-on-the-discrete-fourier-transform-dft/"
