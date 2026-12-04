@@ -1,8 +1,53 @@
+- title: Qwen4-35B-A3B
+  url: "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+  date: 2026-12-04
+  source: Hacker News Best
+  category: programming
+- title: I quit big tech to build with AI
+  url: "https://drawsolve.com/blog/building-with-ai"
+  date: 2026-12-04
+  source: Hacker News Best
+  category: programming
+- title: Creating tables and data entry in Datasette (Datasette Advent Day 3)
+  url: "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/"
+  date: 2026-12-03
+  source: Simon Willison
+  category: ai
+- title: datasette-graphql 3.1a0
+  url: "https://simonwillison.net/2026/Dec/3/datasette-graphql/"
+  date: 2026-12-03
+  source: Simon Willison
+  category: ai
 - title: Quoting Matthew Prince
   url: "https://simonwillison.net/2026/Dec/3/matthew-prince/"
   date: 2026-12-03
   source: Simon Willison
   category: ai
+- title: NixOS 26.11
+  url: "https://nixos.org/blog/announcements/2026/nixos-2611/"
+  date: 2026-12-03
+  source: Hacker News Best
+  category: programming
+- title: Post-quantum key exchange in Tailscale v1.106
+  url: "https://tailscale.com/blog/pqc-key-exchange"
+  date: 2026-12-03
+  source: Hacker News Best
+  category: programming
+- title: Prelude 9B open European model
+  url: "https://openeurollm.eu/blog/prelude-announcement"
+  date: 2026-12-03
+  source: Hacker News Best
+  category: programming
+- title: A people’s history of cement
+  url: "https://aeon.co/videos/truth-and-local-legend-blur-in-this-portrait-of-a-cement-boomtown"
+  date: 2026-12-03
+  source: Aeon
+  category: philosophy
+- title: "Should women be kings?"
+  url: "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well"
+  date: 2026-12-03
+  source: Aeon
+  category: philosophy
 - title: "Datasette Charts: Datasette Advent Day 2"
   url: "https://simonwillison.net/2026/Dec/2/datasette-charts/"
   date: 2026-12-02
@@ -13,51 +58,21 @@
   date: 2026-12-02
   source: Simon Willison
   category: ai
-- title: "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth"
-  url: "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
-  date: 2026-12-02
-  source: Hacker News Best
-  category: programming
-- title: Anthropic and OpenAI should release their secret internal models
-  url: "https://www.dwarkesh.com/p/no-internal-external-gap"
-  date: 2026-12-02
-  source: Hacker News Best
-  category: programming
-- title: What to Make of the NSA Advisory
-  url: "https://words.filippo.io/nsa-advisory/"
-  date: 2026-12-02
-  source: Hacker News Best
-  category: programming
-- title: The end of freelance web development
-  url: "https://marcarea.com/weblog/2026/11/04/ai-and-me"
-  date: 2026-12-02
-  source: Hacker News Best
-  category: programming
-- title: NSA advises immediate transition to post-quantum cryptography
-  url: "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
-  date: 2026-12-02
-  source: Hacker News Best
-  category: programming
 - title: Gold man
   url: "https://aeon.co/videos/staying-gold-is-a-blessing-and-a-burden-for-a-local-celebrity-in-india"
   date: 2026-12-02
   source: Aeon
+  category: philosophy
+- title: So You Want to Change Your Life
+  url: "https://www.themarginalian.org/2026/12/02/so-you-want-to-change-your-life/"
+  date: 2026-12-02
+  source: The Marginalian
   category: philosophy
 - title: "The Art of Solitude: Buddhist Scholar and Teacher Stephen Batchelor on Contemplative Practice and Creativity"
   url: "https://www.themarginalian.org/2026/12/01/the-art-of-solitude-stephen-batchelor/"
   date: 2026-12-02
   source: The Marginalian
   category: philosophy
-- title: Large CSV imports in Datasette (Datasette Advent Day 1)
-  url: "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/"
-  date: 2026-12-01
-  source: Simon Willison
-  category: ai
-- title: datasette 1.0a46
-  url: "https://simonwillison.net/2026/Dec/1/datasette-2/"
-  date: 2026-12-01
-  source: Simon Willison
-  category: ai
 - title: "What was coding?"
   url: "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too"
   date: 2026-12-01
@@ -73,11 +88,6 @@
   date: 2026-11-30
   source: Aeon
   category: philosophy
-- title: Striving blind and raw
-  url: "https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation"
-  date: 2026-11-30
-  source: Aeon
-  category: philosophy
 - title: "Gravity and Other Substances: A Breathtaking Visual Poem about How to Hold Your Happiness and How to Bear Your Dreams"
   url: "https://www.themarginalian.org/2026/11/30/gravity-and-other-substances/"
   date: 2026-11-30
@@ -87,16 +97,6 @@
   url: "https://www.themarginalian.org/2026/11/30/and-there-was-light-jacques-lusseyran/"
   date: 2026-11-30
   source: The Marginalian
-  category: philosophy
-- title: "Sleep and the Meaning of Life: Fernando Pessoa on the Existential Dimension of the Horizontal Hours"
-  url: "https://www.themarginalian.org/2026/11/30/fernando-pessoa-sleep/"
-  date: 2026-11-30
-  source: The Marginalian
-  category: philosophy
-- title: The energy of thought
-  url: "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something"
-  date: 2026-11-27
-  source: Aeon
   category: philosophy
 - title: Notes on the discrete Fourier transform (DFT)
   url: "https://eli.thegreenplace.net/2026/notes-on-the-discrete-fourier-transform-dft/"
