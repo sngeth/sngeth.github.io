@@ -1,20 +1,45 @@
+- title: OpenSSH adds support for composite ML-DSA 87 / ECDSA p384
+  url: "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
+  date: 2026-12-06
+  source: Hacker News Best
+  category: programming
+- title: "MAI Transcribe 2.5: The new frontier of speech recognition"
+  url: "https://microsoft.ai/news/mai-transcribe-2-5/"
+  date: 2026-12-06
+  source: Hacker News Best
+  category: programming
+- title: The bitter lesson for agent memory
+  url: "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+  date: 2026-12-06
+  source: Hacker News Best
+  category: programming
+- title: Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)
+  url: "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+  date: 2026-12-05
+  source: Simon Willison
+  category: ai
+- title: datasette-llm 0.2a0
+  url: "https://simonwillison.net/2026/Dec/5/datasette-llm/"
+  date: 2026-12-05
+  source: Simon Willison
+  category: ai
+- title: Quoting Joint statement from OpenAI and Anthropic
+  url: "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+  date: 2026-12-05
+  source: Simon Willison
+  category: ai
 - title: Quoting Lawrence Lessig
   url: "https://simonwillison.net/2026/Dec/5/lawrence-lessig/"
   date: 2026-12-05
   source: Simon Willison
   category: ai
-- title: Attention Costs $100k
-  url: "https://tornikeo.com/your-attention-costs-100k/"
+- title: RSS Still Works
+  url: "https://toolbox.rss.here.now/"
   date: 2026-12-05
   source: Hacker News Best
   category: programming
-- title: Google Play Integrity locks out alternative operating systems
-  url: "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
-  date: 2026-12-05
-  source: Hacker News Best
-  category: programming
-- title: My OpenAI Dot made a discovery without me asking
-  url: "https://echo.ls/dots-cwc/"
+- title: "OpenBridge, a modern standard for industrial UIs"
+  url: "https://www.openbridge.no"
   date: 2026-12-05
   source: Hacker News Best
   category: programming
@@ -28,36 +53,11 @@
   date: 2026-12-04
   source: Simon Willison
   category: ai
-- title: Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)
-  url: "https://simonwillison.net/2026/Dec/4/datasette-lite/"
-  date: 2026-12-04
-  source: Simon Willison
-  category: ai
-- title: November sponsors-only newsletter
-  url: "https://simonwillison.net/2026/Dec/4/november/"
-  date: 2026-12-04
-  source: Simon Willison
-  category: ai
-- title: I just heard from a reliable source that ECC P-256 was broken
-  url: "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"
-  date: 2026-12-04
-  source: Hacker News Best
-  category: programming
-- title: Claude still falls for old jailbreak exploits
-  url: "https://spectrum.ieee.org/anthropic-ipo-security"
-  date: 2026-12-04
-  source: Hacker News Best
-  category: programming
 - title: When I vanished
   url: "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind"
   date: 2026-12-04
   source: Aeon
   category: philosophy
-- title: Creating tables and data entry in Datasette (Datasette Advent Day 3)
-  url: "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/"
-  date: 2026-12-03
-  source: Simon Willison
-  category: ai
 - title: A people’s history of cement
   url: "https://aeon.co/videos/truth-and-local-legend-blur-in-this-portrait-of-a-cement-boomtown"
   date: 2026-12-03
