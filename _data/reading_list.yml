@@ -1,19 +1,54 @@
-- title: OpenSSH adds support for composite ML-DSA 87 / ECDSA p384
-  url: "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
-  date: 2026-12-06
+- title: "LLM UI Smells & How to Avoid Them"
+  url: "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
+  date: 2026-12-07
+  source: Simon Willison
+  category: ai
+- title: "Materia-UI: A Final Fantasy VII UI component library"
+  url: "https://www.materia-ui.com/"
+  date: 2026-12-07
   source: Hacker News Best
   category: programming
-- title: "MAI Transcribe 2.5: The new frontier of speech recognition"
-  url: "https://microsoft.ai/news/mai-transcribe-2-5/"
-  date: 2026-12-06
+- title: "Ask HN: Were you notified by DoorDash about its 274M-account data breach?"
+  url: "https://news.ycombinator.com/item?id=50795410"
+  date: 2026-12-07
   source: Hacker News Best
   category: programming
-- title: The bitter lesson for agent memory
-  url: "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
-  date: 2026-12-06
+- title: RCE Exploit in TeamViewer
+  url: "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
+  date: 2026-12-07
   source: Hacker News Best
   category: programming
-- title: Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)
+- title: "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut"
+  url: "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/"
+  date: 2026-12-07
+  source: Hacker News Best
+  category: programming
+- title: "So all software is free as in money now?"
+  url: "https://matduggan.com/so-all-software-is-free-as-in-money-now/"
+  date: 2026-12-07
+  source: Hacker News Best
+  category: programming
+- title: The roots weaver
+  url: "https://aeon.co/videos/dexterity-yields-beauty-in-the-ancient-indigenous-art-of-grass-weaving"
+  date: 2026-12-07
+  source: Aeon
+  category: philosophy
+- title: Permission to belong
+  url: "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative"
+  date: 2026-12-07
+  source: Aeon
+  category: philosophy
+- title: Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)
+  url: "https://simonwillison.net/2026/Dec/6/datasette-apps/"
+  date: 2026-12-06
+  source: Simon Willison
+  category: ai
+- title: "Consciousness Calling: How the Telephone Changed the Modern Mind and Rewired the Nervous System of the Social Organism"
+  url: "https://www.themarginalian.org/2026/12/06/telephone-james-gleick/"
+  date: 2026-12-06
+  source: The Marginalian
+  category: philosophy
+- title: Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)
   url: "https://simonwillison.net/2026/Dec/5/datasette-agent/"
   date: 2026-12-05
   source: Simon Willison
@@ -28,31 +63,11 @@
   date: 2026-12-05
   source: Simon Willison
   category: ai
-- title: Quoting Lawrence Lessig
-  url: "https://simonwillison.net/2026/Dec/5/lawrence-lessig/"
-  date: 2026-12-05
-  source: Simon Willison
-  category: ai
-- title: RSS Still Works
-  url: "https://toolbox.rss.here.now/"
-  date: 2026-12-05
-  source: Hacker News Best
-  category: programming
-- title: "OpenBridge, a modern standard for industrial UIs"
-  url: "https://www.openbridge.no"
-  date: 2026-12-05
-  source: Hacker News Best
-  category: programming
 - title: "How to Be Kinder: Two Thousand Years of Wisdom, from Marcus Aurelius to Einstein"
   url: "https://www.themarginalian.org/2026/12/04/kindness/"
   date: 2026-12-05
   source: The Marginalian
   category: philosophy
-- title: "Talk Python: Hello Python 3.15, now we can use 3.11"
-  url: "https://simonwillison.net/2026/Dec/4/talk-python/"
-  date: 2026-12-04
-  source: Simon Willison
-  category: ai
 - title: When I vanished
   url: "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind"
   date: 2026-12-04
@@ -73,11 +88,6 @@
   date: 2026-12-03
   source: The Marginalian
   category: philosophy
-- title: Gold man
-  url: "https://aeon.co/videos/staying-gold-is-a-blessing-and-a-burden-for-a-local-celebrity-in-india"
-  date: 2026-12-02
-  source: Aeon
-  category: philosophy
 - title: So You Want to Change Your Life
   url: "https://www.themarginalian.org/2026/12/02/so-you-want-to-change-your-life/"
   date: 2026-12-02
@@ -86,16 +96,6 @@
 - title: "The Art of Solitude: Buddhist Scholar and Teacher Stephen Batchelor on Contemplative Practice and Creativity"
   url: "https://www.themarginalian.org/2026/12/01/the-art-of-solitude-stephen-batchelor/"
   date: 2026-12-02
-  source: The Marginalian
-  category: philosophy
-- title: "What was coding?"
-  url: "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too"
-  date: 2026-12-01
-  source: Aeon
-  category: philosophy
-- title: "How Blue Is Blue: The Color of Wonder and the Chemical Code of Creation"
-  url: "https://www.themarginalian.org/2026/12/01/traversal-blue/"
-  date: 2026-12-01
   source: The Marginalian
   category: philosophy
 - title: Notes on the discrete Fourier transform (DFT)
