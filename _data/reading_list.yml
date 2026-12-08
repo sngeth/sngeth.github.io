@@ -1,30 +1,60 @@
+- title: Security Update Regarding HashiCorp CI Systems
+  url: "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844"
+  date: 2026-12-08
+  source: Hacker News Best
+  category: programming
+- title: Ten years ago I asked HN for help
+  url: "https://news.ycombinator.com/item?id=50805617"
+  date: 2026-12-08
+  source: Hacker News Best
+  category: programming
+- title: "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'"
+  url: "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
+  date: 2026-12-08
+  source: Hacker News Best
+  category: programming
+- title: "Finding a zero-day RCE in Zoom's custom video codec"
+  url: "https://mrbruh.com/zoom/"
+  date: 2026-12-08
+  source: Hacker News Best
+  category: programming
+- title: The whole of capitalism
+  url: "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role"
+  date: 2026-12-08
+  source: Aeon
+  category: philosophy
+- title: "The Bird That Is Your Life: The Song Sparrow’s Secret to Being Fully Alive"
+  url: "https://www.themarginalian.org/2026/12/08/emily-ogden-bird/"
+  date: 2026-12-08
+  source: The Marginalian
+  category: philosophy
+- title: "An Introvert’s Field Guide to Friendship: Thoreau on the Challenges and Rewards of Candid Connection"
+  url: "https://www.themarginalian.org/2026/12/07/thoreau-friendship/"
+  date: 2026-12-08
+  source: The Marginalian
+  category: philosophy
+- title: "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)"
+  url: "https://simonwillison.net/2026/Dec/7/llm/"
+  date: 2026-12-07
+  source: Simon Willison
+  category: ai
+- title: A web app for running live transcription through Cohere Transcribe 2
+  url: "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+  date: 2026-12-07
+  source: Simon Willison
+  category: ai
+- title: datasette-llm 0.3a0
+  url: "https://simonwillison.net/2026/Dec/7/datasette-llm-2/"
+  date: 2026-12-07
+  source: Simon Willison
+  category: ai
 - title: "LLM UI Smells & How to Avoid Them"
   url: "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
   date: 2026-12-07
   source: Simon Willison
   category: ai
-- title: "Materia-UI: A Final Fantasy VII UI component library"
-  url: "https://www.materia-ui.com/"
-  date: 2026-12-07
-  source: Hacker News Best
-  category: programming
-- title: "Ask HN: Were you notified by DoorDash about its 274M-account data breach?"
-  url: "https://news.ycombinator.com/item?id=50795410"
-  date: 2026-12-07
-  source: Hacker News Best
-  category: programming
-- title: RCE Exploit in TeamViewer
-  url: "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
-  date: 2026-12-07
-  source: Hacker News Best
-  category: programming
-- title: "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut"
-  url: "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/"
-  date: 2026-12-07
-  source: Hacker News Best
-  category: programming
-- title: "So all software is free as in money now?"
-  url: "https://matduggan.com/so-all-software-is-free-as-in-money-now/"
+- title: "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures"
+  url: "https://twitter.com/__alpoge__/status/2130080183470411888"
   date: 2026-12-07
   source: Hacker News Best
   category: programming
@@ -38,6 +68,11 @@
   date: 2026-12-07
   source: Aeon
   category: philosophy
+- title: "How to Stop Doing to Start Making: Ursula K. Le Guin on Busyness and the Creative Life"
+  url: "https://www.themarginalian.org/2026/12/07/ursula-k-le-guin-spare-time/"
+  date: 2026-12-07
+  source: The Marginalian
+  category: philosophy
 - title: Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)
   url: "https://simonwillison.net/2026/Dec/6/datasette-apps/"
   date: 2026-12-06
@@ -48,21 +83,6 @@
   date: 2026-12-06
   source: The Marginalian
   category: philosophy
-- title: Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)
-  url: "https://simonwillison.net/2026/Dec/5/datasette-agent/"
-  date: 2026-12-05
-  source: Simon Willison
-  category: ai
-- title: datasette-llm 0.2a0
-  url: "https://simonwillison.net/2026/Dec/5/datasette-llm/"
-  date: 2026-12-05
-  source: Simon Willison
-  category: ai
-- title: Quoting Joint statement from OpenAI and Anthropic
-  url: "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
-  date: 2026-12-05
-  source: Simon Willison
-  category: ai
 - title: "How to Be Kinder: Two Thousand Years of Wisdom, from Marcus Aurelius to Einstein"
   url: "https://www.themarginalian.org/2026/12/04/kindness/"
   date: 2026-12-05
@@ -77,26 +97,6 @@
   url: "https://aeon.co/videos/truth-and-local-legend-blur-in-this-portrait-of-a-cement-boomtown"
   date: 2026-12-03
   source: Aeon
-  category: philosophy
-- title: "Should women be kings?"
-  url: "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well"
-  date: 2026-12-03
-  source: Aeon
-  category: philosophy
-- title: What It’s Like to Be an Owl
-  url: "https://www.themarginalian.org/2026/12/03/owls-auditory-map/"
-  date: 2026-12-03
-  source: The Marginalian
-  category: philosophy
-- title: So You Want to Change Your Life
-  url: "https://www.themarginalian.org/2026/12/02/so-you-want-to-change-your-life/"
-  date: 2026-12-02
-  source: The Marginalian
-  category: philosophy
-- title: "The Art of Solitude: Buddhist Scholar and Teacher Stephen Batchelor on Contemplative Practice and Creativity"
-  url: "https://www.themarginalian.org/2026/12/01/the-art-of-solitude-stephen-batchelor/"
-  date: 2026-12-02
-  source: The Marginalian
   category: philosophy
 - title: Notes on the discrete Fourier transform (DFT)
   url: "https://eli.thegreenplace.net/2026/notes-on-the-discrete-fourier-transform-dft/"
