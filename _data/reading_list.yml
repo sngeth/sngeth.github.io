@@ -1,23 +1,58 @@
-- title: Security Update Regarding HashiCorp CI Systems
-  url: "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844"
-  date: 2026-12-08
+- title: datasette 1.0a48
+  url: "https://simonwillison.net/2026/Dec/9/datasette/"
+  date: 2026-12-09
+  source: Simon Willison
+  category: ai
+- title: dbshare.town publishes SQLite databases via AT Protocol and Bluesky
+  url: "https://simonwillison.net/2026/Dec/9/dbshare-town/"
+  date: 2026-12-09
+  source: Simon Willison
+  category: ai
+- title: "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them"
+  url: "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/"
+  date: 2026-12-09
   source: Hacker News Best
   category: programming
-- title: Ten years ago I asked HN for help
-  url: "https://news.ycombinator.com/item?id=50805617"
-  date: 2026-12-08
+- title: Theta – A foundation model trained on neural network weights directly
+  url: "https://weightspacelabs.ai/theta/"
+  date: 2026-12-09
   source: Hacker News Best
   category: programming
-- title: "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'"
-  url: "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
-  date: 2026-12-08
+- title: "Why are we taking AI executives seriously?"
+  url: "https://news.ycombinator.com/item?id=50822944"
+  date: 2026-12-09
   source: Hacker News Best
   category: programming
-- title: "Finding a zero-day RCE in Zoom's custom video codec"
-  url: "https://mrbruh.com/zoom/"
-  date: 2026-12-08
+- title: Kodak Revives Microfilm for Long-Term Records Preservation
+  url: "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"
+  date: 2026-12-09
   source: Hacker News Best
   category: programming
+- title: Anneal – Formal verification for Rust programs in Lean 4
+  url: "https://github.com/google/anneal"
+  date: 2026-12-09
+  source: Hacker News Best
+  category: programming
+- title: The mystery of ‘Green Arabia’
+  url: "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration"
+  date: 2026-12-09
+  source: Aeon
+  category: philosophy
+- title: The Datasette JSON API (Datasette Advent Day 8)
+  url: "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/"
+  date: 2026-12-08
+  source: Simon Willison
+  category: ai
+- title: "Earshot: speech to text that stays on your device"
+  url: "https://simonwillison.net/2026/Dec/8/earshot/"
+  date: 2026-12-08
+  source: Simon Willison
+  category: ai
+- title: Quoting Anthropic
+  url: "https://simonwillison.net/2026/Dec/8/anthropic/"
+  date: 2026-12-08
+  source: Simon Willison
+  category: ai
 - title: The whole of capitalism
   url: "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role"
   date: 2026-12-08
@@ -33,31 +68,6 @@
   date: 2026-12-08
   source: The Marginalian
   category: philosophy
-- title: "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)"
-  url: "https://simonwillison.net/2026/Dec/7/llm/"
-  date: 2026-12-07
-  source: Simon Willison
-  category: ai
-- title: A web app for running live transcription through Cohere Transcribe 2
-  url: "https://simonwillison.net/2026/Dec/7/transcribe-2/"
-  date: 2026-12-07
-  source: Simon Willison
-  category: ai
-- title: datasette-llm 0.3a0
-  url: "https://simonwillison.net/2026/Dec/7/datasette-llm-2/"
-  date: 2026-12-07
-  source: Simon Willison
-  category: ai
-- title: "LLM UI Smells & How to Avoid Them"
-  url: "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
-  date: 2026-12-07
-  source: Simon Willison
-  category: ai
-- title: "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures"
-  url: "https://twitter.com/__alpoge__/status/2130080183470411888"
-  date: 2026-12-07
-  source: Hacker News Best
-  category: programming
 - title: The roots weaver
   url: "https://aeon.co/videos/dexterity-yields-beauty-in-the-ancient-indigenous-art-of-grass-weaving"
   date: 2026-12-07
@@ -73,11 +83,6 @@
   date: 2026-12-07
   source: The Marginalian
   category: philosophy
-- title: Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)
-  url: "https://simonwillison.net/2026/Dec/6/datasette-apps/"
-  date: 2026-12-06
-  source: Simon Willison
-  category: ai
 - title: "Consciousness Calling: How the Telephone Changed the Modern Mind and Rewired the Nervous System of the Social Organism"
   url: "https://www.themarginalian.org/2026/12/06/telephone-james-gleick/"
   date: 2026-12-06
@@ -91,11 +96,6 @@
 - title: When I vanished
   url: "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind"
   date: 2026-12-04
-  source: Aeon
-  category: philosophy
-- title: A people’s history of cement
-  url: "https://aeon.co/videos/truth-and-local-legend-blur-in-this-portrait-of-a-cement-boomtown"
-  date: 2026-12-03
   source: Aeon
   category: philosophy
 - title: Notes on the discrete Fourier transform (DFT)
