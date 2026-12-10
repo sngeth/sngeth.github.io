@@ -1,58 +1,83 @@
-- title: datasette 1.0a48
-  url: "https://simonwillison.net/2026/Dec/9/datasette/"
+- title: Quoting Claude Model 4
+  url: "https://simonwillison.net/2026/Dec/10/claude-model-4/"
+  date: 2026-12-10
+  source: Simon Willison
+  category: ai
+- title: PSF Fundraiser campaign for 2026
+  url: "https://simonwillison.net/2026/Dec/10/donate/"
+  date: 2026-12-10
+  source: Simon Willison
+  category: ai
+- title: DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO
+  url: "https://maccus.fr/en/deepseek-ipo-250-billion/"
+  date: 2026-12-10
+  source: Hacker News Best
+  category: programming
+- title: "Private equity is making pet care worse, vets and owners say"
+  url: "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care"
+  date: 2026-12-10
+  source: Hacker News Best
+  category: programming
+- title: Gemini Transcribe 1
+  url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+  date: 2026-12-10
+  source: Hacker News Best
+  category: programming
+- title: Qwen-SVG
+  url: "https://github.com/QwenLM/Qwen-SVG"
+  date: 2026-12-10
+  source: Hacker News Best
+  category: programming
+- title: GitHub Sponsors took a $1k fee on a $1k donation
+  url: "https://hyperknot.com/blog/github-sponsors-fee-bug/"
+  date: 2026-12-10
+  source: Hacker News Best
+  category: programming
+- title: Ani
+  url: "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one"
+  date: 2026-12-10
+  source: Aeon
+  category: philosophy
+- title: Our vital systems
+  url: "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have"
+  date: 2026-12-10
+  source: Aeon
+  category: philosophy
+- title: "How to Know Yourself: A Forgotten Poet’s Extraordinary Century-old Letters to a Little Girl"
+  url: "https://www.themarginalian.org/2026/12/09/laura-riding-four-unposted-letters-to-catherine/"
+  date: 2026-12-10
+  source: The Marginalian
+  category: philosophy
+- title: How Not to Waste Your Life
+  url: "https://www.themarginalian.org/2026/12/09/hawthorne-life/"
+  date: 2026-12-10
+  source: The Marginalian
+  category: philosophy
+- title: Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)
+  url: "https://simonwillison.net/2026/Dec/9/running-local-llms/"
   date: 2026-12-09
   source: Simon Willison
   category: ai
-- title: dbshare.town publishes SQLite databases via AT Protocol and Bluesky
-  url: "https://simonwillison.net/2026/Dec/9/dbshare-town/"
+- title: datasette-llama-server-mac 1.1.1a0
+  url: "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/"
   date: 2026-12-09
   source: Simon Willison
   category: ai
-- title: "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them"
-  url: "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/"
+- title: datasette-llama-server 0.1a0
+  url: "https://simonwillison.net/2026/Dec/9/datasette-llama-server/"
   date: 2026-12-09
-  source: Hacker News Best
-  category: programming
-- title: Theta – A foundation model trained on neural network weights directly
-  url: "https://weightspacelabs.ai/theta/"
-  date: 2026-12-09
-  source: Hacker News Best
-  category: programming
-- title: "Why are we taking AI executives seriously?"
-  url: "https://news.ycombinator.com/item?id=50822944"
-  date: 2026-12-09
-  source: Hacker News Best
-  category: programming
-- title: Kodak Revives Microfilm for Long-Term Records Preservation
-  url: "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"
-  date: 2026-12-09
-  source: Hacker News Best
-  category: programming
-- title: Anneal – Formal verification for Rust programs in Lean 4
-  url: "https://github.com/google/anneal"
-  date: 2026-12-09
-  source: Hacker News Best
-  category: programming
+  source: Simon Willison
+  category: ai
 - title: The mystery of ‘Green Arabia’
   url: "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration"
   date: 2026-12-09
   source: Aeon
   category: philosophy
-- title: The Datasette JSON API (Datasette Advent Day 8)
-  url: "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/"
-  date: 2026-12-08
-  source: Simon Willison
-  category: ai
-- title: "Earshot: speech to text that stays on your device"
-  url: "https://simonwillison.net/2026/Dec/8/earshot/"
-  date: 2026-12-08
-  source: Simon Willison
-  category: ai
-- title: Quoting Anthropic
-  url: "https://simonwillison.net/2026/Dec/8/anthropic/"
-  date: 2026-12-08
-  source: Simon Willison
-  category: ai
+- title: "Thanks: W.S. Merwin’s Ode to the Defiant Courage of Gratitude in a Broken World"
+  url: "https://www.themarginalian.org/2026/12/09/merwin-thanks/"
+  date: 2026-12-09
+  source: The Marginalian
+  category: philosophy
 - title: The whole of capitalism
   url: "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role"
   date: 2026-12-08
@@ -71,31 +96,6 @@
 - title: The roots weaver
   url: "https://aeon.co/videos/dexterity-yields-beauty-in-the-ancient-indigenous-art-of-grass-weaving"
   date: 2026-12-07
-  source: Aeon
-  category: philosophy
-- title: Permission to belong
-  url: "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative"
-  date: 2026-12-07
-  source: Aeon
-  category: philosophy
-- title: "How to Stop Doing to Start Making: Ursula K. Le Guin on Busyness and the Creative Life"
-  url: "https://www.themarginalian.org/2026/12/07/ursula-k-le-guin-spare-time/"
-  date: 2026-12-07
-  source: The Marginalian
-  category: philosophy
-- title: "Consciousness Calling: How the Telephone Changed the Modern Mind and Rewired the Nervous System of the Social Organism"
-  url: "https://www.themarginalian.org/2026/12/06/telephone-james-gleick/"
-  date: 2026-12-06
-  source: The Marginalian
-  category: philosophy
-- title: "How to Be Kinder: Two Thousand Years of Wisdom, from Marcus Aurelius to Einstein"
-  url: "https://www.themarginalian.org/2026/12/04/kindness/"
-  date: 2026-12-05
-  source: The Marginalian
-  category: philosophy
-- title: When I vanished
-  url: "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind"
-  date: 2026-12-04
   source: Aeon
   category: philosophy
 - title: Notes on the discrete Fourier transform (DFT)
