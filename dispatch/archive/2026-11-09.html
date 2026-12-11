@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Dispatch — Monday, November 9, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Lora:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400;500&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<style>
+  :root { --cream:#FAF7F2; --black:#0d0d0d; --dark-red:#8B1A1A; --mid:#555; --light:#ccc; --sidebar:#F3EFE8; }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--cream);color:var(--black);font-family:'Lora',Georgia,serif;font-size:15px;line-height:1.65;}
+  body::before{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");pointer-events:none;z-index:999;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px 48px;}
+  .top-bar{display:flex;justify-content:space-between;align-items:center;padding:10px 0 6px;border-bottom:1px solid var(--black);font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.08em;color:var(--mid);text-transform:uppercase;}
+  .masthead{text-align:center;padding:18px 0 12px;border-bottom:3px double var(--black);border-top:1px solid var(--black);margin-top:8px;}
+  .masthead-name{font-family:'UnifrakturMaguntia',cursive;font-size:clamp(48px,8vw,90px);line-height:1;color:var(--black);}
+  .masthead-tagline{font-family:'Lora',serif;font-style:italic;font-size:13px;color:var(--mid);margin:6px 0 8px;}
+  .masthead-meta{display:flex;justify-content:space-between;font-family:'IBM Plex Mono',monospace;font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--mid);}
+  .section-label{font-family:'IBM Plex Mono',monospace;font-size:9.5px;text-transform:uppercase;letter-spacing:.18em;color:var(--dark-red);font-weight:500;display:flex;align-items:center;gap:10px;margin:16px 0 10px;}
+  .section-label::after{content:'';flex:1;height:1px;background:var(--dark-red);opacity:.4;}
+  .main-grid{margin-top:4px;}
+  .hn-col{width:100%;}
+  .story-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;}
+  .lead{grid-column:1/3;padding-right:24px;border-right:1px solid var(--light);padding-bottom:24px;border-bottom:1px solid var(--light);}
+  .sec{grid-column:3/4;padding:0 20px 24px;border-right:1px solid var(--light);border-bottom:1px solid var(--light);}
+  .sec-alt{grid-column:4/5;padding:0 0 24px 20px;border-bottom:1px solid var(--light);}
+  .bot-row{grid-column:1/5;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;padding-top:18px;}
+  .tert{padding:0 20px;border-right:1px solid var(--light);}
+  .tert:first-child{padding-left:0;}
+  .tert:last-child{padding-right:0;border-right:none;}
+  .headline{font-family:'Playfair Display',serif;font-weight:900;line-height:1.1;letter-spacing:-.02em;margin-bottom:6px;position:relative;}
+  .permalink{color:var(--dark-red);text-decoration:none;font-size:9px;vertical-align:middle;margin-left:8px;opacity:0;transition:opacity .2s;font-family:'IBM Plex Mono',monospace;letter-spacing:0;cursor:pointer;position:relative;}
+  .headline:hover .permalink,.x-item:hover .permalink{opacity:.6;}
+  .permalink:hover{opacity:1!important;}
+  .permalink .copied{position:absolute;bottom:calc(100% + 4px);left:50%;transform:translateX(-50%);background:var(--black);color:var(--cream);padding:2px 8px;border-radius:3px;font-size:9px;white-space:nowrap;opacity:0;transition:opacity .3s;pointer-events:none;}
+  .permalink .copied.show{opacity:1;}
+  .headline:target,.x-item:target{background:linear-gradient(120deg,rgba(139,26,26,.07) 0%,transparent 100%);border-radius:2px;padding:2px 4px;margin:-2px -4px;}
+  .deck{font-family:'Playfair Display',serif;font-style:italic;font-size:15px;color:var(--mid);line-height:1.4;margin-bottom:10px;border-left:3px solid var(--dark-red);padding-left:12px;}
+  .byline{font-family:'IBM Plex Mono',monospace;font-size:9.5px;text-transform:uppercase;letter-spacing:.1em;color:var(--mid);margin-bottom:12px;display:flex;align-items:center;gap:8px;}
+  .byline::before{content:'';display:inline-block;width:24px;height:1px;background:var(--mid);}
+  .body-text{font-family:'Lora',serif;font-size:14.5px;line-height:1.72;color:#1a1a1a;}
+  .body-text p+p{margin-top:10px;}
+  .drop-cap::first-letter{font-family:'Playfair Display',serif;font-size:68px;font-weight:900;float:left;line-height:.78;margin:6px 8px -4px 0;color:var(--dark-red);}
+  .pull-quote{border-top:2px solid var(--black);border-bottom:1px solid var(--black);margin:14px 0;padding:10px 0;font-family:'Playfair Display',serif;font-style:italic;font-size:16px;line-height:1.4;color:var(--dark-red);}
+  .tag{display:inline-block;border:1px solid currentColor;padding:1px 5px;font-family:'IBM Plex Mono',monospace;font-size:8.5px;text-transform:uppercase;letter-spacing:.1em;color:var(--dark-red);margin-bottom:6px;}
+  .sidebar-label{font-family:'IBM Plex Mono',monospace;font-size:9.5px;text-transform:uppercase;letter-spacing:.18em;color:var(--dark-red);font-weight:500;border-bottom:1px solid var(--dark-red);padding-bottom:6px;margin-bottom:16px;}
+  .x-item{padding-bottom:16px;margin-bottom:16px;border-bottom:1px solid var(--light);}
+  .x-item:last-child{border-bottom:none;}
+  .x-handle{font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--dark-red);font-weight:500;letter-spacing:.05em;margin-bottom:4px;}
+  .x-handle::before{content:'𝕏 ';font-size:11px;}
+  .x-headline{font-family:'Playfair Display',serif;font-size:15px;font-weight:700;line-height:1.25;margin-bottom:6px;}
+  .x-body{font-family:'Lora',serif;font-size:13px;line-height:1.65;color:#2a2a2a;}
+  .page-two-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0 28px;align-items:start;}
+  .page-two-story{padding:0 0 28px;position:relative;}
+  .page-two-story::after{content:'';position:absolute;right:-14px;top:0;bottom:0;width:1px;background:var(--light);}
+  .page-two-story:nth-child(1){grid-column:1 / span 7;padding-right:6px;border-bottom:1px solid var(--light);}
+  .page-two-story:nth-child(2){grid-column:8 / span 5;padding-left:6px;border-bottom:1px solid var(--light);}
+  .page-two-story:nth-child(2)::after{display:none;}
+  .page-two-story:nth-child(n+3){grid-column:span 6;padding-top:20px;}
+  .page-two-story:nth-child(2n)::after{display:none;}
+  .page-two-story .headline{margin-bottom:8px;}
+  .page-two-story .body-text{max-width:62ch;}
+  .page-two-story.feature .headline{font-size:30px!important;}
+  .page-two-story.feature .deck{font-size:16px;}
+  .page-two-story.feature .body-text p:first-child::first-letter{font-family:'Playfair Display',serif;font-size:58px;font-weight:900;float:left;line-height:.82;margin:6px 8px -4px 0;color:var(--dark-red);}
+  .reading-list-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 24px;margin-top:14px;}
+  .reading-item{padding:18px 18px 16px;border-top:2px solid var(--black);border-bottom:1px solid var(--light);background:rgba(255,255,255,.4);min-height:100%;}
+  .reading-item .headline{font-size:19px!important;line-height:1.16;}
+  .reading-item .byline{margin-bottom:10px;}
+  .reading-item .body-text{font-size:13.5px;line-height:1.68;}
+  .page-nav{display:flex;justify-content:center;gap:24px;margin:32px 0 0;padding:16px 0;border-top:1px solid var(--light);border-bottom:1px solid var(--light);}
+  .page-nav a{font-family:'IBM Plex Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--dark-red);text-decoration:none;padding:6px 14px;border:1px solid var(--dark-red);}
+  .page-nav a:hover{background:var(--dark-red);color:#fff;}
+  .page-nav .current{background:var(--dark-red);color:#fff;}
+  footer{border-top:3px double var(--black);margin-top:32px;padding-top:10px;display:flex;justify-content:space-between;font-family:'IBM Plex Mono',monospace;font-size:9.5px;text-transform:uppercase;letter-spacing:.1em;color:var(--mid);}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+  .masthead{animation:fadeIn .6s ease both;}
+  .lead{animation:fadeIn .7s .1s ease both;}
+  .sec{animation:fadeIn .7s .2s ease both;}
+  .bot-row{animation:fadeIn .7s .3s ease both;}
+  .sec-alt{animation:fadeIn .7s .25s ease both;}
+  .page-two-story{animation:fadeIn .65s ease both;}
+  .page-two-story:nth-child(2){animation-delay:.08s;}
+  .page-two-story:nth-child(3){animation-delay:.16s;}
+  .page-two-story:nth-child(4){animation-delay:.24s;}
+  .reading-item{animation:fadeIn .65s ease both;}
+  @media(max-width:900px){
+    .hn-col{padding-right:0;border-right:none;}
+    .story-grid{grid-template-columns:1fr;}
+    .lead,.sec,.sec-alt{grid-column:1;padding:0 0 24px;border:none;border-bottom:1px solid var(--light);}
+    .bot-row{grid-template-columns:1fr;}
+    .tert{padding:0 0 20px;border-right:none;border-bottom:1px solid var(--light);}
+    .page-two-grid{grid-template-columns:1fr;gap:0;}
+    .page-two-story,.page-two-story:nth-child(1),.page-two-story:nth-child(2),.page-two-story:nth-child(n+3){grid-column:1;padding:0 0 24px;border-bottom:1px solid var(--light);}
+    .page-two-story::after{display:none;}
+    .page-two-story.feature .headline{font-size:24px!important;}
+    .reading-list-grid{grid-template-columns:1fr;gap:16px;}
+    .reading-item{padding:16px 0 14px;background:transparent;}
+  }
+  @media(min-width:901px) and (max-width:1180px){
+    .page-two-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;}
+    .page-two-story,.page-two-story:nth-child(1),.page-two-story:nth-child(2),.page-two-story:nth-child(n+3){grid-column:auto;padding:0 0 24px;border-bottom:1px solid var(--light);}
+    .page-two-story:nth-child(odd){padding-right:12px;}
+    .page-two-story:nth-child(even){padding-left:12px;}
+    .page-two-story::after{display:none;}
+    .page-two-story.feature .headline{font-size:26px!important;}
+    .reading-list-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  
+  <div class="top-bar">
+    <span>Vol. 424 &nbsp;·&nbsp; No. 351</span>
+    <span>⬥ &nbsp; Tech · Markets · Discourse &nbsp; ⬥</span>
+    <span>Page 1 of 2 &nbsp;·&nbsp; <a href="./index.html" style="color:inherit;text-decoration:none;">Archive ↗</a></span>
+  </div>
+  <div class="masthead">
+    <div class="masthead-name">The Dispatch</div>
+    <div class="masthead-tagline">"All the signal, none of the noise."</div>
+    <div class="masthead-meta">
+      <span>sngeth.github.io/dispatch</span>
+      <span style="color:var(--black);font-weight:500;">Monday, November 9, 2026</span>
+      <span>Powered by Codex &nbsp;·&nbsp; HN + RSS</span>
+    </div>
+  </div>
+  
+  <div class="section-label">Hacker News &nbsp;·&nbsp; Top Dispatches</div>
+  <div class="main-grid">
+    <div class="hn-col">
+      <div class="story-grid">
+        <div class="lead">
+    <div class="tag">Business · Corporate Governance</div>
+    <h1 class="headline" id="nvidia-leader-addresses-a-company-side-affair" style="font-size:34px"><a href="https://nvidianews.nvidia.com/news/a-message-to-our-company" target="_blank" style="color:inherit;text-decoration:none;">Nvidia Leader Addresses a Company-Side Affair</a><span class="permalink" onclick="copyLink('nvidia-leader-addresses-a-company-side-affair')" title="Copy link to this story">share<span class="copied">Copied!</span></span></h1>
+    <div class="deck">A staff letter becomes the day’s biggest discussion on Hacker News.</div>
+    <div class="byline">
+      <a href="undefined" target="_blank" style="color:inherit;text-decoration:none;">▲ 723 pts &nbsp;·&nbsp; 814 comments</a>
+    </div>
+    <div class="body-text">
+      <p class="drop-cap">A letter from Nvidia chief executive Jensen Huang to employees about an affair rose to the top of Hacker News, drawing 723 points and 814 comments. The sheer scale of the response made the internal-company framing part of the technology conversation.</p><p>The available record says little beyond the letter’s subject, but the audience signal is unmistakable: readers treated the episode as a consequential leadership story, not merely a private disclosure. The comments count nearly matched the voting total, a clear marker of argument rather than passive attention.</p>
+      <div class="pull-quote">When a chief executive writes to staff, the internal memo can become the public story.</div>
+    </div></div>
+        <div class="sec">
+    <div class="tag">Programming · User Interfaces</div>
+    <h2 class="headline" id="dragging-recast-as-a-declaration" style="font-size:21px"><a href="https://declarative-dragging.github.io/" target="_blank" style="color:inherit;text-decoration:none;">Dragging, Recast as a Declaration</a><span class="permalink" onclick="copyLink('dragging-recast-as-a-declaration')" title="Copy link to this story">share<span class="copied">Copied!</span></span></h2>
+    <div class="deck">A small interaction-model proposal earns an outsized Hacker News audience.</div>
+    <div class="byline">
+      <a href="undefined" target="_blank" style="color:inherit;text-decoration:none;">▲ 588 pts &nbsp;·&nbsp; 76 comments</a>
+    </div>
+    <div class="body-text">
+      <p>“Declarative Dragging” gathered 588 points on Hacker News, putting a familiar interface behavior in the language of declarative systems. Its 76 comments suggest interest concentrated more in the idea than in a sprawling dispute over it.</p><p>Drag-and-drop often arrives as an implementation detail; the title argues for treating it as a model that can be stated. That is enough to make the project legible to a technical audience hungry for better primitives around old interactions.</p>
+      
+    </div></div>
+        <div class="sec-alt">
+    <div class="tag">Software · 3D Tools</div>
+    <h2 class="headline" id="a-rust-and-webgpu-bid-for-3d-modeling" style="font-size:21px"><a href="https://ketchup3d.github.io/app/" target="_blank" style="color:inherit;text-decoration:none;">A Rust-and-WebGPU Bid for 3D Modeling</a><span class="permalink" onclick="copyLink('a-rust-and-webgpu-bid-for-3d-modeling')" title="Copy link to this story">share<span class="copied">Copied!</span></span></h2>
+    <div class="deck">KetchUp positions itself as an open alternative to SketchUp.</div>
+    <div class="byline">
+      <a href="undefined" target="_blank" style="color:inherit;text-decoration:none;">▲ 545 pts &nbsp;·&nbsp; 161 comments</a>
+    </div>
+    <div class="body-text">
+      <p>KetchUp, described as an open-source SketchUp alternative built with Rust and WebGPU, reached 545 points and 161 comments on Hacker News. The combination of an established design target and newer graphics tooling gave the project immediate framing.</p><p>The post does not establish feature parity or a production verdict. What it does show is a strong appetite for native-feeling, browser-era 3D tools whose technical stack is itself part of the proposition.</p>
+      
+    </div></div>
+        <div class="bot-row">
+          <div class="tert">
+    <div class="tag">Infrastructure · Email</div>
+    <h2 class="headline" id="outlook-tightens-the-dmarc-gate" style="font-size:19px"><a href="https://mailroute.net/blog/outlook-rejecting-email-without-dmarc" target="_blank" style="color:inherit;text-decoration:none;">Outlook Tightens the DMARC Gate</a><span class="permalink" onclick="copyLink('outlook-tightens-the-dmarc-gate')" title="Copy link to this story">share<span class="copied">Copied!</span></span></h2>
+    <div class="deck">A report of rejected mail turns authentication policy into an operational alarm.</div>
+    <div class="byline">
+      <a href="undefined" target="_blank" style="color:inherit;text-decoration:none;">▲ 427 pts &nbsp;·&nbsp; 302 comments</a>
+    </div>
+    <div class="body-text">
+      <p>A report that Outlook.com is rejecting mail from domains without DMARC drew 427 points and 302 comments. For operators, the headline turns a standards configuration into a delivery-risk warning.</p><p>The metadata does not detail Microsoft’s policy or its rollout. Still, the discussion volume shows why mail authentication changes are never merely administrative: a domain setting can decide whether an ordinary message arrives at all.</p>
+      
+    </div></div><div class="tert">
+    <div class="tag">Security · Automotive</div>
+    <h2 class="headline" id="a-car-unlock-claim-with-global-stakes" style="font-size:19px"><a href="https://shubs.io/unlocking-any-car-from-x-brand-in-most-of-the-world/" target="_blank" style="color:inherit;text-decoration:none;">A Car-Unlock Claim With Global Stakes</a><span class="permalink" onclick="copyLink('a-car-unlock-claim-with-global-stakes')" title="Copy link to this story">share<span class="copied">Copied!</span></span></h2>
+    <div class="deck">A security report alleges broad access to vehicles from an unnamed brand.</div>
+    <div class="byline">
+      <a href="undefined" target="_blank" style="color:inherit;text-decoration:none;">▲ 417 pts &nbsp;·&nbsp; 185 comments</a>
+    </div>
+    <div class="body-text">
+      <p>A post claiming a way to unlock cars from one brand across most of the world earned 417 points and 185 comments on Hacker News. The title alone places the story at the sharp intersection of software security and physical consequence.</p><p>The source metadata supplies no technical proof, affected brand, or remediation status, so the claim should remain a claim. But the response indicates that readers recognize the central issue: attack surface becomes much more serious when it opens a door in the real world.</p>
+      
+    </div></div><div class="tert">
+    <div class="tag">AI · Markets</div>
+    <h2 class="headline" id="the-case-against-calling-ai-a-bubble" style="font-size:19px"><a href="https://matteoraso.github.io/im-not-convinced-the-ai-bubble-exists.html#im-not-convinced-the-ai-bubble-exists" target="_blank" style="color:inherit;text-decoration:none;">The Case Against Calling AI a Bubble</a><span class="permalink" onclick="copyLink('the-case-against-calling-ai-a-bubble')" title="Copy link to this story">share<span class="copied">Copied!</span></span></h2>
+    <div class="deck">An argument over the market’s shape becomes one of Hacker News’s liveliest debates.</div>
+    <div class="byline">
+      <a href="undefined" target="_blank" style="color:inherit;text-decoration:none;">▲ 348 pts &nbsp;·&nbsp; 581 comments</a>
+    </div>
+    <div class="body-text">
+      <p>A writer’s case that the AI bubble may not exist pulled 348 points and 581 comments, a debate-to-vote ratio that tells its own story. The proposition was less a settled analysis than an invitation to contest the premise.</p><p>No evidence beyond the title is available here, so the Dispatch cannot adjudicate the argument. Its significance is the unresolved tension it exposes: technological momentum and market excess can be discussed together without producing consensus.</p>
+      
+    </div></div>
+        </div>
+      </div>
+      
+    <div class="section-label" style="margin-top:24px;">On Page 2 &nbsp;·&nbsp; Extended Coverage</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid #ccc;padding-top:16px;">
+      
+        <div style="padding:0 20px 0 0;border-right:1px solid #ddd;">
+          <div class="tag">Open Source · Desktop Linux</div>
+          <a href="2026-11-09-p2.html" style="text-decoration:none;color:inherit;">
+            <div style="font-family:'Playfair Display',serif;font-weight:700;font-size:16px;line-height:1.25;margin:4px 0 6px;">Dux Makes a Play for the Wayland Desktop</div>
+          </a>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#888;">▲ 298 · 104 comments &nbsp;·&nbsp; <a href="2026-11-09-p2.html" style="color:var(--dark-red);">Continue →</a></div>
+        </div>
+        <div style="padding:0 20px 0 0;border-right:1px solid #ddd;">
+          <div class="tag">Creative Tech · Audio</div>
+          <a href="2026-11-09-p2.html" style="text-decoration:none;color:inherit;">
+            <div style="font-family:'Playfair Display',serif;font-weight:700;font-size:16px;line-height:1.25;margin:4px 0 6px;">A New Instrument for Synthetic Voices</div>
+          </a>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#888;">▲ 245 · 36 comments &nbsp;·&nbsp; <a href="2026-11-09-p2.html" style="color:var(--dark-red);">Continue →</a></div>
+        </div>
+    </div>
+    </div>
+  </div>
+  <div class="page-nav"><a class="current" href="2026-11-09.html">Page 1</a>
+      <a  href="2026-11-09-p2.html">Page 2</a></div>
+  <footer>
+    <span>The Dispatch &nbsp;·&nbsp; Monday, November 9, 2026</span>
+    <span>Sources: Hacker News API &nbsp;·&nbsp; RSS Feeds &nbsp;·&nbsp; <a href="./index.html" style="color:inherit;text-decoration:underline;letter-spacing:.1em;">Archive</a></span>
+    <span>Generated 07:05 AM EST</span>
+  </footer>
+</div>
+</body>
+</html>
