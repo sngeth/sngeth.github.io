@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Dispatch — Wednesday, December 2, 2026 · Page 2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Lora:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400;500&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<style>
+  :root { --cream:#FAF7F2; --black:#0d0d0d; --dark-red:#8B1A1A; --mid:#555; --light:#ccc; --sidebar:#F3EFE8; }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--cream);color:var(--black);font-family:'Lora',Georgia,serif;font-size:15px;line-height:1.65;}
+  body::before{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");pointer-events:none;z-index:999;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px 48px;}
+  .top-bar{display:flex;justify-content:space-between;align-items:center;padding:10px 0 6px;border-bottom:1px solid var(--black);font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.08em;color:var(--mid);text-transform:uppercase;}
+  .masthead{text-align:center;padding:18px 0 12px;border-bottom:3px double var(--black);border-top:1px solid var(--black);margin-top:8px;}
+  .masthead-name{font-family:'UnifrakturMaguntia',cursive;font-size:clamp(48px,8vw,90px);line-height:1;color:var(--black);}
+  .masthead-tagline{font-family:'Lora',serif;font-style:italic;font-size:13px;color:var(--mid);margin:6px 0 8px;}
+  .masthead-meta{display:flex;justify-content:space-between;font-family:'IBM Plex Mono',monospace;font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--mid);}
+  .section-label{font-family:'IBM Plex Mono',monospace;font-size:9.5px;text-transform:uppercase;letter-spacing:.18em;color:var(--dark-red);font-weight:500;display:flex;align-items:center;gap:10px;margin:16px 0 10px;}
+  .section-label::after{content:'';flex:1;height:1px;background:var(--dark-red);opacity:.4;}
+  .main-grid{margin-top:4px;}
+  .hn-col{width:100%;}
+  .story-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;}
+  .lead{grid-column:1/3;padding-right:24px;border-right:1px solid var(--light);padding-bottom:24px;border-bottom:1px solid var(--light);}
+  .sec{grid-column:3/4;padding:0 20px 24px;border-right:1px solid var(--light);border-bottom:1px solid var(--light);}
+  .sec-alt{grid-column:4/5;padding:0 0 24px 20px;border-bottom:1px solid var(--light);}
+  .bot-row{grid-column:1/5;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;padding-top:18px;}
+  .tert{padding:0 20px;border-right:1px solid var(--light);}
+  .tert:first-child{padding-left:0;}
+  .tert:last-child{padding-right:0;border-right:none;}
+  .headline{font-family:'Playfair Display',serif;font-weight:900;line-height:1.1;letter-spacing:-.02em;margin-bottom:6px;position:relative;}
+  .permalink{color:var(--dark-red);text-decoration:none;font-size:9px;vertical-align:middle;margin-left:8px;opacity:0;transition:opacity .2s;font-family:'IBM Plex Mono',monospace;letter-spacing:0;cursor:pointer;position:relative;}
+  .headline:hover .permalink,.x-item:hover .permalink{opacity:.6;}
+  .permalink:hover{opacity:1!important;}
+  .permalink .copied{position:absolute;bottom:calc(100% + 4px);left:50%;transform:translateX(-50%);background:var(--black);color:var(--cream);padding:2px 8px;border-radius:3px;font-size:9px;white-space:nowrap;opacity:0;transition:opacity .3s;pointer-events:none;}
+  .permalink .copied.show{opacity:1;}
+  .headline:target,.x-item:target{background:linear-gradient(120deg,rgba(139,26,26,.07) 0%,transparent 100%);border-radius:2px;padding:2px 4px;margin:-2px -4px;}
+  .deck{font-family:'Playfair Display',serif;font-style:italic;font-size:15px;color:var(--mid);line-height:1.4;margin-bottom:10px;border-left:3px solid var(--dark-red);padding-left:12px;}
+  .byline{font-family:'IBM Plex Mono',monospace;font-size:9.5px;text-transform:uppercase;letter-spacing:.1em;color:var(--mid);margin-bottom:12px;display:flex;align-items:center;gap:8px;}
+  .byline::before{content:'';display:inline-block;width:24px;height:1px;background:var(--mid);}
+  .body-text{font-family:'Lora',serif;font-size:14.5px;line-height:1.72;color:#1a1a1a;}
+  .body-text p+p{margin-top:10px;}
+  .drop-cap::first-letter{font-family:'Playfair Display',serif;font-size:68px;font-weight:900;float:left;line-height:.78;margin:6px 8px -4px 0;color:var(--dark-red);}
+  .pull-quote{border-top:2px solid var(--black);border-bottom:1px solid var(--black);margin:14px 0;padding:10px 0;font-family:'Playfair Display',serif;font-style:italic;font-size:16px;line-height:1.4;color:var(--dark-red);}
+  .tag{display:inline-block;border:1px solid currentColor;padding:1px 5px;font-family:'IBM Plex Mono',monospace;font-size:8.5px;text-transform:uppercase;letter-spacing:.1em;color:var(--dark-red);margin-bottom:6px;}
+  .sidebar-label{font-family:'IBM Plex Mono',monospace;font-size:9.5px;text-transform:uppercase;letter-spacing:.18em;color:var(--dark-red);font-weight:500;border-bottom:1px solid var(--dark-red);padding-bottom:6px;margin-bottom:16px;}
+  .x-item{padding-bottom:16px;margin-bottom:16px;border-bottom:1px solid var(--light);}
+  .x-item:last-child{border-bottom:none;}
+  .x-handle{font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--dark-red);font-weight:500;letter-spacing:.05em;margin-bottom:4px;}
+  .x-handle::before{content:'𝕏 ';font-size:11px;}
+  .x-headline{font-family:'Playfair Display',serif;font-size:15px;font-weight:700;line-height:1.25;margin-bottom:6px;}
+  .x-body{font-family:'Lora',serif;font-size:13px;line-height:1.65;color:#2a2a2a;}
+  .page-two-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0 28px;align-items:start;}
+  .page-two-story{padding:0 0 28px;position:relative;}
+  .page-two-story::after{content:'';position:absolute;right:-14px;top:0;bottom:0;width:1px;background:var(--light);}
+  .page-two-story:nth-child(1){grid-column:1 / span 7;padding-right:6px;border-bottom:1px solid var(--light);}
+  .page-two-story:nth-child(2){grid-column:8 / span 5;padding-left:6px;border-bottom:1px solid var(--light);}
+  .page-two-story:nth-child(2)::after{display:none;}
+  .page-two-story:nth-child(n+3){grid-column:span 6;padding-top:20px;}
+  .page-two-story:nth-child(2n)::after{display:none;}
+  .page-two-story .headline{margin-bottom:8px;}
+  .page-two-story .body-text{max-width:62ch;}
+  .page-two-story.feature .headline{font-size:30px!important;}
+  .page-two-story.feature .deck{font-size:16px;}
+  .page-two-story.feature .body-text p:first-child::first-letter{font-family:'Playfair Display',serif;font-size:58px;font-weight:900;float:left;line-height:.82;margin:6px 8px -4px 0;color:var(--dark-red);}
+  .reading-list-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 24px;margin-top:14px;}
+  .reading-item{padding:18px 18px 16px;border-top:2px solid var(--black);border-bottom:1px solid var(--light);background:rgba(255,255,255,.4);min-height:100%;}
+  .reading-item .headline{font-size:19px!important;line-height:1.16;}
+  .reading-item .byline{margin-bottom:10px;}
+  .reading-item .body-text{font-size:13.5px;line-height:1.68;}
+  .page-nav{display:flex;justify-content:center;gap:24px;margin:32px 0 0;padding:16px 0;border-top:1px solid var(--light);border-bottom:1px solid var(--light);}
+  .page-nav a{font-family:'IBM Plex Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--dark-red);text-decoration:none;padding:6px 14px;border:1px solid var(--dark-red);}
+  .page-nav a:hover{background:var(--dark-red);color:#fff;}
+  .page-nav .current{background:var(--dark-red);color:#fff;}
+  footer{border-top:3px double var(--black);margin-top:32px;padding-top:10px;display:flex;justify-content:space-between;font-family:'IBM Plex Mono',monospace;font-size:9.5px;text-transform:uppercase;letter-spacing:.1em;color:var(--mid);}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+  .masthead{animation:fadeIn .6s ease both;}
+  .lead{animation:fadeIn .7s .1s ease both;}
+  .sec{animation:fadeIn .7s .2s ease both;}
+  .bot-row{animation:fadeIn .7s .3s ease both;}
+  .sec-alt{animation:fadeIn .7s .25s ease both;}
+  .page-two-story{animation:fadeIn .65s ease both;}
+  .page-two-story:nth-child(2){animation-delay:.08s;}
+  .page-two-story:nth-child(3){animation-delay:.16s;}
+  .page-two-story:nth-child(4){animation-delay:.24s;}
+  .reading-item{animation:fadeIn .65s ease both;}
+  @media(max-width:900px){
+    .hn-col{padding-right:0;border-right:none;}
+    .story-grid{grid-template-columns:1fr;}
+    .lead,.sec,.sec-alt{grid-column:1;padding:0 0 24px;border:none;border-bottom:1px solid var(--light);}
+    .bot-row{grid-template-columns:1fr;}
+    .tert{padding:0 0 20px;border-right:none;border-bottom:1px solid var(--light);}
+    .page-two-grid{grid-template-columns:1fr;gap:0;}
+    .page-two-story,.page-two-story:nth-child(1),.page-two-story:nth-child(2),.page-two-story:nth-child(n+3){grid-column:1;padding:0 0 24px;border-bottom:1px solid var(--light);}
+    .page-two-story::after{display:none;}
+    .page-two-story.feature .headline{font-size:24px!important;}
+    .reading-list-grid{grid-template-columns:1fr;gap:16px;}
+    .reading-item{padding:16px 0 14px;background:transparent;}
+  }
+  @media(min-width:901px) and (max-width:1180px){
+    .page-two-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;}
+    .page-two-story,.page-two-story:nth-child(1),.page-two-story:nth-child(2),.page-two-story:nth-child(n+3){grid-column:auto;padding:0 0 24px;border-bottom:1px solid var(--light);}
+    .page-two-story:nth-child(odd){padding-right:12px;}
+    .page-two-story:nth-child(even){padding-left:12px;}
+    .page-two-story::after{display:none;}
+    .page-two-story.feature .headline{font-size:26px!important;}
+    .reading-list-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  
+  <div class="top-bar">
+    <span>Vol. 447 &nbsp;·&nbsp; No. 357</span>
+    <span>⬥ &nbsp; Tech · Markets · Discourse &nbsp; ⬥</span>
+    <span>Page 2 of 2 &nbsp;·&nbsp; <a href="./index.html" style="color:inherit;text-decoration:none;">Archive ↗</a></span>
+  </div>
+  <div class="masthead">
+    <div class="masthead-name">The Dispatch</div>
+    <div class="masthead-tagline">"All the signal, none of the noise."</div>
+    <div class="masthead-meta">
+      <span>sngeth.github.io/dispatch</span>
+      <span style="color:var(--black);font-weight:500;">Wednesday, December 2, 2026</span>
+      <span>Powered by Codex &nbsp;·&nbsp; HN + RSS</span>
+    </div>
+  </div>
+  <div class="section-label" style="margin-top:16px;">Extended Coverage &nbsp;·&nbsp; Hacker News</div>
+  <div class="main-grid">
+    <div class="hn-col">
+      <div class="page-two-grid">
+        
+    <article class="page-two-story feature">
+      <div class="tag">Science · Computing</div>
+      <h2 class="headline" id="gamers-help-surface-an-ibd-lead" style="font-size:22px"><a href="https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers" target="_blank" style="color:inherit;text-decoration:none;">Gamers Help Surface an IBD Lead</a><span class="permalink" onclick="copyLink('gamers-help-surface-an-ibd-lead')" title="Copy link to this story">share<span class="copied">Copied!</span></span></h2>
+      <div class="deck">Large-scale play contributes to a search for bacteria tied to inflammatory bowel disease.</div>
+      <div class="byline"><a href="undefined" target="_blank" style="color:inherit;text-decoration:none;">▲ 290 pts &nbsp;·&nbsp; 105 comments</a></div>
+      <div class="body-text"><p>A study linking bacteria to inflammatory bowel disease, aided by millions of gamers, received 290 points and 105 comments. The striking element is the collaboration model: a scientific search became legible as a task that a distributed public could help advance.</p><p>The available headline does not settle what the finding will mean clinically. It does show why computational participation keeps expanding beyond software itself. When a problem can be broken into work that many people can do, the boundary between research audience and research apparatus begins to blur.</p></div>
+    </article>
+    <article class="page-two-story">
+      <div class="tag">AI · Design Tools</div>
+      <h2 class="headline" id="why-code-may-beat-generated-images" style="font-size:22px"><a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/" target="_blank" style="color:inherit;text-decoration:none;">Why Code May Beat Generated Images</a><span class="permalink" onclick="copyLink('why-code-may-beat-generated-images')" title="Copy link to this story">share<span class="copied">Copied!</span></span></h2>
+      <div class="deck">A case for AI illustrations whose underlying logic remains editable.</div>
+      <div class="byline"><a href="undefined" target="_blank" style="color:inherit;text-decoration:none;">▲ 268 pts &nbsp;·&nbsp; 137 comments</a></div>
+      <div class="body-text"><p>The claim that code-driven AI illustrations are more useful than images from image models won 268 points and 137 comments. The provocation is less about aesthetics than control: an illustration encoded as instructions can be inspected, altered, and reproduced in ways that a finished bitmap often cannot.</p><p>That distinction turns on usefulness. Image generation can produce a result; code can preserve a method. For technical explanations, diagrams, and evolving documents, the ability to revise the underlying structure may be more valuable than a single impressive output.</p></div>
+    </article>
+    <article class="page-two-story">
+      <div class="tag">AI · Biology</div>
+      <h2 class="headline" id="cellgemma-targets-the-biology-of-response" style="font-size:22px"><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/" target="_blank" style="color:inherit;text-decoration:none;">CellGemma Targets the Biology of Response</a><span class="permalink" onclick="copyLink('cellgemma-targets-the-biology-of-response')" title="Copy link to this story">share<span class="copied">Copied!</span></span></h2>
+      <div class="deck">Google’s model is pitched as a way to accelerate cancer research by predicting cellular change.</div>
+      <div class="byline"><a href="undefined" target="_blank" style="color:inherit;text-decoration:none;">▲ 258 pts &nbsp;·&nbsp; 72 comments</a></div>
+      <div class="body-text"><p>CellGemma, described as predicting cell responses to help accelerate cancer research, drew 258 points and 72 comments. The framing places machine learning in a domain where the desired outcome is not a fluent answer but a better hypothesis about a living system.</p><p>The key word is “help.” Research acceleration is a claim about the work around a model: which questions can be posed sooner, which possibilities can be narrowed, and which experiments still need to be run. The muted but substantial discussion reflects that more sober standard.</p></div>
+    </article>
+    <article class="page-two-story">
+      <div class="tag">Science · Theory</div>
+      <h2 class="headline" id="a-theory-of-behavior-beyond-the-obvious" style="font-size:22px"><a href="https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/" target="_blank" style="color:inherit;text-decoration:none;">A Theory of Behavior Beyond the Obvious</a><span class="permalink" onclick="copyLink('a-theory-of-behavior-beyond-the-obvious')" title="Copy link to this story">share<span class="copied">Copied!</span></span></h2>
+      <div class="deck">Michael Levin’s Platonic Space Hypothesis brings emergence back into view.</div>
+      <div class="byline"><a href="undefined" target="_blank" style="color:inherit;text-decoration:none;">▲ 221 pts &nbsp;·&nbsp; 153 comments</a></div>
+      <div class="body-text"><p>An account of Michael Levin’s “Platonic Space Hypothesis” and its effort to explain emergent behavior reached 221 points and 153 comments. That comment count reveals the attraction of a theory that tries to name what remains difficult to explain when simple parts produce complex conduct.</p><p>Emergence is where clean categories tend to fail. The discussion’s interest is itself part of the story: technical readers still make room for big conceptual frameworks, provided they offer a sharper way to ask why systems do more than their components seem to promise.</p></div>
+    </article>
+      </div>
+      
+  <div class="section-label" style="margin-top:28px;">From the Reading List &nbsp;·&nbsp; RSS</div>
+  <div class="reading-list-grid">
+    
+    <article class="reading-item" id="rss-dependent-choices-without-the-heavy-machinery">
+      <div class="tag">Programming &nbsp;·&nbsp; Haskell for All</div>
+      <div class="headline" style="font-size:18px;margin-bottom:6px;"><a href="https://haskellforall.com/2026/09/dependent-if-expressions" target="_blank" style="color:inherit;text-decoration:none;">Dependent Choices Without the Heavy Machinery</a><span class="permalink" onclick="copyLink('rss-dependent-choices-without-the-heavy-machinery')" title="Copy link to this article">share<span class="copied">Copied!</span></span></div>
+      <div class="byline">Haskell for All &nbsp;·&nbsp; </div>
+      <div class="body-text" style="font-size:13.5px;">Haskell for All presents a folklore technique for dependent-style if expressions without adopting dependent types outright. It matters because small language patterns can make advanced type ideas approachable before a team commits to a larger shift in tooling or theory.</div>
+    </article>
+    <article class="reading-item" id="rss-proving-record-concatenation-inference">
+      <div class="tag">Programming &nbsp;·&nbsp; Haskell for All</div>
+      <div class="headline" style="font-size:18px;margin-bottom:6px;"><a href="https://haskellforall.com/2026/07/mechanized-type-inference-for-record-concatenation" target="_blank" style="color:inherit;text-decoration:none;">Proving Record Concatenation Inference</a><span class="permalink" onclick="copyLink('rss-proving-record-concatenation-inference')" title="Copy link to this article">share<span class="copied">Copied!</span></span></div>
+      <div class="byline">Haskell for All &nbsp;·&nbsp; </div>
+      <div class="body-text" style="font-size:13.5px;">Haskell for All examines a type-inference algorithm for biased record concatenation. The value is not just another algorithm: mechanizing the account makes a subtle language feature easier to reason about, implement, and challenge.</div>
+    </article>
+    <article class="reading-item" id="rss-a-gentler-route-into-record-types">
+      <div class="tag">Programming &nbsp;·&nbsp; Haskell for All</div>
+      <div class="headline" style="font-size:18px;margin-bottom:6px;"><a href="https://haskellforall.com/2026/06/record-type-inference-for-dummies" target="_blank" style="color:inherit;text-decoration:none;">A Gentler Route Into Record Types</a><span class="permalink" onclick="copyLink('rss-a-gentler-route-into-record-types')" title="Copy link to this article">share<span class="copied">Copied!</span></span></div>
+      <div class="byline">Haskell for All &nbsp;·&nbsp; </div>
+      <div class="body-text" style="font-size:13.5px;">This Haskell for All tour aims to make record type inference less forbidding. That is significant because records sit at the intersection of ordinary data modeling and the type-system complexity that often surprises users later.</div>
+    </article>
+    <article class="reading-item" id="rss-when-preloading-makes-the-page-slower">
+      <div class="tag">Engineering &nbsp;·&nbsp; Thoughtbot</div>
+      <div class="headline" style="font-size:18px;margin-bottom:6px;"><a href="https://thoughtbot.com/blog/when-the-n-1-fix-becomes-the-problem" target="_blank" style="color:inherit;text-decoration:none;">When Preloading Makes the Page Slower</a><span class="permalink" onclick="copyLink('rss-when-preloading-makes-the-page-slower')" title="Copy link to this article">share<span class="copied">Copied!</span></span></div>
+      <div class="byline">Thoughtbot &nbsp;·&nbsp; </div>
+      <div class="body-text" style="font-size:13.5px;">Thoughtbot recounts an ActionText N+1 fix that was technically correct but made a home page dramatically slower, until the preload was removed. The 10-second-to-360-millisecond reversal is a useful warning: performance work must measure the whole query shape, not merely eliminate a named anti-pattern.</div>
+    </article>
+    <article class="reading-item" id="rss-manchester-s-ruby-group-goes-social">
+      <div class="tag">Engineering &nbsp;·&nbsp; Thoughtbot</div>
+      <div class="headline" style="font-size:18px;margin-bottom:6px;"><a href="https://thoughtbot.com/blog/nwrug-s-manchester-uk-december-2026-meeting-festive-social" target="_blank" style="color:inherit;text-decoration:none;">Manchester’s Ruby Group Goes Social</a><span class="permalink" onclick="copyLink('rss-manchester-s-ruby-group-goes-social')" title="Copy link to this article">share<span class="copied">Copied!</span></span></div>
+      <div class="byline">Thoughtbot &nbsp;·&nbsp; </div>
+      <div class="body-text" style="font-size:13.5px;">Thoughtbot announces NWRUG’s December festive social in Manchester, trading formal talks for conversation and drinks. Community gatherings matter because the maintenance of a technical scene is not limited to code or conference stages.</div>
+    </article>
+    <article class="reading-item" id="rss-ai-is-not-a-fundamental-force">
+      <div class="tag">Programming &nbsp;·&nbsp; Ryan Dahl (Rye)</div>
+      <div class="headline" style="font-size:18px;margin-bottom:6px;"><a href="https://ryelang.org/blog/posts/war-is-not-god-neither-is-ai/" target="_blank" style="color:inherit;text-decoration:none;">AI Is Not a Fundamental Force</a><span class="permalink" onclick="copyLink('rss-ai-is-not-a-fundamental-force')" title="Copy link to this article">share<span class="copied">Copied!</span></span></div>
+      <div class="byline">Ryan Dahl (Rye) &nbsp;·&nbsp; </div>
+      <div class="body-text" style="font-size:13.5px;">Ryan Dahl asks whether war and intelligence are fundamental forces or shadows cast by deeper realities, and where risk actually resides. The argument matters because AI discourse often smuggles metaphysics into operational questions about systems, incentives, and harm.</div>
+    </article>
+    <article class="reading-item" id="rss-the-cost-of-fewer-assumptions">
+      <div class="tag">Programming &nbsp;·&nbsp; Ryan Dahl (Rye)</div>
+      <div class="headline" style="font-size:18px;margin-bottom:6px;"><a href="https://ryelang.org/blog/posts/reducing_assumptions_but_exploding/" target="_blank" style="color:inherit;text-decoration:none;">The Cost of Fewer Assumptions</a><span class="permalink" onclick="copyLink('rss-the-cost-of-fewer-assumptions')" title="Copy link to this article">share<span class="copied">Copied!</span></span></div>
+      <div class="byline">Ryan Dahl (Rye) &nbsp;·&nbsp; </div>
+      <div class="body-text" style="font-size:13.5px;">Ryan Dahl contrasts elegant scripts built on many assumptions with code that reduces them at the cost of greater bulk. It is a durable engineering trade-off: robustness is often not a cleverer abstraction, but a more explicit account of the world.</div>
+    </article>
+    <article class="reading-item" id="rss-embedding-capability-limits-in-configuration">
+      <div class="tag">Programming &nbsp;·&nbsp; Ryan Dahl (Rye)</div>
+      <div class="headline" style="font-size:18px;margin-bottom:6px;"><a href="https://ryelang.org/blog/posts/whitelist-config-with-rye/" target="_blank" style="color:inherit;text-decoration:none;">Embedding Capability Limits in Configuration</a><span class="permalink" onclick="copyLink('rss-embedding-capability-limits-in-configuration')" title="Copy link to this article">share<span class="copied">Copied!</span></span></div>
+      <div class="byline">Ryan Dahl (Rye) &nbsp;·&nbsp; </div>
+      <div class="body-text" style="font-size:13.5px;">Ryan Dahl explores embedding Rye in Go and using a capability-based model to allowlist what configuration can do. The significance is architectural: configuration is executable power in disguise, and bounding that power can be safer than trusting convention.</div>
+    </article>
+    <article class="reading-item" id="rss-vitalik-revisits-the-sura-argument">
+      <div class="tag">Crypto &nbsp;·&nbsp; Vitalik Buterin</div>
+      <div class="headline" style="font-size:18px;margin-bottom:6px;"><a href="https://vitalik.ca/general/2026/11/28/contra_scott_on_sura.html" target="_blank" style="color:inherit;text-decoration:none;">Vitalik Revisits the SURA Argument</a><span class="permalink" onclick="copyLink('rss-vitalik-revisits-the-sura-argument')" title="Copy link to this article">share<span class="copied">Copied!</span></span></div>
+      <div class="byline">Vitalik Buterin &nbsp;·&nbsp; </div>
+      <div class="body-text" style="font-size:13.5px;">Vitalik Buterin publishes a response framed as a disagreement with Scott on SURA. With no supplied summary, the useful signal is the subject itself: public technical argument remains part of how ideas are stress-tested in crypto.</div>
+    </article>
+    <article class="reading-item" id="rss-a-look-at-open-source-chips">
+      <div class="tag">Crypto &nbsp;·&nbsp; Vitalik Buterin</div>
+      <div class="headline" style="font-size:18px;margin-bottom:6px;"><a href="https://vitalik.ca/general/2026/11/26/a_shallow_dive_into_open-source_chip_design.html" target="_blank" style="color:inherit;text-decoration:none;">A Look at Open-Source Chips</a><span class="permalink" onclick="copyLink('rss-a-look-at-open-source-chips')" title="Copy link to this article">share<span class="copied">Copied!</span></span></div>
+      <div class="byline">Vitalik Buterin &nbsp;·&nbsp; </div>
+      <div class="body-text" style="font-size:13.5px;">Vitalik Buterin takes a shallow dive into open-source chip design. The topic matters because openness at the hardware layer changes the practical limits of auditability, experimentation, and who can participate in the stack beneath software.</div>
+    </article>
+    <article class="reading-item" id="rss-a-case-for-digital-minimalism">
+      <div class="tag">Crypto &nbsp;·&nbsp; Vitalik Buterin</div>
+      <div class="headline" style="font-size:18px;margin-bottom:6px;"><a href="https://vitalik.ca/general/2026/10/31/digital_minimalism.html" target="_blank" style="color:inherit;text-decoration:none;">A Case for Digital Minimalism</a><span class="permalink" onclick="copyLink('rss-a-case-for-digital-minimalism')" title="Copy link to this article">share<span class="copied">Copied!</span></span></div>
+      <div class="byline">Vitalik Buterin &nbsp;·&nbsp; </div>
+      <div class="body-text" style="font-size:13.5px;">Vitalik Buterin writes on digital minimalism. The significance lies in the tension it names: technical abundance can widen access and possibility while making attention itself the scarce resource that needs deliberate protection.</div>
+    </article>
+    <article class="reading-item" id="rss-fowler-s-november-fragments">
+      <div class="tag">Engineering &nbsp;·&nbsp; Martin Fowler</div>
+      <div class="headline" style="font-size:18px;margin-bottom:6px;"><a href="https://martinfowler.com/fragments/2026-11-20.html" target="_blank" style="color:inherit;text-decoration:none;">Fowler’s November Fragments</a><span class="permalink" onclick="copyLink('rss-fowler-s-november-fragments')" title="Copy link to this article">share<span class="copied">Copied!</span></span></div>
+      <div class="byline">Martin Fowler &nbsp;·&nbsp; </div>
+      <div class="body-text" style="font-size:13.5px;">Martin Fowler’s latest Fragments entry gathers observations from November 20. Such short-form notes matter as a record of engineering thought in motion, before every useful idea has become a full-length essay or formal pattern.</div>
+    </article>
+    <article class="reading-item" id="rss-making-data-contracts-explicit">
+      <div class="tag">Engineering &nbsp;·&nbsp; Martin Fowler</div>
+      <div class="headline" style="font-size:18px;margin-bottom:6px;"><a href="https://martinfowler.com/articles/data-contracts.html" target="_blank" style="color:inherit;text-decoration:none;">Making Data Contracts Explicit</a><span class="permalink" onclick="copyLink('rss-making-data-contracts-explicit')" title="Copy link to this article">share<span class="copied">Copied!</span></span></div>
+      <div class="byline">Martin Fowler &nbsp;·&nbsp; </div>
+      <div class="body-text" style="font-size:13.5px;">Martin Fowler writes about data contracts. The subject is consequential because interfaces between producers and consumers fail most expensively when their assumptions remain undocumented and unenforced.</div>
+    </article>
+    <article class="reading-item" id="rss-tests-for-repeatable-simulations">
+      <div class="tag">Engineering &nbsp;·&nbsp; Martin Fowler</div>
+      <div class="headline" style="font-size:18px;margin-bottom:6px;"><a href="https://martinfowler.com/articles/deterministic-simulation-testing.html" target="_blank" style="color:inherit;text-decoration:none;">Tests for Repeatable Simulations</a><span class="permalink" onclick="copyLink('rss-tests-for-repeatable-simulations')" title="Copy link to this article">share<span class="copied">Copied!</span></span></div>
+      <div class="byline">Martin Fowler &nbsp;·&nbsp; </div>
+      <div class="body-text" style="font-size:13.5px;">Martin Fowler examines deterministic simulation testing. It matters because simulations only earn trust when failures can be reproduced, inspected, and separated from the incidental noise of nondeterministic execution.</div>
+    </article>
+  </div>
+    </div>
+  </div>
+  <div class="page-nav"><a  href="2026-12-02.html">Page 1</a>
+      <a class="current" href="2026-12-02-p2.html">Page 2</a></div>
+  <footer>
+    <span>The Dispatch &nbsp;·&nbsp; Wednesday, December 2, 2026</span>
+    <span>Sources: Hacker News API &nbsp;·&nbsp; RSS Feeds &nbsp;·&nbsp; <a href="./index.html" style="color:inherit;text-decoration:underline;letter-spacing:.1em;">Archive</a></span>
+    <span>Generated 07:05 AM EST</span>
+  </footer>
+</div>
+</body>
+</html>
