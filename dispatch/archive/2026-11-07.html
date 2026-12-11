@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Dispatch — Saturday, November 7, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Lora:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400;500&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<style>
+  :root { --cream:#FAF7F2; --black:#0d0d0d; --dark-red:#8B1A1A; --mid:#555; --light:#ccc; --sidebar:#F3EFE8; }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--cream);color:var(--black);font-family:'Lora',Georgia,serif;font-size:15px;line-height:1.65;}
+  body::before{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");pointer-events:none;z-index:999;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px 48px;}
+  .top-bar{display:flex;justify-content:space-between;align-items:center;padding:10px 0 6px;border-bottom:1px solid var(--black);font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.08em;color:var(--mid);text-transform:uppercase;}
+  .masthead{text-align:center;padding:18px 0 12px;border-bottom:3px double var(--black);border-top:1px solid var(--black);margin-top:8px;}
+  .masthead-name{font-family:'UnifrakturMaguntia',cursive;font-size:clamp(48px,8vw,90px);line-height:1;color:var(--black);}
+  .masthead-tagline{font-family:'Lora',serif;font-style:italic;font-size:13px;color:var(--mid);margin:6px 0 8px;}
+  .masthead-meta{display:flex;justify-content:space-between;font-family:'IBM Plex Mono',monospace;font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--mid);}
+  .section-label{font-family:'IBM Plex Mono',monospace;font-size:9.5px;text-transform:uppercase;letter-spacing:.18em;color:var(--dark-red);font-weight:500;display:flex;align-items:center;gap:10px;margin:16px 0 10px;}
+  .section-label::after{content:'';flex:1;height:1px;background:var(--dark-red);opacity:.4;}
+  .main-grid{margin-top:4px;}
+  .hn-col{width:100%;}
+  .story-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;}
+  .lead{grid-column:1/3;padding-right:24px;border-right:1px solid var(--light);padding-bottom:24px;border-bottom:1px solid var(--light);}
+  .sec{grid-column:3/4;padding:0 20px 24px;border-right:1px solid var(--light);border-bottom:1px solid var(--light);}
+  .sec-alt{grid-column:4/5;padding:0 0 24px 20px;border-bottom:1px solid var(--light);}
+  .bot-row{grid-column:1/5;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;padding-top:18px;}
+  .tert{padding:0 20px;border-right:1px solid var(--light);}
+  .tert:first-child{padding-left:0;}
+  .tert:last-child{padding-right:0;border-right:none;}
+  .headline{font-family:'Playfair Display',serif;font-weight:900;line-height:1.1;letter-spacing:-.02em;margin-bottom:6px;position:relative;}
+  .permalink{color:var(--dark-red);text-decoration:none;font-size:9px;vertical-align:middle;margin-left:8px;opacity:0;transition:opacity .2s;font-family:'IBM Plex Mono',monospace;letter-spacing:0;cursor:pointer;position:relative;}
+  .headline:hover .permalink,.x-item:hover .permalink{opacity:.6;}
+  .permalink:hover{opacity:1!important;}
+  .permalink .copied{position:absolute;bottom:calc(100% + 4px);left:50%;transform:translateX(-50%);background:var(--black);color:var(--cream);padding:2px 8px;border-radius:3px;font-size:9px;white-space:nowrap;opacity:0;transition:opacity .3s;pointer-events:none;}
+  .permalink .copied.show{opacity:1;}
+  .headline:target,.x-item:target{background:linear-gradient(120deg,rgba(139,26,26,.07) 0%,transparent 100%);border-radius:2px;padding:2px 4px;margin:-2px -4px;}
+  .deck{font-family:'Playfair Display',serif;font-style:italic;font-size:15px;color:var(--mid);line-height:1.4;margin-bottom:10px;border-left:3px solid var(--dark-red);padding-left:12px;}
+  .byline{font-family:'IBM Plex Mono',monospace;font-size:9.5px;text-transform:uppercase;letter-spacing:.1em;color:var(--mid);margin-bottom:12px;display:flex;align-items:center;gap:8px;}
+  .byline::before{content:'';display:inline-block;width:24px;height:1px;background:var(--mid);}
+  .body-text{font-family:'Lora',serif;font-size:14.5px;line-height:1.72;color:#1a1a1a;}
+  .body-text p+p{margin-top:10px;}
+  .drop-cap::first-letter{font-family:'Playfair Display',serif;font-size:68px;font-weight:900;float:left;line-height:.78;margin:6px 8px -4px 0;color:var(--dark-red);}
+  .pull-quote{border-top:2px solid var(--black);border-bottom:1px solid var(--black);margin:14px 0;padding:10px 0;font-family:'Playfair Display',serif;font-style:italic;font-size:16px;line-height:1.4;color:var(--dark-red);}
+  .tag{display:inline-block;border:1px solid currentColor;padding:1px 5px;font-family:'IBM Plex Mono',monospace;font-size:8.5px;text-transform:uppercase;letter-spacing:.1em;color:var(--dark-red);margin-bottom:6px;}
+  .sidebar-label{font-family:'IBM Plex Mono',monospace;font-size:9.5px;text-transform:uppercase;letter-spacing:.18em;color:var(--dark-red);font-weight:500;border-bottom:1px solid var(--dark-red);padding-bottom:6px;margin-bottom:16px;}
+  .x-item{padding-bottom:16px;margin-bottom:16px;border-bottom:1px solid var(--light);}
+  .x-item:last-child{border-bottom:none;}
+  .x-handle{font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--dark-red);font-weight:500;letter-spacing:.05em;margin-bottom:4px;}
+  .x-handle::before{content:'𝕏 ';font-size:11px;}
+  .x-headline{font-family:'Playfair Display',serif;font-size:15px;font-weight:700;line-height:1.25;margin-bottom:6px;}
+  .x-body{font-family:'Lora',serif;font-size:13px;line-height:1.65;color:#2a2a2a;}
+  .page-two-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0 28px;align-items:start;}
+  .page-two-story{padding:0 0 28px;position:relative;}
+  .page-two-story::after{content:'';position:absolute;right:-14px;top:0;bottom:0;width:1px;background:var(--light);}
+  .page-two-story:nth-child(1){grid-column:1 / span 7;padding-right:6px;border-bottom:1px solid var(--light);}
+  .page-two-story:nth-child(2){grid-column:8 / span 5;padding-left:6px;border-bottom:1px solid var(--light);}
+  .page-two-story:nth-child(2)::after{display:none;}
+  .page-two-story:nth-child(n+3){grid-column:span 6;padding-top:20px;}
+  .page-two-story:nth-child(2n)::after{display:none;}
+  .page-two-story .headline{margin-bottom:8px;}
+  .page-two-story .body-text{max-width:62ch;}
+  .page-two-story.feature .headline{font-size:30px!important;}
+  .page-two-story.feature .deck{font-size:16px;}
+  .page-two-story.feature .body-text p:first-child::first-letter{font-family:'Playfair Display',serif;font-size:58px;font-weight:900;float:left;line-height:.82;margin:6px 8px -4px 0;color:var(--dark-red);}
+  .reading-list-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 24px;margin-top:14px;}
+  .reading-item{padding:18px 18px 16px;border-top:2px solid var(--black);border-bottom:1px solid var(--light);background:rgba(255,255,255,.4);min-height:100%;}
+  .reading-item .headline{font-size:19px!important;line-height:1.16;}
+  .reading-item .byline{margin-bottom:10px;}
+  .reading-item .body-text{font-size:13.5px;line-height:1.68;}
+  .page-nav{display:flex;justify-content:center;gap:24px;margin:32px 0 0;padding:16px 0;border-top:1px solid var(--light);border-bottom:1px solid var(--light);}
+  .page-nav a{font-family:'IBM Plex Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--dark-red);text-decoration:none;padding:6px 14px;border:1px solid var(--dark-red);}
+  .page-nav a:hover{background:var(--dark-red);color:#fff;}
+  .page-nav .current{background:var(--dark-red);color:#fff;}
+  footer{border-top:3px double var(--black);margin-top:32px;padding-top:10px;display:flex;justify-content:space-between;font-family:'IBM Plex Mono',monospace;font-size:9.5px;text-transform:uppercase;letter-spacing:.1em;color:var(--mid);}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+  .masthead{animation:fadeIn .6s ease both;}
+  .lead{animation:fadeIn .7s .1s ease both;}
+  .sec{animation:fadeIn .7s .2s ease both;}
+  .bot-row{animation:fadeIn .7s .3s ease both;}
+  .sec-alt{animation:fadeIn .7s .25s ease both;}
+  .page-two-story{animation:fadeIn .65s ease both;}
+  .page-two-story:nth-child(2){animation-delay:.08s;}
+  .page-two-story:nth-child(3){animation-delay:.16s;}
+  .page-two-story:nth-child(4){animation-delay:.24s;}
+  .reading-item{animation:fadeIn .65s ease both;}
+  @media(max-width:900px){
+    .hn-col{padding-right:0;border-right:none;}
+    .story-grid{grid-template-columns:1fr;}
+    .lead,.sec,.sec-alt{grid-column:1;padding:0 0 24px;border:none;border-bottom:1px solid var(--light);}
+    .bot-row{grid-template-columns:1fr;}
+    .tert{padding:0 0 20px;border-right:none;border-bottom:1px solid var(--light);}
+    .page-two-grid{grid-template-columns:1fr;gap:0;}
+    .page-two-story,.page-two-story:nth-child(1),.page-two-story:nth-child(2),.page-two-story:nth-child(n+3){grid-column:1;padding:0 0 24px;border-bottom:1px solid var(--light);}
+    .page-two-story::after{display:none;}
+    .page-two-story.feature .headline{font-size:24px!important;}
+    .reading-list-grid{grid-template-columns:1fr;gap:16px;}
+    .reading-item{padding:16px 0 14px;background:transparent;}
+  }
+  @media(min-width:901px) and (max-width:1180px){
+    .page-two-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;}
+    .page-two-story,.page-two-story:nth-child(1),.page-two-story:nth-child(2),.page-two-story:nth-child(n+3){grid-column:auto;padding:0 0 24px;border-bottom:1px solid var(--light);}
+    .page-two-story:nth-child(odd){padding-right:12px;}
+    .page-two-story:nth-child(even){padding-left:12px;}
+    .page-two-story::after{display:none;}
+    .page-two-story.feature .headline{font-size:26px!important;}
+    .reading-list-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  
+  <div class="top-bar">
+    <span>Vol. 422 &nbsp;·&nbsp; No. 382</span>
+    <span>⬥ &nbsp; Tech · Markets · Discourse &nbsp; ⬥</span>
+    <span>Page 1 of 2 &nbsp;·&nbsp; <a href="./index.html" style="color:inherit;text-decoration:none;">Archive ↗</a></span>
+  </div>
+  <div class="masthead">
+    <div class="masthead-name">The Dispatch</div>
+    <div class="masthead-tagline">"All the signal, none of the noise."</div>
+    <div class="masthead-meta">
+      <span>sngeth.github.io/dispatch</span>
+      <span style="color:var(--black);font-weight:500;">Saturday, November 7, 2026</span>
+      <span>Powered by Codex &nbsp;·&nbsp; HN + RSS</span>
+    </div>
+  </div>
+  
+  <div class="section-label">Hacker News &nbsp;·&nbsp; Top Dispatches</div>
+  <div class="main-grid">
+    <div class="hn-col">
+      <div class="story-grid">
+        <div class="lead">
+    <div class="tag">Business · Electric Vehicles</div>
+    <h1 class="headline" id="tesla-prepares-to-retire-the-cybertruck" style="font-size:34px"><a href="https://www.nbcnews.com/tech/tech-news/tesla-wind-cybertruck-production-years-poor-sales-markets-rcna607817" target="_blank" style="color:inherit;text-decoration:none;">Tesla Prepares to Retire the Cybertruck</a><span class="permalink" onclick="copyLink('tesla-prepares-to-retire-the-cybertruck')" title="Copy link to this story">share<span class="copied">Copied!</span></span></h1>
+    <div class="deck">A high-profile electric pickup reaches its apparent end after years of weak market traction.</div>
+    <div class="byline">
+      <a href="undefined" target="_blank" style="color:inherit;text-decoration:none;">▲ 1037 pts &nbsp;·&nbsp; 1886 comments</a>
+    </div>
+    <div class="body-text">
+      <p class="drop-cap">Tesla is reported to be winding down Cybertruck production, an abrupt turn for a vehicle introduced as a statement of industrial ambition. The item drew 1,037 Hacker News points and 1,886 comments, making it a proxy for wider questions about Tesla’s product and brand strategy.</p><p>The available report frames the decision around poor sales and market conditions. Beyond that, the evidence is thin—but the scale of discussion suggests readers see the Cybertruck not merely as one discontinued model, but as a test of whether spectacle reliably becomes a durable product line.</p>
+      <div class="pull-quote">A vehicle built to look like the future may be leaving the line as a warning about it.</div>
+    </div></div>
+        <div class="sec">
+    <div class="tag">Programming · Developer Tools</div>
+    <h2 class="headline" id="ghostty-s-library-layer-reaches-version-1-0" style="font-size:21px"><a href="https://mitchellh.com/writing/libghostty-1-0" target="_blank" style="color:inherit;text-decoration:none;">Ghostty’s Library Layer Reaches Version 1.0</a><span class="permalink" onclick="copyLink('ghostty-s-library-layer-reaches-version-1-0')" title="Copy link to this story">share<span class="copied">Copied!</span></span></h2>
+    <div class="deck">The terminal project’s reusable core arrives as an independent developer-facing release.</div>
+    <div class="byline">
+      <a href="undefined" target="_blank" style="color:inherit;text-decoration:none;">▲ 712 pts &nbsp;·&nbsp; 116 comments</a>
+    </div>
+    <div class="body-text">
+      <p>Libghostty 1.0 turns a terminal project’s underlying machinery into a named release of its own. The Hacker News post collected 712 points and 116 comments, signaling interest in terminal infrastructure becoming useful beyond its original application.</p><p>Version numbers are promises about interfaces as much as code. The title does not establish what guarantees the library makes, but it does mark a transition from an internal component toward software other projects may consider building upon.</p>
+      
+    </div></div>
+        <div class="sec-alt">
+    <div class="tag">AI · Evaluation</div>
+    <h2 class="headline" id="a-cheaper-route-to-model-judge-accuracy" style="font-size:21px"><a href="https://hightouch.com/blog/llm-judges-identity-resolution" target="_blank" style="color:inherit;text-decoration:none;">A Cheaper Route to Model-Judge Accuracy</a><span class="permalink" onclick="copyLink('a-cheaper-route-to-model-judge-accuracy')" title="Copy link to this story">share<span class="copied">Copied!</span></span></h2>
+    <div class="deck">An identity-resolution experiment argues that selective help from Opus can cut costs sharply.</div>
+    <div class="byline">
+      <a href="undefined" target="_blank" style="color:inherit;text-decoration:none;">▲ 502 pts &nbsp;·&nbsp; 118 comments</a>
+    </div>
+    <div class="body-text">
+      <p>A post about a Jev system asking Opus for help claims Opus-level accuracy at four times lower cost. With 502 points and 118 comments on Hacker News, the pitch landed in a community preoccupied with the price of putting capable models into production loops.</p><p>The important idea is architectural: reserve an expensive capability for uncertain cases and let a cheaper process carry the rest. The title supplies a reported result, not the methodology, so the savings should be read as an experiment rather than a general law.</p>
+      
+    </div></div>
+        <div class="bot-row">
+          <div class="tert">
+    <div class="tag">Infrastructure · Aviation</div>
+    <h2 class="headline" id="faa-sets-a-2028-exit-for-air-traffic-floppies" style="font-size:19px"><a href="https://www.reuters.com/world/us/us-faa-says-it-will-phase-out-floppy-disks-air-traffic-control-by-2028-2026-11-05/" target="_blank" style="color:inherit;text-decoration:none;">FAA Sets a 2028 Exit for Air-Traffic Floppies</a><span class="permalink" onclick="copyLink('faa-sets-a-2028-exit-for-air-traffic-floppies')" title="Copy link to this story">share<span class="copied">Copied!</span></span></h2>
+    <div class="deck">A dated storage medium remains visible inside one of aviation’s most consequential technology estates.</div>
+    <div class="byline">
+      <a href="undefined" target="_blank" style="color:inherit;text-decoration:none;">▲ 348 pts &nbsp;·&nbsp; 284 comments</a>
+    </div>
+    <div class="body-text">
+      <p>The FAA says it will phase floppy disks out of air traffic control by 2028. The story’s 348 points and 284 comments reflect a familiar tension: critical systems are judged by continuity and safety, while public imagination judges them by the age of visible components.</p><p>The announced deadline gives modernization a concrete horizon. The supplied metadata does not explain the replacement plan or operational constraints, but it is a reminder that legacy technology often survives because changing it is harder than recognizing it as old.</p>
+      
+    </div></div><div class="tert">
+    <div class="tag">Security · Virtualization</div>
+    <h2 class="headline" id="firecracker-escape-research-tests-a-cloud-boundary" style="font-size:19px"><a href="https://pwn.ai/blog/firecracker-escape" target="_blank" style="color:inherit;text-decoration:none;">Firecracker Escape Research Tests a Cloud Boundary</a><span class="permalink" onclick="copyLink('firecracker-escape-research-tests-a-cloud-boundary')" title="Copy link to this story">share<span class="copied">Copied!</span></span></h2>
+    <div class="deck">PwnEscape Part 2 puts a virtualization isolation failure at the center of a security discussion.</div>
+    <div class="byline">
+      <a href="undefined" target="_blank" style="color:inherit;text-decoration:none;">▲ 248 pts &nbsp;·&nbsp; 109 comments</a>
+    </div>
+    <div class="body-text">
+      <p>PwnEscape Part 2 is presented as a Firecracker VM escape, putting the focus on a boundary cloud systems rely on to divide workloads. The post earned 248 points and 109 comments, substantial engagement for research concerning an isolation layer.</p><p>A VM escape matters because it describes a category of failure with consequences beyond one process. The source metadata specifies neither exploit conditions nor mitigations, so the news value is the reported research claim and the scrutiny it is attracting—not a conclusion about any particular deployment.</p>
+      
+    </div></div><div class="tert">
+    <div class="tag">Business · Housing Technology</div>
+    <h2 class="headline" id="realpage-rent-case-ends-with-nearly-360m-for-renters" style="font-size:19px"><a href="https://www.multifamilydive.com/news/realpage-rent-pricing-case-360m-renters/873553/" target="_blank" style="color:inherit;text-decoration:none;">RealPage Rent Case Ends With Nearly $360M for Renters</a><span class="permalink" onclick="copyLink('realpage-rent-case-ends-with-nearly-360m-for-renters')" title="Copy link to this story">share<span class="copied">Copied!</span></span></h2>
+    <div class="deck">A settlement closes a major dispute over rent-pricing software and market power.</div>
+    <div class="byline">
+      <a href="undefined" target="_blank" style="color:inherit;text-decoration:none;">▲ 136 pts &nbsp;·&nbsp; 71 comments</a>
+    </div>
+    <div class="body-text">
+      <p>A case involving RealPage’s rent-pricing software has wrapped with nearly $360 million directed to renters, according to the linked report. The Hacker News discussion reached 136 points and 71 comments, bringing a housing-market dispute into a forum accustomed to treating software as infrastructure.</p><p>The outcome underscores that pricing systems can become public-policy objects when they shape basic necessities. The metadata does not establish the settlement’s terms or legal reasoning, but the reported sum makes the case a reference point in arguments about algorithmic coordination.</p>
+      
+    </div></div>
+        </div>
+      </div>
+      
+    <div class="section-label" style="margin-top:24px;">On Page 2 &nbsp;·&nbsp; Extended Coverage</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid #ccc;padding-top:16px;">
+      
+        <div style="padding:0 20px 0 0;border-right:1px solid #ddd;">
+          <div class="tag">Science · Archaeology</div>
+          <a href="2026-11-07-p2.html" style="text-decoration:none;color:inherit;">
+            <div style="font-family:'Playfair Display',serif;font-weight:700;font-size:16px;line-height:1.25;margin:4px 0 6px;">Akrotiri Offers Greece Its Own Ash-Buried Time Capsule</div>
+          </a>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#888;">▲ 123 · 11 comments &nbsp;·&nbsp; <a href="2026-11-07-p2.html" style="color:var(--dark-red);">Continue →</a></div>
+        </div>
+        <div style="padding:0 20px 0 0;border-right:1px solid #ddd;">
+          <div class="tag">AI · Privacy</div>
+          <a href="2026-11-07-p2.html" style="text-decoration:none;color:inherit;">
+            <div style="font-family:'Playfair Display',serif;font-weight:700;font-size:16px;line-height:1.25;margin:4px 0 6px;">An Undocumented Mac Classifier Raises Personal-Data Questions</div>
+          </a>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#888;">▲ 122 · 44 comments &nbsp;·&nbsp; <a href="2026-11-07-p2.html" style="color:var(--dark-red);">Continue →</a></div>
+        </div>
+    </div>
+    </div>
+  </div>
+  <div class="page-nav"><a class="current" href="2026-11-07.html">Page 1</a>
+      <a  href="2026-11-07-p2.html">Page 2</a></div>
+  <footer>
+    <span>The Dispatch &nbsp;·&nbsp; Saturday, November 7, 2026</span>
+    <span>Sources: Hacker News API &nbsp;·&nbsp; RSS Feeds &nbsp;·&nbsp; <a href="./index.html" style="color:inherit;text-decoration:underline;letter-spacing:.1em;">Archive</a></span>
+    <span>Generated 07:05 AM EST</span>
+  </footer>
+</div>
+</body>
+</html>
