@@ -1,3 +1,53 @@
+- title: Unpatched critical vulnerabilities in orjson
+  url: "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
+  date: 2026-12-11
+  source: Simon Willison
+  category: ai
+- title: GPT-6.3 Astra
+  url: "https://openai.com/index/introducing-gpt-6-3-astra/"
+  date: 2026-12-11
+  source: Hacker News Best
+  category: programming
+- title: "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead"
+  url: "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/"
+  date: 2026-12-11
+  source: Hacker News Best
+  category: programming
+- title: UK police are using phone-extraction technology against activists
+  url: "https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists/"
+  date: 2026-12-11
+  source: Hacker News Best
+  category: programming
+- title: Stop the STOP CSAM Act
+  url: "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/"
+  date: 2026-12-11
+  source: Hacker News Best
+  category: programming
+- title: "HashiCorp hasn't updated about the breach since 44 hours"
+  url: "https://twitter.com/GergelyOrosz/status/2131369752366821563"
+  date: 2026-12-11
+  source: Hacker News Best
+  category: programming
+- title: "The vindication of Ernst Mach?"
+  url: "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us"
+  date: 2026-12-11
+  source: Aeon
+  category: philosophy
+- title: The Myth of Closure
+  url: "https://www.themarginalian.org/2026/12/10/iris-murdoch-the-sea-the-sea/"
+  date: 2026-12-11
+  source: The Marginalian
+  category: philosophy
+- title: "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)"
+  url: "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/"
+  date: 2026-12-10
+  source: Simon Willison
+  category: ai
+- title: sqlite-utils 4.3
+  url: "https://simonwillison.net/2026/Dec/10/sqlite-utils/"
+  date: 2026-12-10
+  source: Simon Willison
+  category: ai
 - title: Quoting Claude Model 4
   url: "https://simonwillison.net/2026/Dec/10/claude-model-4/"
   date: 2026-12-10
@@ -8,31 +58,6 @@
   date: 2026-12-10
   source: Simon Willison
   category: ai
-- title: DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO
-  url: "https://maccus.fr/en/deepseek-ipo-250-billion/"
-  date: 2026-12-10
-  source: Hacker News Best
-  category: programming
-- title: "Private equity is making pet care worse, vets and owners say"
-  url: "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care"
-  date: 2026-12-10
-  source: Hacker News Best
-  category: programming
-- title: Gemini Transcribe 1
-  url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
-  date: 2026-12-10
-  source: Hacker News Best
-  category: programming
-- title: Qwen-SVG
-  url: "https://github.com/QwenLM/Qwen-SVG"
-  date: 2026-12-10
-  source: Hacker News Best
-  category: programming
-- title: GitHub Sponsors took a $1k fee on a $1k donation
-  url: "https://hyperknot.com/blog/github-sponsors-fee-bug/"
-  date: 2026-12-10
-  source: Hacker News Best
-  category: programming
 - title: Ani
   url: "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one"
   date: 2026-12-10
@@ -53,21 +78,6 @@
   date: 2026-12-10
   source: The Marginalian
   category: philosophy
-- title: Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)
-  url: "https://simonwillison.net/2026/Dec/9/running-local-llms/"
-  date: 2026-12-09
-  source: Simon Willison
-  category: ai
-- title: datasette-llama-server-mac 1.1.1a0
-  url: "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/"
-  date: 2026-12-09
-  source: Simon Willison
-  category: ai
-- title: datasette-llama-server 0.1a0
-  url: "https://simonwillison.net/2026/Dec/9/datasette-llama-server/"
-  date: 2026-12-09
-  source: Simon Willison
-  category: ai
 - title: The mystery of ‘Green Arabia’
   url: "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration"
   date: 2026-12-09
@@ -87,16 +97,6 @@
   url: "https://www.themarginalian.org/2026/12/08/emily-ogden-bird/"
   date: 2026-12-08
   source: The Marginalian
-  category: philosophy
-- title: "An Introvert’s Field Guide to Friendship: Thoreau on the Challenges and Rewards of Candid Connection"
-  url: "https://www.themarginalian.org/2026/12/07/thoreau-friendship/"
-  date: 2026-12-08
-  source: The Marginalian
-  category: philosophy
-- title: The roots weaver
-  url: "https://aeon.co/videos/dexterity-yields-beauty-in-the-ancient-indigenous-art-of-grass-weaving"
-  date: 2026-12-07
-  source: Aeon
   category: philosophy
 - title: Notes on the discrete Fourier transform (DFT)
   url: "https://eli.thegreenplace.net/2026/notes-on-the-discrete-fourier-transform-dft/"
