@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Dispatch — Friday, December 4, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Lora:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400;500&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<style>
+  :root { --cream:#FAF7F2; --black:#0d0d0d; --dark-red:#8B1A1A; --mid:#555; --light:#ccc; --sidebar:#F3EFE8; }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--cream);color:var(--black);font-family:'Lora',Georgia,serif;font-size:15px;line-height:1.65;}
+  body::before{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");pointer-events:none;z-index:999;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px 48px;}
+  .top-bar{display:flex;justify-content:space-between;align-items:center;padding:10px 0 6px;border-bottom:1px solid var(--black);font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.08em;color:var(--mid);text-transform:uppercase;}
+  .masthead{text-align:center;padding:18px 0 12px;border-bottom:3px double var(--black);border-top:1px solid var(--black);margin-top:8px;}
+  .masthead-name{font-family:'UnifrakturMaguntia',cursive;font-size:clamp(48px,8vw,90px);line-height:1;color:var(--black);}
+  .masthead-tagline{font-family:'Lora',serif;font-style:italic;font-size:13px;color:var(--mid);margin:6px 0 8px;}
+  .masthead-meta{display:flex;justify-content:space-between;font-family:'IBM Plex Mono',monospace;font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--mid);}
+  .section-label{font-family:'IBM Plex Mono',monospace;font-size:9.5px;text-transform:uppercase;letter-spacing:.18em;color:var(--dark-red);font-weight:500;display:flex;align-items:center;gap:10px;margin:16px 0 10px;}
+  .section-label::after{content:'';flex:1;height:1px;background:var(--dark-red);opacity:.4;}
+  .main-grid{margin-top:4px;}
+  .hn-col{width:100%;}
+  .story-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;}
+  .lead{grid-column:1/3;padding-right:24px;border-right:1px solid var(--light);padding-bottom:24px;border-bottom:1px solid var(--light);}
+  .sec{grid-column:3/4;padding:0 20px 24px;border-right:1px solid var(--light);border-bottom:1px solid var(--light);}
+  .sec-alt{grid-column:4/5;padding:0 0 24px 20px;border-bottom:1px solid var(--light);}
+  .bot-row{grid-column:1/5;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;padding-top:18px;}
+  .tert{padding:0 20px;border-right:1px solid var(--light);}
+  .tert:first-child{padding-left:0;}
+  .tert:last-child{padding-right:0;border-right:none;}
+  .headline{font-family:'Playfair Display',serif;font-weight:900;line-height:1.1;letter-spacing:-.02em;margin-bottom:6px;position:relative;}
+  .permalink{color:var(--dark-red);text-decoration:none;font-size:9px;vertical-align:middle;margin-left:8px;opacity:0;transition:opacity .2s;font-family:'IBM Plex Mono',monospace;letter-spacing:0;cursor:pointer;position:relative;}
+  .headline:hover .permalink,.x-item:hover .permalink{opacity:.6;}
+  .permalink:hover{opacity:1!important;}
+  .permalink .copied{position:absolute;bottom:calc(100% + 4px);left:50%;transform:translateX(-50%);background:var(--black);color:var(--cream);padding:2px 8px;border-radius:3px;font-size:9px;white-space:nowrap;opacity:0;transition:opacity .3s;pointer-events:none;}
+  .permalink .copied.show{opacity:1;}
+  .headline:target,.x-item:target{background:linear-gradient(120deg,rgba(139,26,26,.07) 0%,transparent 100%);border-radius:2px;padding:2px 4px;margin:-2px -4px;}
+  .deck{font-family:'Playfair Display',serif;font-style:italic;font-size:15px;color:var(--mid);line-height:1.4;margin-bottom:10px;border-left:3px solid var(--dark-red);padding-left:12px;}
+  .byline{font-family:'IBM Plex Mono',monospace;font-size:9.5px;text-transform:uppercase;letter-spacing:.1em;color:var(--mid);margin-bottom:12px;display:flex;align-items:center;gap:8px;}
+  .byline::before{content:'';display:inline-block;width:24px;height:1px;background:var(--mid);}
+  .body-text{font-family:'Lora',serif;font-size:14.5px;line-height:1.72;color:#1a1a1a;}
+  .body-text p+p{margin-top:10px;}
+  .drop-cap::first-letter{font-family:'Playfair Display',serif;font-size:68px;font-weight:900;float:left;line-height:.78;margin:6px 8px -4px 0;color:var(--dark-red);}
+  .pull-quote{border-top:2px solid var(--black);border-bottom:1px solid var(--black);margin:14px 0;padding:10px 0;font-family:'Playfair Display',serif;font-style:italic;font-size:16px;line-height:1.4;color:var(--dark-red);}
+  .tag{display:inline-block;border:1px solid currentColor;padding:1px 5px;font-family:'IBM Plex Mono',monospace;font-size:8.5px;text-transform:uppercase;letter-spacing:.1em;color:var(--dark-red);margin-bottom:6px;}
+  .sidebar-label{font-family:'IBM Plex Mono',monospace;font-size:9.5px;text-transform:uppercase;letter-spacing:.18em;color:var(--dark-red);font-weight:500;border-bottom:1px solid var(--dark-red);padding-bottom:6px;margin-bottom:16px;}
+  .x-item{padding-bottom:16px;margin-bottom:16px;border-bottom:1px solid var(--light);}
+  .x-item:last-child{border-bottom:none;}
+  .x-handle{font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--dark-red);font-weight:500;letter-spacing:.05em;margin-bottom:4px;}
+  .x-handle::before{content:'𝕏 ';font-size:11px;}
+  .x-headline{font-family:'Playfair Display',serif;font-size:15px;font-weight:700;line-height:1.25;margin-bottom:6px;}
+  .x-body{font-family:'Lora',serif;font-size:13px;line-height:1.65;color:#2a2a2a;}
+  .page-two-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0 28px;align-items:start;}
+  .page-two-story{padding:0 0 28px;position:relative;}
+  .page-two-story::after{content:'';position:absolute;right:-14px;top:0;bottom:0;width:1px;background:var(--light);}
+  .page-two-story:nth-child(1){grid-column:1 / span 7;padding-right:6px;border-bottom:1px solid var(--light);}
+  .page-two-story:nth-child(2){grid-column:8 / span 5;padding-left:6px;border-bottom:1px solid var(--light);}
+  .page-two-story:nth-child(2)::after{display:none;}
+  .page-two-story:nth-child(n+3){grid-column:span 6;padding-top:20px;}
+  .page-two-story:nth-child(2n)::after{display:none;}
+  .page-two-story .headline{margin-bottom:8px;}
+  .page-two-story .body-text{max-width:62ch;}
+  .page-two-story.feature .headline{font-size:30px!important;}
+  .page-two-story.feature .deck{font-size:16px;}
+  .page-two-story.feature .body-text p:first-child::first-letter{font-family:'Playfair Display',serif;font-size:58px;font-weight:900;float:left;line-height:.82;margin:6px 8px -4px 0;color:var(--dark-red);}
+  .reading-list-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 24px;margin-top:14px;}
+  .reading-item{padding:18px 18px 16px;border-top:2px solid var(--black);border-bottom:1px solid var(--light);background:rgba(255,255,255,.4);min-height:100%;}
+  .reading-item .headline{font-size:19px!important;line-height:1.16;}
+  .reading-item .byline{margin-bottom:10px;}
+  .reading-item .body-text{font-size:13.5px;line-height:1.68;}
+  .page-nav{display:flex;justify-content:center;gap:24px;margin:32px 0 0;padding:16px 0;border-top:1px solid var(--light);border-bottom:1px solid var(--light);}
+  .page-nav a{font-family:'IBM Plex Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--dark-red);text-decoration:none;padding:6px 14px;border:1px solid var(--dark-red);}
+  .page-nav a:hover{background:var(--dark-red);color:#fff;}
+  .page-nav .current{background:var(--dark-red);color:#fff;}
+  footer{border-top:3px double var(--black);margin-top:32px;padding-top:10px;display:flex;justify-content:space-between;font-family:'IBM Plex Mono',monospace;font-size:9.5px;text-transform:uppercase;letter-spacing:.1em;color:var(--mid);}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+  .masthead{animation:fadeIn .6s ease both;}
+  .lead{animation:fadeIn .7s .1s ease both;}
+  .sec{animation:fadeIn .7s .2s ease both;}
+  .bot-row{animation:fadeIn .7s .3s ease both;}
+  .sec-alt{animation:fadeIn .7s .25s ease both;}
+  .page-two-story{animation:fadeIn .65s ease both;}
+  .page-two-story:nth-child(2){animation-delay:.08s;}
+  .page-two-story:nth-child(3){animation-delay:.16s;}
+  .page-two-story:nth-child(4){animation-delay:.24s;}
+  .reading-item{animation:fadeIn .65s ease both;}
+  @media(max-width:900px){
+    .hn-col{padding-right:0;border-right:none;}
+    .story-grid{grid-template-columns:1fr;}
+    .lead,.sec,.sec-alt{grid-column:1;padding:0 0 24px;border:none;border-bottom:1px solid var(--light);}
+    .bot-row{grid-template-columns:1fr;}
+    .tert{padding:0 0 20px;border-right:none;border-bottom:1px solid var(--light);}
+    .page-two-grid{grid-template-columns:1fr;gap:0;}
+    .page-two-story,.page-two-story:nth-child(1),.page-two-story:nth-child(2),.page-two-story:nth-child(n+3){grid-column:1;padding:0 0 24px;border-bottom:1px solid var(--light);}
+    .page-two-story::after{display:none;}
+    .page-two-story.feature .headline{font-size:24px!important;}
+    .reading-list-grid{grid-template-columns:1fr;gap:16px;}
+    .reading-item{padding:16px 0 14px;background:transparent;}
+  }
+  @media(min-width:901px) and (max-width:1180px){
+    .page-two-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;}
+    .page-two-story,.page-two-story:nth-child(1),.page-two-story:nth-child(2),.page-two-story:nth-child(n+3){grid-column:auto;padding:0 0 24px;border-bottom:1px solid var(--light);}
+    .page-two-story:nth-child(odd){padding-right:12px;}
+    .page-two-story:nth-child(even){padding-left:12px;}
+    .page-two-story::after{display:none;}
+    .page-two-story.feature .headline{font-size:26px!important;}
+    .reading-list-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  
+  <div class="top-bar">
+    <span>Vol. 449 &nbsp;·&nbsp; No. 355</span>
+    <span>⬥ &nbsp; Tech · Markets · Discourse &nbsp; ⬥</span>
+    <span>Page 1 of 2 &nbsp;·&nbsp; <a href="./index.html" style="color:inherit;text-decoration:none;">Archive ↗</a></span>
+  </div>
+  <div class="masthead">
+    <div class="masthead-name">The Dispatch</div>
+    <div class="masthead-tagline">"All the signal, none of the noise."</div>
+    <div class="masthead-meta">
+      <span>sngeth.github.io/dispatch</span>
+      <span style="color:var(--black);font-weight:500;">Friday, December 4, 2026</span>
+      <span>Powered by Codex &nbsp;·&nbsp; HN + RSS</span>
+    </div>
+  </div>
+  
+  <div class="section-label">Hacker News &nbsp;·&nbsp; Top Dispatches</div>
+  <div class="main-grid">
+    <div class="hn-col">
+      <div class="story-grid">
+        <div class="lead">
+    <div class="tag">AI · Open Models</div>
+    <h1 class="headline" id="europe-s-open-model-project-enters-the-ring" style="font-size:34px"><a href="https://openeurollm.eu/blog/prelude-announcement" target="_blank" style="color:inherit;text-decoration:none;">Europe’s open-model project enters the ring</a><span class="permalink" onclick="copyLink('europe-s-open-model-project-enters-the-ring')" title="Copy link to this story">share<span class="copied">Copied!</span></span></h1>
+    <div class="deck">Prelude 9B arrives to an HN audience ready to treat model sovereignty as product strategy.</div>
+    <div class="byline">
+      <a href="undefined" target="_blank" style="color:inherit;text-decoration:none;">▲ 914 pts &nbsp;·&nbsp; 235 comments</a>
+    </div>
+    <div class="body-text">
+      <p class="drop-cap">Prelude 9B’s debut is the day’s loudest signal: an open European model announcement drew 914 points and 235 comments on Hacker News. The attention is not merely for another model release, but for who gets to build, host, and govern the next layer of software intelligence.</p><p>The announcement lands in a market where openness has become a bundle of technical and institutional claims. For developers, the test is whether a European model project becomes something deployable; for the ecosystem, geography is increasingly part of the AI stack.</p>
+      <div class="pull-quote">In AI, the map is increasingly part of the model card.</div>
+    </div></div>
+        <div class="sec">
+    <div class="tag">AI · Products</div>
+    <h2 class="headline" id="rex-throws-open-the-doors" style="font-size:21px"><a href="https://www.superlogical.com/updates/rex-available-to-everyone" target="_blank" style="color:inherit;text-decoration:none;">Rex throws open the doors</a><span class="permalink" onclick="copyLink('rex-throws-open-the-doors')" title="Copy link to this story">share<span class="copied">Copied!</span></span></h2>
+    <div class="deck">Superlogical’s broad release becomes a major HN conversation, not a quiet availability note.</div>
+    <div class="byline">
+      <a href="undefined" target="_blank" style="color:inherit;text-decoration:none;">▲ 908 pts &nbsp;·&nbsp; 303 comments</a>
+    </div>
+    <div class="body-text">
+      <p>Rex is now available to everyone, and Hacker News treated the release as a substantial event: 908 points and 303 comments. A public rollout changes the question from what a product can demonstrate in a controlled circle to what it can survive in the hands of strangers.</p><p>The discussion volume signals an audience prepared to probe the product’s claims, limits, and place in a crowded AI-tool landscape. Availability is the beginning of the harder phase: turning attention into a durable workflow.</p>
+      
+    </div></div>
+        <div class="sec-alt">
+    <div class="tag">Security · Cryptography</div>
+    <h2 class="headline" id="cloudflare-sets-a-2027-quantum-deadline" style="font-size:21px"><a href="https://blog.cloudflare.com/project-quantum-leap/" target="_blank" style="color:inherit;text-decoration:none;">Cloudflare sets a 2027 quantum deadline</a><span class="permalink" onclick="copyLink('cloudflare-sets-a-2027-quantum-deadline')" title="Copy link to this story">share<span class="copied">Copied!</span></span></h2>
+    <div class="deck">The network company says its path to fully post-quantum operations has a date attached.</div>
+    <div class="byline">
+      <a href="undefined" target="_blank" style="color:inherit;text-decoration:none;">▲ 869 pts &nbsp;·&nbsp; 430 comments</a>
+    </div>
+    <div class="body-text">
+      <p>Cloudflare says it will be fully post-quantum in 2027, a pledge that drew 869 points and 430 comments. Post-quantum cryptography is often discussed as a distant migration; putting a year on the calendar turns it into an operational program.</p><p>For internet infrastructure, the transition is less a single upgrade than a compatibility exercise across clients, protocols, and long-lived trust relationships. The response reflects the practical stakes: cryptography becomes urgent well before the threat is visible to ordinary users.</p>
+      
+    </div></div>
+        <div class="bot-row">
+          <div class="tert">
+    <div class="tag">AI · Open Models</div>
+    <h2 class="headline" id="qwen-puts-a-35b-moe-model-on-the-table" style="font-size:19px"><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" style="color:inherit;text-decoration:none;">Qwen puts a 35B MoE model on the table</a><span class="permalink" onclick="copyLink('qwen-puts-a-35b-moe-model-on-the-table')" title="Copy link to this story">share<span class="copied">Copied!</span></span></h2>
+    <div class="deck">Qwen4-35B-A3B becomes one of the day’s most watched open-model releases.</div>
+    <div class="byline">
+      <a href="undefined" target="_blank" style="color:inherit;text-decoration:none;">▲ 766 pts &nbsp;·&nbsp; 173 comments</a>
+    </div>
+    <div class="body-text">
+      <p>Qwen4-35B-A3B collected 766 points and 173 comments after appearing on Hugging Face. Model releases now become shared benchmark material: developers want to know what a model can do, what it costs to run, and where it fits among proliferating alternatives.</p><p>Its description as a 35B, A3B model directs attention to economics as much as capability. In the open-model world, architecture is no longer a specialist footnote; it is part of the argument about who can use the thing.</p>
+      
+    </div></div><div class="tert">
+    <div class="tag">AI · Analysis</div>
+    <h2 class="headline" id="the-gap-between-open-and-closed-ai-gets-audited" style="font-size:19px"><a href="https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html" target="_blank" style="color:inherit;text-decoration:none;">The gap between open and closed AI gets audited</a><span class="permalink" onclick="copyLink('the-gap-between-open-and-closed-ai-gets-audited')" title="Copy link to this story">share<span class="copied">Copied!</span></span></h2>
+    <div class="deck">A question about open-weight models turns into Hacker News’ deepest debate of the day.</div>
+    <div class="byline">
+      <a href="undefined" target="_blank" style="color:inherit;text-decoration:none;">▲ 687 pts &nbsp;·&nbsp; 554 comments</a>
+    </div>
+    <div class="body-text">
+      <p>A post asking how far open-weight models trail drew 687 points and an outsized 554 comments. The question is not settled by a leaderboard, because different users mean different tasks, budgets, deployment constraints, and notions of access.</p><p>The useful pressure in the debate is to separate capability from availability. A model can be strong in a narrow evaluation and still be difficult to operate, customize, or trust in production; an open weight can matter because it changes those downstream choices.</p>
+      
+    </div></div><div class="tert">
+    <div class="tag">Work · Startups</div>
+    <h2 class="headline" id="leaving-big-tech-for-an-ai-built-company" style="font-size:19px"><a href="https://drawsolve.com/blog/building-with-ai" target="_blank" style="color:inherit;text-decoration:none;">Leaving big tech for an AI-built company</a><span class="permalink" onclick="copyLink('leaving-big-tech-for-an-ai-built-company')" title="Copy link to this story">share<span class="copied">Copied!</span></span></h2>
+    <div class="deck">One builder’s exit story draws attention to the changing cost of starting small.</div>
+    <div class="byline">
+      <a href="undefined" target="_blank" style="color:inherit;text-decoration:none;">▲ 642 pts &nbsp;·&nbsp; 315 comments</a>
+    </div>
+    <div class="body-text">
+      <p>A personal account of quitting big tech to build with AI reached 642 points and 315 comments. AI has made the solo-founder narrative newly concrete, while raising harder questions about differentiation, reliability, and the work hidden behind a compact product demo.</p><p>The story’s importance is not that AI makes entrepreneurship frictionless. The cost structure of early experimentation is changing, and careers are being reorganized around that possibility before the economics of every new business are proven.</p>
+      
+    </div></div>
+        </div>
+      </div>
+      
+    <div class="section-label" style="margin-top:24px;">On Page 2 &nbsp;·&nbsp; Extended Coverage</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid #ccc;padding-top:16px;">
+      
+        <div style="padding:0 20px 0 0;border-right:1px solid #ddd;">
+          <div class="tag">AI · Open Models</div>
+          <a href="2026-12-04-p2.html" style="text-decoration:none;color:inherit;">
+            <div style="font-family:'Playfair Display',serif;font-weight:700;font-size:16px;line-height:1.25;margin:4px 0 6px;">MiniMax releases a multimodal MoE contender</div>
+          </a>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#888;">▲ 515 · 174 comments &nbsp;·&nbsp; <a href="2026-12-04-p2.html" style="color:var(--dark-red);">Continue →</a></div>
+        </div>
+        <div style="padding:0 20px 0 0;border-right:1px solid #ddd;">
+          <div class="tag">Security · Networking</div>
+          <a href="2026-12-04-p2.html" style="text-decoration:none;color:inherit;">
+            <div style="font-family:'Playfair Display',serif;font-weight:700;font-size:16px;line-height:1.25;margin:4px 0 6px;">Tailscale brings post-quantum exchange to a release</div>
+          </a>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#888;">▲ 449 · 81 comments &nbsp;·&nbsp; <a href="2026-12-04-p2.html" style="color:var(--dark-red);">Continue →</a></div>
+        </div>
+    </div>
+    </div>
+  </div>
+  <div class="page-nav"><a class="current" href="2026-12-04.html">Page 1</a>
+      <a  href="2026-12-04-p2.html">Page 2</a></div>
+  <footer>
+    <span>The Dispatch &nbsp;·&nbsp; Friday, December 4, 2026</span>
+    <span>Sources: Hacker News API &nbsp;·&nbsp; RSS Feeds &nbsp;·&nbsp; <a href="./index.html" style="color:inherit;text-decoration:underline;letter-spacing:.1em;">Archive</a></span>
+    <span>Generated 07:05 AM EST</span>
+  </footer>
+</div>
+</body>
+</html>
