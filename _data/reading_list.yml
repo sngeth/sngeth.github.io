@@ -1,30 +1,65 @@
+- title: Apple Store subscription trial sign-ups
+  url: "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups"
+  date: 2026-12-12
+  source: Hacker News Best
+  category: programming
+- title: "Search smuggling: AI rigs its research to prove its point"
+  url: "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+  date: 2026-12-12
+  source: Hacker News Best
+  category: programming
+- title: How Diplomats See the World
+  url: "https://asteriskmag.com/issues/15/how-diplomats-see-the-world"
+  date: 2026-12-12
+  source: Hacker News Best
+  category: programming
+- title: 5 Uncommon Gifts to Bring Unabashed Delight
+  url: "https://www.themarginalian.org/2026/12/12/uncommon-gifts/"
+  date: 2026-12-12
+  source: The Marginalian
+  category: philosophy
+- title: The Science of Immortality and the Fundamental Law of Finding Meaning in Our Mortal Lives
+  url: "https://www.themarginalian.org/2026/12/11/alan-lightman-preparing-for-nothingness-immortality/"
+  date: 2026-12-12
+  source: The Marginalian
+  category: philosophy
+- title: Darwin on the Power of Delight
+  url: "https://www.themarginalian.org/2026/12/11/darwin-chaos-of-delight/"
+  date: 2026-12-12
+  source: The Marginalian
+  category: philosophy
+- title: "Kierkegaard on Boredom, Why Clickbait Fails to Answer the Soul’s Cry, and the Only True Cure for Existential Emptiness"
+  url: "https://www.themarginalian.org/2026/12/11/kierkegaard-boredom-idleness-either-or/"
+  date: 2026-12-12
+  source: The Marginalian
+  category: philosophy
+- title: "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)"
+  url: "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
+  date: 2026-12-11
+  source: Simon Willison
+  category: ai
+- title: GPT-6.3 Astra
+  url: "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+  date: 2026-12-11
+  source: Simon Willison
+  category: ai
+- title: datasette-graphql 3.2a0
+  url: "https://simonwillison.net/2026/Dec/11/datasette-graphql/"
+  date: 2026-12-11
+  source: Simon Willison
+  category: ai
 - title: Unpatched critical vulnerabilities in orjson
   url: "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
   date: 2026-12-11
   source: Simon Willison
   category: ai
-- title: GPT-6.3 Astra
-  url: "https://openai.com/index/introducing-gpt-6-3-astra/"
+- title: Cosmopolitan v5.0
+  url: "https://github.com/jart/cosmopolitan/releases/tag/5.0.0"
   date: 2026-12-11
   source: Hacker News Best
   category: programming
-- title: "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead"
-  url: "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/"
-  date: 2026-12-11
-  source: Hacker News Best
-  category: programming
-- title: UK police are using phone-extraction technology against activists
-  url: "https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists/"
-  date: 2026-12-11
-  source: Hacker News Best
-  category: programming
-- title: Stop the STOP CSAM Act
-  url: "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/"
-  date: 2026-12-11
-  source: Hacker News Best
-  category: programming
-- title: "HashiCorp hasn't updated about the breach since 44 hours"
-  url: "https://twitter.com/GergelyOrosz/status/2131369752366821563"
+- title: Detecting unreported random number generation in scientific papers
+  url: "https://moreisdifferent.blog/p/detecting-random-number-generator"
   date: 2026-12-11
   source: Hacker News Best
   category: programming
@@ -43,21 +78,6 @@
   date: 2026-12-10
   source: Simon Willison
   category: ai
-- title: sqlite-utils 4.3
-  url: "https://simonwillison.net/2026/Dec/10/sqlite-utils/"
-  date: 2026-12-10
-  source: Simon Willison
-  category: ai
-- title: Quoting Claude Model 4
-  url: "https://simonwillison.net/2026/Dec/10/claude-model-4/"
-  date: 2026-12-10
-  source: Simon Willison
-  category: ai
-- title: PSF Fundraiser campaign for 2026
-  url: "https://simonwillison.net/2026/Dec/10/donate/"
-  date: 2026-12-10
-  source: Simon Willison
-  category: ai
 - title: Ani
   url: "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one"
   date: 2026-12-10
@@ -68,35 +88,15 @@
   date: 2026-12-10
   source: Aeon
   category: philosophy
-- title: "How to Know Yourself: A Forgotten Poet’s Extraordinary Century-old Letters to a Little Girl"
-  url: "https://www.themarginalian.org/2026/12/09/laura-riding-four-unposted-letters-to-catherine/"
-  date: 2026-12-10
-  source: The Marginalian
-  category: philosophy
-- title: How Not to Waste Your Life
-  url: "https://www.themarginalian.org/2026/12/09/hawthorne-life/"
-  date: 2026-12-10
-  source: The Marginalian
-  category: philosophy
 - title: The mystery of ‘Green Arabia’
   url: "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration"
   date: 2026-12-09
   source: Aeon
   category: philosophy
-- title: "Thanks: W.S. Merwin’s Ode to the Defiant Courage of Gratitude in a Broken World"
-  url: "https://www.themarginalian.org/2026/12/09/merwin-thanks/"
-  date: 2026-12-09
-  source: The Marginalian
-  category: philosophy
 - title: The whole of capitalism
   url: "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role"
   date: 2026-12-08
   source: Aeon
-  category: philosophy
-- title: "The Bird That Is Your Life: The Song Sparrow’s Secret to Being Fully Alive"
-  url: "https://www.themarginalian.org/2026/12/08/emily-ogden-bird/"
-  date: 2026-12-08
-  source: The Marginalian
   category: philosophy
 - title: Notes on the discrete Fourier transform (DFT)
   url: "https://eli.thegreenplace.net/2026/notes-on-the-discrete-fourier-transform-dft/"
