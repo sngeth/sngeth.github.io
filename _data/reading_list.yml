@@ -1,20 +1,45 @@
-- title: Apple Store subscription trial sign-ups
-  url: "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups"
-  date: 2026-12-12
+- title: First Steps on a New Server
+  url: "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/"
+  date: 2026-12-13
   source: Hacker News Best
   category: programming
-- title: "Search smuggling: AI rigs its research to prove its point"
-  url: "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
-  date: 2026-12-12
+- title: I turned my hometown into a 144 km² open world by talking to an old Echo Dot
+  url: "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"
+  date: 2026-12-13
   source: Hacker News Best
   category: programming
-- title: How Diplomats See the World
-  url: "https://asteriskmag.com/issues/15/how-diplomats-see-the-world"
-  date: 2026-12-12
+- title: "As medical bills crush Americans, healthcare CEOs take home $4.3B"
+  url: "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"
+  date: 2026-12-13
   source: Hacker News Best
   category: programming
+- title: "Apple's password reset is offline with error 503"
+  url: "https://iforgot.apple.com/"
+  date: 2026-12-13
+  source: Hacker News Best
+  category: programming
+- title: Disappearing White Christmas
+  url: "https://www.adriankrebs.ch/blog/white-christmas/"
+  date: 2026-12-13
+  source: Hacker News Best
+  category: programming
+- title: "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)"
+  url: "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
+  date: 2026-12-12
+  source: Simon Willison
+  category: ai
+- title: datasette-auth-atproto 0.1
+  url: "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
+  date: 2026-12-12
+  source: Simon Willison
+  category: ai
 - title: 5 Uncommon Gifts to Bring Unabashed Delight
   url: "https://www.themarginalian.org/2026/12/12/uncommon-gifts/"
+  date: 2026-12-12
+  source: The Marginalian
+  category: philosophy
+- title: "The Six Steps to Cosmic Consciousness: A Pioneering Theory of Transcendence by the 19th-Century Psychiatrist and Adventurer Maurice Bucke"
+  url: "https://www.themarginalian.org/2026/12/12/cosmic-consciousness-maurice-bucke/"
   date: 2026-12-12
   source: The Marginalian
   category: philosophy
@@ -48,36 +73,11 @@
   date: 2026-12-11
   source: Simon Willison
   category: ai
-- title: Unpatched critical vulnerabilities in orjson
-  url: "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
-  date: 2026-12-11
-  source: Simon Willison
-  category: ai
-- title: Cosmopolitan v5.0
-  url: "https://github.com/jart/cosmopolitan/releases/tag/5.0.0"
-  date: 2026-12-11
-  source: Hacker News Best
-  category: programming
-- title: Detecting unreported random number generation in scientific papers
-  url: "https://moreisdifferent.blog/p/detecting-random-number-generator"
-  date: 2026-12-11
-  source: Hacker News Best
-  category: programming
 - title: "The vindication of Ernst Mach?"
   url: "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us"
   date: 2026-12-11
   source: Aeon
   category: philosophy
-- title: The Myth of Closure
-  url: "https://www.themarginalian.org/2026/12/10/iris-murdoch-the-sea-the-sea/"
-  date: 2026-12-11
-  source: The Marginalian
-  category: philosophy
-- title: "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)"
-  url: "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/"
-  date: 2026-12-10
-  source: Simon Willison
-  category: ai
 - title: Ani
   url: "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one"
   date: 2026-12-10
