@@ -1,28 +1,63 @@
-- title: First Steps on a New Server
-  url: "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/"
-  date: 2026-12-13
+- title: Quoting Sarah Drasner
+  url: "https://simonwillison.net/2026/Dec/14/sarah-drasner/"
+  date: 2026-12-14
+  source: Simon Willison
+  category: ai
+- title: Skydive
+  url: "https://openai.com/index/meet-skydive/"
+  date: 2026-12-14
   source: Hacker News Best
   category: programming
-- title: I turned my hometown into a 144 km² open world by talking to an old Echo Dot
-  url: "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"
-  date: 2026-12-13
+- title: Permission received from Arm to keep running this site
+  url: "https://arm.jonpalmisc.com/?date=20261214"
+  date: 2026-12-14
   source: Hacker News Best
   category: programming
-- title: "As medical bills crush Americans, healthcare CEOs take home $4.3B"
-  url: "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"
-  date: 2026-12-13
+- title: No home
+  url: "https://ethanmarcotte.com/wrote/no-home/"
+  date: 2026-12-14
   source: Hacker News Best
   category: programming
-- title: "Apple's password reset is offline with error 503"
-  url: "https://iforgot.apple.com/"
-  date: 2026-12-13
+- title: Gemini Agent
+  url: "https://gemini.google/overview/agent/"
+  date: 2026-12-14
   source: Hacker News Best
   category: programming
-- title: Disappearing White Christmas
-  url: "https://www.adriankrebs.ch/blog/white-christmas/"
-  date: 2026-12-13
+- title: "Tell Congress: No ID Checks for Open Models"
+  url: "https://osaidefense.org/campaigns/stop-the-trace-act/"
+  date: 2026-12-14
   source: Hacker News Best
   category: programming
+- title: "Do forests feel?"
+  url: "https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious"
+  date: 2026-12-14
+  source: Aeon
+  category: philosophy
+- title: Liberal absolutism
+  url: "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america"
+  date: 2026-12-14
+  source: Aeon
+  category: philosophy
+- title: How Should You Live Your Life
+  url: "https://www.themarginalian.org/2026/12/14/marie-howe-the-maples/"
+  date: 2026-12-14
+  source: The Marginalian
+  category: philosophy
+- title: "The Bird in the Heart: Terry Tempest Williams on the Paradox of Transformation and How to Live with Uncertainty"
+  url: "https://www.themarginalian.org/2026/12/14/when-women-were-birds/"
+  date: 2026-12-14
+  source: The Marginalian
+  category: philosophy
+- title: "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)"
+  url: "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+  date: 2026-12-13
+  source: Simon Willison
+  category: ai
+- title: GPT-6.3 Astra is a beast at video creation and 3D modeling
+  url: "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+  date: 2026-12-13
+  source: Simon Willison
+  category: ai
 - title: "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)"
   url: "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
   date: 2026-12-12
@@ -48,31 +83,6 @@
   date: 2026-12-12
   source: The Marginalian
   category: philosophy
-- title: Darwin on the Power of Delight
-  url: "https://www.themarginalian.org/2026/12/11/darwin-chaos-of-delight/"
-  date: 2026-12-12
-  source: The Marginalian
-  category: philosophy
-- title: "Kierkegaard on Boredom, Why Clickbait Fails to Answer the Soul’s Cry, and the Only True Cure for Existential Emptiness"
-  url: "https://www.themarginalian.org/2026/12/11/kierkegaard-boredom-idleness-either-or/"
-  date: 2026-12-12
-  source: The Marginalian
-  category: philosophy
-- title: "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)"
-  url: "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
-  date: 2026-12-11
-  source: Simon Willison
-  category: ai
-- title: GPT-6.3 Astra
-  url: "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
-  date: 2026-12-11
-  source: Simon Willison
-  category: ai
-- title: datasette-graphql 3.2a0
-  url: "https://simonwillison.net/2026/Dec/11/datasette-graphql/"
-  date: 2026-12-11
-  source: Simon Willison
-  category: ai
 - title: "The vindication of Ernst Mach?"
   url: "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us"
   date: 2026-12-11
@@ -86,16 +96,6 @@
 - title: Our vital systems
   url: "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have"
   date: 2026-12-10
-  source: Aeon
-  category: philosophy
-- title: The mystery of ‘Green Arabia’
-  url: "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration"
-  date: 2026-12-09
-  source: Aeon
-  category: philosophy
-- title: The whole of capitalism
-  url: "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role"
-  date: 2026-12-08
   source: Aeon
   category: philosophy
 - title: Notes on the discrete Fourier transform (DFT)
