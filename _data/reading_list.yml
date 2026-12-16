@@ -1,33 +1,38 @@
-- title: Quoting Sarah Drasner
-  url: "https://simonwillison.net/2026/Dec/14/sarah-drasner/"
-  date: 2026-12-14
+- title: Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)
+  url: "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"
+  date: 2026-12-15
   source: Simon Willison
   category: ai
-- title: Skydive
-  url: "https://openai.com/index/meet-skydive/"
-  date: 2026-12-14
-  source: Hacker News Best
-  category: programming
-- title: Permission received from Arm to keep running this site
-  url: "https://arm.jonpalmisc.com/?date=20261214"
-  date: 2026-12-14
-  source: Hacker News Best
-  category: programming
-- title: No home
-  url: "https://ethanmarcotte.com/wrote/no-home/"
-  date: 2026-12-14
-  source: Hacker News Best
-  category: programming
-- title: Gemini Agent
-  url: "https://gemini.google/overview/agent/"
-  date: 2026-12-14
-  source: Hacker News Best
-  category: programming
-- title: "Tell Congress: No ID Checks for Open Models"
-  url: "https://osaidefense.org/campaigns/stop-the-trace-act/"
-  date: 2026-12-14
-  source: Hacker News Best
-  category: programming
+- title: datasette-agent-sandbox-sprites 0.1a0
+  url: "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"
+  date: 2026-12-15
+  source: Simon Willison
+  category: ai
+- title: datasette-agent-sandbox 0.1a0
+  url: "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/"
+  date: 2026-12-15
+  source: Simon Willison
+  category: ai
+- title: datasette-secrets 0.3a1
+  url: "https://simonwillison.net/2026/Dec/15/datasette-secrets/"
+  date: 2026-12-15
+  source: Simon Willison
+  category: ai
+- title: "Ask HN: How do I stop getting dumber"
+  url: "https://simonwillison.net/2026/Dec/15/hn-50906511/"
+  date: 2026-12-15
+  source: Simon Willison
+  category: ai
+- title: Structural limits
+  url: "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less"
+  date: 2026-12-15
+  source: Aeon
+  category: philosophy
+- title: Jack Kerouac’s 30 Beliefs and Techniques for Writing and Life
+  url: "https://www.themarginalian.org/2026/12/14/jack-kerouac-belief-and-technique-for-modern-prose/"
+  date: 2026-12-15
+  source: The Marginalian
+  category: philosophy
 - title: "Do forests feel?"
   url: "https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious"
   date: 2026-12-14
@@ -48,26 +53,6 @@
   date: 2026-12-14
   source: The Marginalian
   category: philosophy
-- title: "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)"
-  url: "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
-  date: 2026-12-13
-  source: Simon Willison
-  category: ai
-- title: GPT-6.3 Astra is a beast at video creation and 3D modeling
-  url: "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
-  date: 2026-12-13
-  source: Simon Willison
-  category: ai
-- title: "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)"
-  url: "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
-  date: 2026-12-12
-  source: Simon Willison
-  category: ai
-- title: datasette-auth-atproto 0.1
-  url: "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
-  date: 2026-12-12
-  source: Simon Willison
-  category: ai
 - title: 5 Uncommon Gifts to Bring Unabashed Delight
   url: "https://www.themarginalian.org/2026/12/12/uncommon-gifts/"
   date: 2026-12-12
@@ -78,11 +63,6 @@
   date: 2026-12-12
   source: The Marginalian
   category: philosophy
-- title: The Science of Immortality and the Fundamental Law of Finding Meaning in Our Mortal Lives
-  url: "https://www.themarginalian.org/2026/12/11/alan-lightman-preparing-for-nothingness-immortality/"
-  date: 2026-12-12
-  source: The Marginalian
-  category: philosophy
 - title: "The vindication of Ernst Mach?"
   url: "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us"
   date: 2026-12-11
@@ -90,11 +70,6 @@
   category: philosophy
 - title: Ani
   url: "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one"
-  date: 2026-12-10
-  source: Aeon
-  category: philosophy
-- title: Our vital systems
-  url: "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have"
   date: 2026-12-10
   source: Aeon
   category: philosophy
