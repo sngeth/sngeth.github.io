@@ -1,3 +1,43 @@
+- title: datasette 1.0a49
+  url: "https://simonwillison.net/2026/Dec/16/datasette/"
+  date: 2026-12-16
+  source: Simon Willison
+  category: ai
+- title: "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports"
+  url: "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"
+  date: 2026-12-16
+  source: Hacker News Best
+  category: programming
+- title: "Volumetric clouds in WebGL 2, rendered in real time in the browser"
+  url: "https://cloud-lab-lovis.vercel.app"
+  date: 2026-12-16
+  source: Hacker News Best
+  category: programming
+- title: I figured out how to handle cell phones in my classroom
+  url: "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved"
+  date: 2026-12-16
+  source: Hacker News Best
+  category: programming
+- title: AI attack tools are making margin calls on tech debt
+  url: "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+  date: 2026-12-16
+  source: Hacker News Best
+  category: programming
+- title: We call upon Congress to protect open source and open-weight A.I.
+  url: "https://openintelligence.foundation/protect-open-models/"
+  date: 2026-12-16
+  source: Hacker News Best
+  category: programming
+- title: Plato’s ship of state
+  url: "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny"
+  date: 2026-12-16
+  source: Aeon
+  category: philosophy
+- title: "How to Be a Dragonfly: Notes on Living Through Transformation"
+  url: "https://www.themarginalian.org/2026/12/15/dragonfly/"
+  date: 2026-12-16
+  source: The Marginalian
+  category: philosophy
 - title: Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)
   url: "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"
   date: 2026-12-15
@@ -18,15 +58,15 @@
   date: 2026-12-15
   source: Simon Willison
   category: ai
-- title: "Ask HN: How do I stop getting dumber"
-  url: "https://simonwillison.net/2026/Dec/15/hn-50906511/"
-  date: 2026-12-15
-  source: Simon Willison
-  category: ai
 - title: Structural limits
   url: "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less"
   date: 2026-12-15
   source: Aeon
+  category: philosophy
+- title: The Trouble with Love (and What to Do About It)
+  url: "https://www.themarginalian.org/2026/12/15/fernando-pessoa-love/"
+  date: 2026-12-15
+  source: The Marginalian
   category: philosophy
 - title: Jack Kerouac’s 30 Beliefs and Techniques for Writing and Life
   url: "https://www.themarginalian.org/2026/12/14/jack-kerouac-belief-and-technique-for-modern-prose/"
@@ -48,29 +88,14 @@
   date: 2026-12-14
   source: The Marginalian
   category: philosophy
-- title: "The Bird in the Heart: Terry Tempest Williams on the Paradox of Transformation and How to Live with Uncertainty"
-  url: "https://www.themarginalian.org/2026/12/14/when-women-were-birds/"
-  date: 2026-12-14
-  source: The Marginalian
-  category: philosophy
 - title: 5 Uncommon Gifts to Bring Unabashed Delight
   url: "https://www.themarginalian.org/2026/12/12/uncommon-gifts/"
-  date: 2026-12-12
-  source: The Marginalian
-  category: philosophy
-- title: "The Six Steps to Cosmic Consciousness: A Pioneering Theory of Transcendence by the 19th-Century Psychiatrist and Adventurer Maurice Bucke"
-  url: "https://www.themarginalian.org/2026/12/12/cosmic-consciousness-maurice-bucke/"
   date: 2026-12-12
   source: The Marginalian
   category: philosophy
 - title: "The vindication of Ernst Mach?"
   url: "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us"
   date: 2026-12-11
-  source: Aeon
-  category: philosophy
-- title: Ani
-  url: "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one"
-  date: 2026-12-10
   source: Aeon
   category: philosophy
 - title: Notes on the discrete Fourier transform (DFT)
