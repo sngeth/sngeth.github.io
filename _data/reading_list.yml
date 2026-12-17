@@ -1,30 +1,70 @@
+- title: Linux privilege escalation on every kernel from v4.20
+  url: "https://seclists.org/oss-sec/2026/q4/1214"
+  date: 2026-12-17
+  source: Hacker News Best
+  category: programming
+- title: The search for dark matter
+  url: "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter"
+  date: 2026-12-17
+  source: Aeon
+  category: philosophy
+- title: The afterlife of certainty
+  url: "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide"
+  date: 2026-12-17
+  source: Aeon
+  category: philosophy
+- title: How to Hold Yourself
+  url: "https://www.themarginalian.org/2026/12/16/wood/"
+  date: 2026-12-17
+  source: The Marginalian
+  category: philosophy
+- title: Datasette Enrichments (Datasette Advent Day 16)
+  url: "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
+  date: 2026-12-16
+  source: Simon Willison
+  category: ai
+- title: datasette-enrichments 0.7a0
+  url: "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
+  date: 2026-12-16
+  source: Simon Willison
+  category: ai
+- title: "xkcd 3338: Internet Friends"
+  url: "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/"
+  date: 2026-12-16
+  source: Simon Willison
+  category: ai
+- title: California Brown Pelican
+  url: "https://simonwillison.net/2026/Dec/16/sighting-420517649/"
+  date: 2026-12-16
+  source: Simon Willison
+  category: ai
 - title: datasette 1.0a49
   url: "https://simonwillison.net/2026/Dec/16/datasette/"
   date: 2026-12-16
   source: Simon Willison
   category: ai
-- title: "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports"
-  url: "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"
+- title: A Lean introduction to dependent types
+  url: "https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/"
+  date: 2026-12-16
+  source: Eli Bendersky
+  category: programming
+- title: "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving"
+  url: "https://news.ycombinator.com/item?id=50927980"
   date: 2026-12-16
   source: Hacker News Best
   category: programming
-- title: "Volumetric clouds in WebGL 2, rendered in real time in the browser"
-  url: "https://cloud-lab-lovis.vercel.app"
+- title: "I don't want your goddamn Claude output"
+  url: "https://news.ycombinator.com/item?id=50927814"
   date: 2026-12-16
   source: Hacker News Best
   category: programming
-- title: I figured out how to handle cell phones in my classroom
-  url: "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved"
+- title: Windscribe Is Leaving Canada
+  url: "https://windscribe.com/blog/windscribe-is-leaving-canada/"
   date: 2026-12-16
   source: Hacker News Best
   category: programming
-- title: AI attack tools are making margin calls on tech debt
-  url: "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
-  date: 2026-12-16
-  source: Hacker News Best
-  category: programming
-- title: We call upon Congress to protect open source and open-weight A.I.
-  url: "https://openintelligence.foundation/protect-open-models/"
+- title: Own Your Phone
+  url: "https://www.ownyourphone.org/"
   date: 2026-12-16
   source: Hacker News Best
   category: programming
@@ -33,31 +73,21 @@
   date: 2026-12-16
   source: Aeon
   category: philosophy
+- title: "The Madman Who Saved Mothers: The Invention of Handwashing and the Bittersweet True Love Story Behind ‘Frankenstein’"
+  url: "https://www.themarginalian.org/2026/12/16/wollstonecraft-godwin-semmelweis/"
+  date: 2026-12-16
+  source: The Marginalian
+  category: philosophy
+- title: How Love (Finally) Comes to You
+  url: "https://www.themarginalian.org/2026/12/16/how-love-comes-to-you/"
+  date: 2026-12-16
+  source: The Marginalian
+  category: philosophy
 - title: "How to Be a Dragonfly: Notes on Living Through Transformation"
   url: "https://www.themarginalian.org/2026/12/15/dragonfly/"
   date: 2026-12-16
   source: The Marginalian
   category: philosophy
-- title: Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)
-  url: "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"
-  date: 2026-12-15
-  source: Simon Willison
-  category: ai
-- title: datasette-agent-sandbox-sprites 0.1a0
-  url: "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"
-  date: 2026-12-15
-  source: Simon Willison
-  category: ai
-- title: datasette-agent-sandbox 0.1a0
-  url: "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/"
-  date: 2026-12-15
-  source: Simon Willison
-  category: ai
-- title: datasette-secrets 0.3a1
-  url: "https://simonwillison.net/2026/Dec/15/datasette-secrets/"
-  date: 2026-12-15
-  source: Simon Willison
-  category: ai
 - title: Structural limits
   url: "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less"
   date: 2026-12-15
@@ -68,34 +98,9 @@
   date: 2026-12-15
   source: The Marginalian
   category: philosophy
-- title: Jack Kerouac’s 30 Beliefs and Techniques for Writing and Life
-  url: "https://www.themarginalian.org/2026/12/14/jack-kerouac-belief-and-technique-for-modern-prose/"
-  date: 2026-12-15
-  source: The Marginalian
-  category: philosophy
 - title: "Do forests feel?"
   url: "https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious"
   date: 2026-12-14
-  source: Aeon
-  category: philosophy
-- title: Liberal absolutism
-  url: "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america"
-  date: 2026-12-14
-  source: Aeon
-  category: philosophy
-- title: How Should You Live Your Life
-  url: "https://www.themarginalian.org/2026/12/14/marie-howe-the-maples/"
-  date: 2026-12-14
-  source: The Marginalian
-  category: philosophy
-- title: 5 Uncommon Gifts to Bring Unabashed Delight
-  url: "https://www.themarginalian.org/2026/12/12/uncommon-gifts/"
-  date: 2026-12-12
-  source: The Marginalian
-  category: philosophy
-- title: "The vindication of Ernst Mach?"
-  url: "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us"
-  date: 2026-12-11
   source: Aeon
   category: philosophy
 - title: Notes on the discrete Fourier transform (DFT)
@@ -126,11 +131,6 @@
 - title: Monte-Carlo simulations
   url: "https://eli.thegreenplace.net/2026/monte-carlo-simulations/"
   date: 2026-10-07
-  source: Eli Bendersky
-  category: programming
-- title: "Summary of reading: July - September 2026"
-  url: "https://eli.thegreenplace.net/2026/summary-of-reading-july-september-2026/"
-  date: 2026-09-30
   source: Eli Bendersky
   category: programming
 - title: Replacing the old battery on rechargeable bike lights
@@ -173,11 +173,6 @@
   date: 2026-06-24
   source: Lilian Weng
   category: ai
-- title: "Is the Correlation Between Hypertrophy and Strength Gains Stronger Than We Realized?"
-  url: "https://www.strongerbyscience.com/correlation-strength-hypertrophy/"
-  date: 2026-06-11
-  source: Stronger By Science
-  category: strength
 - title: "Moving away from Tailwind, and learning to structure my CSS"
   url: "https://jvns.ca/blog/2026/05/15/moving-away-from-tailwind--and-learning-to-structure-my-css-/"
   date: 2026-05-15
@@ -188,31 +183,11 @@
   date: 2026-05-04
   source: Julia Evans
   category: programming
-- title: "Hold Still: What Does the Evidence Actually Say About Isometric Training for Strength and Hypertrophy?"
-  url: "https://www.strongerbyscience.com/isometric-training/"
-  date: 2026-04-23
-  source: Stronger By Science
-  category: strength
 - title: "After Orthogonality: Virtue-Ethical Agency and AI Alignment"
   url: "https://thegradient.pub/virtue-ethics-ai-alignment/"
   date: 2026-02-18
   source: The Gradient
   category: ai
-- title: "High volume vs high intensity: which builds more muscle?"
-  url: "https://www.strongerbyscience.com/high-volume-vs-high-intensity/"
-  date: 2025-12-31
-  source: Stronger By Science
-  category: strength
-- title: "Is lifting during pregnancy healthy?"
-  url: "https://www.strongerbyscience.com/lifting-during-pregnancy/"
-  date: 2025-12-24
-  source: Stronger By Science
-  category: strength
-- title: "How does sleep deprivation affect your workouts?"
-  url: "https://www.strongerbyscience.com/sleep-deprivation-affect-workouts/"
-  date: 2025-12-17
-  source: Stronger By Science
-  category: strength
 - title: AGI Is Not Multimodal
   url: "https://thegradient.pub/agi-is-not-multimodal/"
   date: 2025-06-04
@@ -248,28 +223,3 @@
   date: 2024-07-07
   source: Lilian Weng
   category: ai
-- title: How To Deal With Regret ( 3 Stoic Strategies to Live Free)
-  url: "https://dailystoic.com/how-to-deal-with-regret-3-stoic-strategies-to-live-free/"
-  date: 2023-08-23
-  source: Daily Stoic
-  category: philosophy
-- title: "What Does It Mean To Be Wealthy?"
-  url: "https://dailystoic.com/what-does-it-mean-to-be-wealthy/"
-  date: 2023-07-31
-  source: Daily Stoic
-  category: philosophy
-- title: "Perseverance: 7 Stoic Lessons on How To Keep Going"
-  url: "https://dailystoic.com/perseverance/"
-  date: 2023-05-09
-  source: Daily Stoic
-  category: philosophy
-- title: The 16 Greatest Lessons From 16 Years With Marcus Aurelius
-  url: "https://dailystoic.com/the-16-greatest-lessons-from-16-years-with-marcus-aurelius/"
-  date: 2022-11-02
-  source: Daily Stoic
-  category: philosophy
-- title: How To Find And Keep Joy
-  url: "https://dailystoic.com/how-to-find-and-keep-joy/"
-  date: 2022-08-08
-  source: Daily Stoic
-  category: philosophy
