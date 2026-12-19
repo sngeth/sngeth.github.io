@@ -1,20 +1,50 @@
-- title: Quoting Hang Xu
-  url: "https://simonwillison.net/2026/Dec/18/hang-xu/"
+- title: Expanding our safeguards on AI research
+  url: "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  date: 2026-12-19
+  source: Hacker News Best
+  category: programming
+- title: Search open data portals and import data into Datasette (Datasette Advent Day 18)
+  url: "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
   date: 2026-12-18
   source: Simon Willison
   category: ai
-- title: llm-openai-via-codex 0.1a1
-  url: "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
+- title: datasette-import-from-url 0.1a1
+  url: "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/"
   date: 2026-12-18
   source: Simon Willison
   category: ai
-- title: Quoting Gilad Edelman
-  url: "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
+- title: datasette-open-data-search 0.1a0
+  url: "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/"
   date: 2026-12-18
   source: Simon Willison
   category: ai
-- title: The Hacker News community in your city
-  url: "https://meet.hn"
+- title: ijson-pyodide 3.6.0.post1
+  url: "https://simonwillison.net/2026/Dec/18/ijson-pyodide/"
+  date: 2026-12-18
+  source: Simon Willison
+  category: ai
+- title: datasette-unsafe-root-for-all 0.1a0
+  url: "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/"
+  date: 2026-12-18
+  source: Simon Willison
+  category: ai
+- title: "Three bugs in Anthropic's verified Rattle parser"
+  url: "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+  date: 2026-12-18
+  source: Hacker News Best
+  category: programming
+- title: GTA VI Now Playable at 30 FPS on Linux
+  url: "https://portwatch-vi.xyz/"
+  date: 2026-12-18
+  source: Hacker News Best
+  category: programming
+- title: Muse Glimmer 1.5
+  url: "https://dev.meta.ai/models/muse-glimmer"
+  date: 2026-12-18
+  source: Hacker News Best
+  category: programming
+- title: New versions of CockroachDB are going to be closed source
+  url: "https://www.cockroachlabs.com/blog/source-code-protection/"
   date: 2026-12-18
   source: Hacker News Best
   category: programming
@@ -23,36 +53,16 @@
   date: 2026-12-18
   source: Aeon
   category: philosophy
-- title: UK mountains in the Grand Canyon
-  url: "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/"
-  date: 2026-12-17
-  source: Simon Willison
-  category: ai
-- title: "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)"
-  url: "https://simonwillison.net/2026/Dec/17/datasette-paper/"
-  date: 2026-12-17
-  source: Simon Willison
-  category: ai
-- title: Mistral 5 Nano and Flash
-  url: "https://mistral.ai/news/mistral-5/"
-  date: 2026-12-17
-  source: Hacker News Best
-  category: programming
-- title: "1Password autofill leaked name, email and partial card numbers"
-  url: "https://www.terra.security/blog/1leak-1password-autofill-leak"
-  date: 2026-12-17
-  source: Hacker News Best
-  category: programming
-- title: Claude Conjectures
-  url: "https://www.anthropic.com/conjectures"
-  date: 2026-12-17
-  source: Hacker News Best
-  category: programming
-- title: Google suspended our whole GCP project on a suspected Gemini terms violation
-  url: "https://canarics.com/blog/google-suspended-our-gcp-project"
-  date: 2026-12-17
-  source: Hacker News Best
-  category: programming
+- title: "How to Get Over Someone: Help for Heartbreak from the Evolutionary History of Hiccups"
+  url: "https://www.themarginalian.org/2026/12/18/heartbreak-hiccups/"
+  date: 2026-12-18
+  source: The Marginalian
+  category: philosophy
+- title: Bertrand Russell on the Two Ingredients of Sanity in a Crazy World
+  url: "https://www.themarginalian.org/2026/12/18/bertrand-russell-sanity/"
+  date: 2026-12-18
+  source: The Marginalian
+  category: philosophy
 - title: The search for dark matter
   url: "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter"
   date: 2026-12-17
@@ -85,16 +95,6 @@
   category: philosophy
 - title: "The Madman Who Saved Mothers: The Invention of Handwashing and the Bittersweet True Love Story Behind ‘Frankenstein’"
   url: "https://www.themarginalian.org/2026/12/16/wollstonecraft-godwin-semmelweis/"
-  date: 2026-12-16
-  source: The Marginalian
-  category: philosophy
-- title: How Love (Finally) Comes to You
-  url: "https://www.themarginalian.org/2026/12/16/how-love-comes-to-you/"
-  date: 2026-12-16
-  source: The Marginalian
-  category: philosophy
-- title: "How to Be a Dragonfly: Notes on Living Through Transformation"
-  url: "https://www.themarginalian.org/2026/12/15/dragonfly/"
   date: 2026-12-16
   source: The Marginalian
   category: philosophy
