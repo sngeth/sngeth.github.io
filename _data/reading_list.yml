@@ -1,8 +1,58 @@
-- title: Expanding our safeguards on AI research
-  url: "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+- title: Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s
+  url: "https://compute.cheap/models/deepseek-v4-1-flash"
+  date: 2026-12-20
+  source: Hacker News Best
+  category: programming
+- title: "The Weather Keeper: An Illustrated Ode to Hearing the Call of Your Calling"
+  url: "https://www.themarginalian.org/2026/12/19/the-weather-keeper/"
+  date: 2026-12-20
+  source: The Marginalian
+  category: philosophy
+- title: How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)
+  url: "https://simonwillison.net/2026/Dec/19/datasette-io/"
+  date: 2026-12-19
+  source: Simon Willison
+  category: ai
+- title: Quoting Maciej Cegłowski
+  url: "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+  date: 2026-12-19
+  source: Simon Willison
+  category: ai
+- title: "Don't pay Claude API rates"
+  url: "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
   date: 2026-12-19
   source: Hacker News Best
   category: programming
+- title: "Tell HN: LinkedIn is resorting to fraud to sell premium"
+  url: "https://news.ycombinator.com/item?id=50968901"
+  date: 2026-12-19
+  source: Hacker News Best
+  category: programming
+- title: "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code"
+  url: "https://news.ycombinator.com/item?id=50968353"
+  date: 2026-12-19
+  source: Hacker News Best
+  category: programming
+- title: MIT + NO CLAUDE License (MITNC-1.0)
+  url: "https://github.com/the-shop/mitnc"
+  date: 2026-12-19
+  source: Hacker News Best
+  category: programming
+- title: "Trees, Stars, and Golden Birds: Favorite Books of 2026"
+  url: "https://www.themarginalian.org/2026/12/19/best-books-2026/"
+  date: 2026-12-19
+  source: The Marginalian
+  category: philosophy
+- title: Roots and the Meaning of Life
+  url: "https://www.themarginalian.org/2026/12/19/roots/"
+  date: 2026-12-19
+  source: The Marginalian
+  category: philosophy
+- title: "Finding Sanity in Sprezzatura: The Lost 16th-century Italian Art of Living with Fluency, Serenity, and Openness to Wonder"
+  url: "https://www.themarginalian.org/2026/12/19/sprezzatura/"
+  date: 2026-12-19
+  source: The Marginalian
+  category: philosophy
 - title: Search open data portals and import data into Datasette (Datasette Advent Day 18)
   url: "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
   date: 2026-12-18
@@ -18,36 +68,6 @@
   date: 2026-12-18
   source: Simon Willison
   category: ai
-- title: ijson-pyodide 3.6.0.post1
-  url: "https://simonwillison.net/2026/Dec/18/ijson-pyodide/"
-  date: 2026-12-18
-  source: Simon Willison
-  category: ai
-- title: datasette-unsafe-root-for-all 0.1a0
-  url: "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/"
-  date: 2026-12-18
-  source: Simon Willison
-  category: ai
-- title: "Three bugs in Anthropic's verified Rattle parser"
-  url: "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
-  date: 2026-12-18
-  source: Hacker News Best
-  category: programming
-- title: GTA VI Now Playable at 30 FPS on Linux
-  url: "https://portwatch-vi.xyz/"
-  date: 2026-12-18
-  source: Hacker News Best
-  category: programming
-- title: Muse Glimmer 1.5
-  url: "https://dev.meta.ai/models/muse-glimmer"
-  date: 2026-12-18
-  source: Hacker News Best
-  category: programming
-- title: New versions of CockroachDB are going to be closed source
-  url: "https://www.cockroachlabs.com/blog/source-code-protection/"
-  date: 2026-12-18
-  source: Hacker News Best
-  category: programming
 - title: Doulas at the threshold
   url: "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness"
   date: 2026-12-18
@@ -55,11 +75,6 @@
   category: philosophy
 - title: "How to Get Over Someone: Help for Heartbreak from the Evolutionary History of Hiccups"
   url: "https://www.themarginalian.org/2026/12/18/heartbreak-hiccups/"
-  date: 2026-12-18
-  source: The Marginalian
-  category: philosophy
-- title: Bertrand Russell on the Two Ingredients of Sanity in a Crazy World
-  url: "https://www.themarginalian.org/2026/12/18/bertrand-russell-sanity/"
   date: 2026-12-18
   source: The Marginalian
   category: philosophy
@@ -73,16 +88,6 @@
   date: 2026-12-17
   source: Aeon
   category: philosophy
-- title: "Trees, Stars, and Golden Birds: Favorite Books of 2026"
-  url: "https://www.themarginalian.org/2026/12/17/best-books-2026/"
-  date: 2026-12-17
-  source: The Marginalian
-  category: philosophy
-- title: How to Hold Yourself
-  url: "https://www.themarginalian.org/2026/12/16/wood/"
-  date: 2026-12-17
-  source: The Marginalian
-  category: philosophy
 - title: A Lean introduction to dependent types
   url: "https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/"
   date: 2026-12-16
@@ -92,11 +97,6 @@
   url: "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny"
   date: 2026-12-16
   source: Aeon
-  category: philosophy
-- title: "The Madman Who Saved Mothers: The Invention of Handwashing and the Bittersweet True Love Story Behind ‘Frankenstein’"
-  url: "https://www.themarginalian.org/2026/12/16/wollstonecraft-godwin-semmelweis/"
-  date: 2026-12-16
-  source: The Marginalian
   category: philosophy
 - title: Structural limits
   url: "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less"
