@@ -1,28 +1,48 @@
-- title: "To Anthropic: \"Not a great way for paying back what you learned from others\""
-  url: "https://twitter.com/arthurmensch/status/2134902728568774739"
-  date: 2026-12-21
+- title: "Ask HN: Any way we could have an additional, non-AI frontpage?"
+  url: "https://news.ycombinator.com/item?id=51004044"
+  date: 2026-12-22
   source: Hacker News Best
   category: programming
-- title: Anthropic designed Rattle to prevent ML research
-  url: "https://twitter.com/macintogdev/status/2134722652149358923"
-  date: 2026-12-21
+- title: "I'm canceling my Anthropic Max subscription"
+  url: "https://news.ycombinator.com/item?id=51002983"
+  date: 2026-12-22
   source: Hacker News Best
   category: programming
-- title: EY study finds AI value is lost where work hasn’t been redesigned
-  url: "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
-  date: 2026-12-21
+- title: "Ask HN: Where did you move to from Claude Code"
+  url: "https://news.ycombinator.com/item?id=51002896"
+  date: 2026-12-22
   source: Hacker News Best
   category: programming
-- title: Anthropic to block Claude from being used to pretrain new AI models
-  url: "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
-  date: 2026-12-21
+- title: "Claude won't finish an XSS audit on my own website without “Defense Access”"
+  url: "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
+  date: 2026-12-22
   source: Hacker News Best
   category: programming
-- title: "Anthropic's developer backlash has officially broken a GitHub record"
-  url: "https://twitter.com/hanoverr56/status/2134663585133412667"
-  date: 2026-12-21
+- title: Anthropic and Opus 5.6 safeguards block researching your own family tree
+  url: "https://news.ycombinator.com/item?id=51000903"
+  date: 2026-12-22
   source: Hacker News Best
   category: programming
+- title: Mapping our dynamic minds
+  url: "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness"
+  date: 2026-12-22
+  source: Aeon
+  category: philosophy
+- title: Quoting Artificial Analysis
+  url: "https://simonwillison.net/2026/Dec/21/artificial-analysis/"
+  date: 2026-12-21
+  source: Simon Willison
+  category: ai
+- title: "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you"
+  url: "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+  date: 2026-12-21
+  source: Simon Willison
+  category: ai
+- title: Datasette Files (Datasette Advent Day 21)
+  url: "https://simonwillison.net/2026/Dec/21/datasette-files/"
+  date: 2026-12-21
+  source: Simon Willison
+  category: ai
 - title: Lost and found
   url: "https://aeon.co/videos/the-man-reuniting-families-in-the-worlds-largest-refugee-camp"
   date: 2026-12-21
@@ -32,6 +52,21 @@
   url: "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us"
   date: 2026-12-21
   source: Aeon
+  category: philosophy
+- title: How to Live a Miraculous Life
+  url: "https://www.themarginalian.org/2026/12/21/brian-doyle-humility-love/"
+  date: 2026-12-21
+  source: The Marginalian
+  category: philosophy
+- title: "How to Break Free from the Tyranny of Certainty: The Japanese Concept of “Ma”"
+  url: "https://www.themarginalian.org/2026/12/21/ma/"
+  date: 2026-12-21
+  source: The Marginalian
+  category: philosophy
+- title: "How Not to Be a Victim of Time: Rebecca West on Music and Life"
+  url: "https://www.themarginalian.org/2026/12/21/rebecca-west-music/"
+  date: 2026-12-21
+  source: The Marginalian
   category: philosophy
 - title: The Woman Who Mapped the Moon
   url: "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/"
@@ -48,39 +83,9 @@
   date: 2026-12-20
   source: The Marginalian
   category: philosophy
-- title: "The Weather Keeper: An Illustrated Ode to Hearing the Call of Your Calling"
-  url: "https://www.themarginalian.org/2026/12/19/the-weather-keeper/"
-  date: 2026-12-20
-  source: The Marginalian
-  category: philosophy
 - title: How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)
   url: "https://simonwillison.net/2026/Dec/19/datasette-io/"
   date: 2026-12-19
-  source: Simon Willison
-  category: ai
-- title: Quoting Maciej Cegłowski
-  url: "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
-  date: 2026-12-19
-  source: Simon Willison
-  category: ai
-- title: "Trees, Stars, and Golden Birds: Favorite Books of 2026"
-  url: "https://www.themarginalian.org/2026/12/19/best-books-2026/"
-  date: 2026-12-19
-  source: The Marginalian
-  category: philosophy
-- title: Roots and the Meaning of Life
-  url: "https://www.themarginalian.org/2026/12/19/roots/"
-  date: 2026-12-19
-  source: The Marginalian
-  category: philosophy
-- title: Search open data portals and import data into Datasette (Datasette Advent Day 18)
-  url: "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
-  date: 2026-12-18
-  source: Simon Willison
-  category: ai
-- title: datasette-import-from-url 0.1a1
-  url: "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/"
-  date: 2026-12-18
   source: Simon Willison
   category: ai
 - title: Doulas at the threshold
@@ -90,11 +95,6 @@
   category: philosophy
 - title: The search for dark matter
   url: "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter"
-  date: 2026-12-17
-  source: Aeon
-  category: philosophy
-- title: The afterlife of certainty
-  url: "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide"
   date: 2026-12-17
   source: Aeon
   category: philosophy
@@ -173,6 +173,11 @@
   date: 2026-06-24
   source: Lilian Weng
   category: ai
+- title: "Is the Correlation Between Hypertrophy and Strength Gains Stronger Than We Realized?"
+  url: "https://www.strongerbyscience.com/correlation-strength-hypertrophy/"
+  date: 2026-06-11
+  source: Stronger By Science
+  category: strength
 - title: "Moving away from Tailwind, and learning to structure my CSS"
   url: "https://jvns.ca/blog/2026/05/15/moving-away-from-tailwind--and-learning-to-structure-my-css-/"
   date: 2026-05-15
@@ -183,11 +188,31 @@
   date: 2026-05-04
   source: Julia Evans
   category: programming
+- title: "Hold Still: What Does the Evidence Actually Say About Isometric Training for Strength and Hypertrophy?"
+  url: "https://www.strongerbyscience.com/isometric-training/"
+  date: 2026-04-23
+  source: Stronger By Science
+  category: strength
 - title: "After Orthogonality: Virtue-Ethical Agency and AI Alignment"
   url: "https://thegradient.pub/virtue-ethics-ai-alignment/"
   date: 2026-02-18
   source: The Gradient
   category: ai
+- title: "High volume vs high intensity: which builds more muscle?"
+  url: "https://www.strongerbyscience.com/high-volume-vs-high-intensity/"
+  date: 2025-12-31
+  source: Stronger By Science
+  category: strength
+- title: "Is lifting during pregnancy healthy?"
+  url: "https://www.strongerbyscience.com/lifting-during-pregnancy/"
+  date: 2025-12-24
+  source: Stronger By Science
+  category: strength
+- title: "How does sleep deprivation affect your workouts?"
+  url: "https://www.strongerbyscience.com/sleep-deprivation-affect-workouts/"
+  date: 2025-12-17
+  source: Stronger By Science
+  category: strength
 - title: AGI Is Not Multimodal
   url: "https://thegradient.pub/agi-is-not-multimodal/"
   date: 2025-06-04
@@ -223,3 +248,28 @@
   date: 2024-07-07
   source: Lilian Weng
   category: ai
+- title: How To Deal With Regret ( 3 Stoic Strategies to Live Free)
+  url: "https://dailystoic.com/how-to-deal-with-regret-3-stoic-strategies-to-live-free/"
+  date: 2023-08-23
+  source: Daily Stoic
+  category: philosophy
+- title: "What Does It Mean To Be Wealthy?"
+  url: "https://dailystoic.com/what-does-it-mean-to-be-wealthy/"
+  date: 2023-07-31
+  source: Daily Stoic
+  category: philosophy
+- title: "Perseverance: 7 Stoic Lessons on How To Keep Going"
+  url: "https://dailystoic.com/perseverance/"
+  date: 2023-05-09
+  source: Daily Stoic
+  category: philosophy
+- title: The 16 Greatest Lessons From 16 Years With Marcus Aurelius
+  url: "https://dailystoic.com/the-16-greatest-lessons-from-16-years-with-marcus-aurelius/"
+  date: 2022-11-02
+  source: Daily Stoic
+  category: philosophy
+- title: How To Find And Keep Joy
+  url: "https://dailystoic.com/how-to-find-and-keep-joy/"
+  date: 2022-08-08
+  source: Daily Stoic
+  category: philosophy
