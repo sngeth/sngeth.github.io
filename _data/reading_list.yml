@@ -1,25 +1,55 @@
-- title: "Ask HN: Any way we could have an additional, non-AI frontpage?"
-  url: "https://news.ycombinator.com/item?id=51004044"
+- title: Quoting Boris Cherny
+  url: "https://simonwillison.net/2026/Dec/23/boris-cherny/"
+  date: 2026-12-23
+  source: Simon Willison
+  category: ai
+- title: Clint Eastwood has died
+  url: "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
+  date: 2026-12-23
+  source: Hacker News Best
+  category: programming
+- title: "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data"
+  url: "https://news.ycombinator.com/item?id=51016411"
+  date: 2026-12-23
+  source: Hacker News Best
+  category: programming
+- title: "Penny, here"
+  url: "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny"
+  date: 2026-12-23
+  source: Aeon
+  category: philosophy
+- title: Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)
+  url: "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/"
+  date: 2026-12-22
+  source: Simon Willison
+  category: ai
+- title: datasette-export-database 0.3a3
+  url: "https://simonwillison.net/2026/Dec/22/datasette-export-database/"
+  date: 2026-12-22
+  source: Simon Willison
+  category: ai
+- title: llm-anthropic 0.32
+  url: "https://simonwillison.net/2026/Dec/22/llm-anthropic/"
+  date: 2026-12-22
+  source: Simon Willison
+  category: ai
+- title: asgi-gzip 0.4
+  url: "https://simonwillison.net/2026/Dec/22/asgi-gzip/"
+  date: 2026-12-22
+  source: Simon Willison
+  category: ai
+- title: The Blood programming language
+  url: "https://github.com/anomalyco/blood"
   date: 2026-12-22
   source: Hacker News Best
   category: programming
-- title: "I'm canceling my Anthropic Max subscription"
-  url: "https://news.ycombinator.com/item?id=51002983"
+- title: Verified ZDR
+  url: "https://openrouter.ai/blog/announcements/verified-zdr/"
   date: 2026-12-22
   source: Hacker News Best
   category: programming
-- title: "Ask HN: Where did you move to from Claude Code"
-  url: "https://news.ycombinator.com/item?id=51002896"
-  date: 2026-12-22
-  source: Hacker News Best
-  category: programming
-- title: "Claude won't finish an XSS audit on my own website without “Defense Access”"
-  url: "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
-  date: 2026-12-22
-  source: Hacker News Best
-  category: programming
-- title: Anthropic and Opus 5.6 safeguards block researching your own family tree
-  url: "https://news.ycombinator.com/item?id=51000903"
+- title: Starship Caught
+  url: "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
   date: 2026-12-22
   source: Hacker News Best
   category: programming
@@ -28,21 +58,16 @@
   date: 2026-12-22
   source: Aeon
   category: philosophy
-- title: Quoting Artificial Analysis
-  url: "https://simonwillison.net/2026/Dec/21/artificial-analysis/"
-  date: 2026-12-21
-  source: Simon Willison
-  category: ai
-- title: "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you"
-  url: "https://simonwillison.net/2026/Dec/21/claude-5-6/"
-  date: 2026-12-21
-  source: Simon Willison
-  category: ai
-- title: Datasette Files (Datasette Advent Day 21)
-  url: "https://simonwillison.net/2026/Dec/21/datasette-files/"
-  date: 2026-12-21
-  source: Simon Willison
-  category: ai
+- title: "The Art of Aimlessness: A Japanese Archery Master on How to Let Go of Yourself in Order to Lay Hold of Your Goal"
+  url: "https://www.themarginalian.org/2026/12/22/zen-archery/"
+  date: 2026-12-22
+  source: The Marginalian
+  category: philosophy
+- title: "How to Feel Whole in a Broken World: An Astronaut’s Antidote to Despair"
+  url: "https://www.themarginalian.org/2026/12/22/astronaut-aurora-despair/"
+  date: 2026-12-22
+  source: The Marginalian
+  category: philosophy
 - title: Lost and found
   url: "https://aeon.co/videos/the-man-reuniting-families-in-the-worlds-largest-refugee-camp"
   date: 2026-12-21
@@ -52,11 +77,6 @@
   url: "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us"
   date: 2026-12-21
   source: Aeon
-  category: philosophy
-- title: How to Live a Miraculous Life
-  url: "https://www.themarginalian.org/2026/12/21/brian-doyle-humility-love/"
-  date: 2026-12-21
-  source: The Marginalian
   category: philosophy
 - title: "How to Break Free from the Tyranny of Certainty: The Japanese Concept of “Ma”"
   url: "https://www.themarginalian.org/2026/12/21/ma/"
@@ -73,29 +93,9 @@
   date: 2026-12-21
   source: The Marginalian
   category: philosophy
-- title: "The <datasette-lite> Web Component (Datasette Advent Day 20)"
-  url: "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"
-  date: 2026-12-20
-  source: Simon Willison
-  category: ai
-- title: "I Work Like a Gardener: Artist Joan Miró on the Proper Pace for Creative Work"
-  url: "https://www.themarginalian.org/2026/12/20/i-work-like-a-gardener-joan-miro/"
-  date: 2026-12-20
-  source: The Marginalian
-  category: philosophy
-- title: How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)
-  url: "https://simonwillison.net/2026/Dec/19/datasette-io/"
-  date: 2026-12-19
-  source: Simon Willison
-  category: ai
 - title: Doulas at the threshold
   url: "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness"
   date: 2026-12-18
-  source: Aeon
-  category: philosophy
-- title: The search for dark matter
-  url: "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter"
-  date: 2026-12-17
   source: Aeon
   category: philosophy
 - title: A Lean introduction to dependent types
