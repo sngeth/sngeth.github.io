@@ -1,15 +1,50 @@
+- title: "Neutrino-2: Frontier 26B Reasoning in 4.8 GB"
+  url: "https://www.fermionresearch.com/research/neutrino-2/"
+  date: 2026-12-24
+  source: Hacker News Best
+  category: programming
+- title: A sonnet for another machine
+  url: "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+  date: 2026-12-24
+  source: Hacker News Best
+  category: programming
+- title: Gatorville
+  url: "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up"
+  date: 2026-12-24
+  source: Aeon
+  category: philosophy
+- title: "What is a non-foolish risk?"
+  url: "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk"
+  date: 2026-12-24
+  source: Aeon
+  category: philosophy
+- title: "How to Fall in Love Better: A Field Guide to Enlightened Enchantment"
+  url: "https://www.themarginalian.org/2026/12/23/love-enchantment/"
+  date: 2026-12-24
+  source: The Marginalian
+  category: philosophy
+- title: Datasette Edit (Datasette Advent Day 23)
+  url: "https://simonwillison.net/2026/Dec/23/datasette-edit/"
+  date: 2026-12-23
+  source: Simon Willison
+  category: ai
 - title: Quoting Boris Cherny
   url: "https://simonwillison.net/2026/Dec/23/boris-cherny/"
   date: 2026-12-23
   source: Simon Willison
   category: ai
-- title: Clint Eastwood has died
-  url: "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
+- title: Opus 5.6 passes Opus 5.5 as most condescending model
+  url: "https://micjm.com/blog/opus-5.6-most-condescending/"
   date: 2026-12-23
   source: Hacker News Best
   category: programming
-- title: "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data"
-  url: "https://news.ycombinator.com/item?id=51016411"
+- title: "Neon vs. Opus: we measured what benchmarks can't tell you"
+  url: "https://devin.ai/blog/neon-vs-opus"
+  date: 2026-12-23
+  source: Hacker News Best
+  category: programming
+- title: "Tell HN: OpenAI is nerfing their models too, even with Daybreak"
+  url: "https://news.ycombinator.com/item?id=51027707"
   date: 2026-12-23
   source: Hacker News Best
   category: programming
@@ -33,26 +68,6 @@
   date: 2026-12-22
   source: Simon Willison
   category: ai
-- title: asgi-gzip 0.4
-  url: "https://simonwillison.net/2026/Dec/22/asgi-gzip/"
-  date: 2026-12-22
-  source: Simon Willison
-  category: ai
-- title: The Blood programming language
-  url: "https://github.com/anomalyco/blood"
-  date: 2026-12-22
-  source: Hacker News Best
-  category: programming
-- title: Verified ZDR
-  url: "https://openrouter.ai/blog/announcements/verified-zdr/"
-  date: 2026-12-22
-  source: Hacker News Best
-  category: programming
-- title: Starship Caught
-  url: "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
-  date: 2026-12-22
-  source: Hacker News Best
-  category: programming
 - title: Mapping our dynamic minds
   url: "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness"
   date: 2026-12-22
@@ -73,11 +88,6 @@
   date: 2026-12-21
   source: Aeon
   category: philosophy
-- title: The hominin in the mirror
-  url: "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us"
-  date: 2026-12-21
-  source: Aeon
-  category: philosophy
 - title: "How to Break Free from the Tyranny of Certainty: The Japanese Concept of “Ma”"
   url: "https://www.themarginalian.org/2026/12/21/ma/"
   date: 2026-12-21
@@ -87,16 +97,6 @@
   url: "https://www.themarginalian.org/2026/12/21/rebecca-west-music/"
   date: 2026-12-21
   source: The Marginalian
-  category: philosophy
-- title: The Woman Who Mapped the Moon
-  url: "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/"
-  date: 2026-12-21
-  source: The Marginalian
-  category: philosophy
-- title: Doulas at the threshold
-  url: "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness"
-  date: 2026-12-18
-  source: Aeon
   category: philosophy
 - title: A Lean introduction to dependent types
   url: "https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/"
