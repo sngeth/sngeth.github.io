@@ -1,10 +1,35 @@
-- title: "Neutrino-2: Frontier 26B Reasoning in 4.8 GB"
-  url: "https://www.fermionresearch.com/research/neutrino-2/"
+- title: How I build and release Datasette plugins (Datasette Advent Day 25)
+  url: "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+  date: 2026-12-25
+  source: Simon Willison
+  category: ai
+- title: Opus had silently removed full protein sequences from our mutation SFT data
+  url: "https://twitter.com/wufang40615703/status/2136311263143874671"
+  date: 2026-12-25
+  source: Hacker News Best
+  category: programming
+- title: Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)
+  url: "https://simonwillison.net/2026/Dec/24/dbshare-town/"
+  date: 2026-12-24
+  source: Simon Willison
+  category: ai
+- title: "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation"
+  url: "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/"
   date: 2026-12-24
   source: Hacker News Best
   category: programming
-- title: A sonnet for another machine
-  url: "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+- title: A full 0-click AirDrop chain from a TLS bug
+  url: "https://calif.io/research/airdrop"
+  date: 2026-12-24
+  source: Hacker News Best
+  category: programming
+- title: "OpenAI Codex now refuses to compose original music via MIDI, notation, and code"
+  url: "https://github.com/openai/codex/issues/70477"
+  date: 2026-12-24
+  source: Hacker News Best
+  category: programming
+- title: Backdoor in upstream anacron since Dec 2025
+  url: "https://www.openwall.com/lists/oss-security/2026/12/24/12"
   date: 2026-12-24
   source: Hacker News Best
   category: programming
@@ -33,21 +58,6 @@
   date: 2026-12-23
   source: Simon Willison
   category: ai
-- title: Opus 5.6 passes Opus 5.5 as most condescending model
-  url: "https://micjm.com/blog/opus-5.6-most-condescending/"
-  date: 2026-12-23
-  source: Hacker News Best
-  category: programming
-- title: "Neon vs. Opus: we measured what benchmarks can't tell you"
-  url: "https://devin.ai/blog/neon-vs-opus"
-  date: 2026-12-23
-  source: Hacker News Best
-  category: programming
-- title: "Tell HN: OpenAI is nerfing their models too, even with Daybreak"
-  url: "https://news.ycombinator.com/item?id=51027707"
-  date: 2026-12-23
-  source: Hacker News Best
-  category: programming
 - title: "Penny, here"
   url: "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny"
   date: 2026-12-23
@@ -55,16 +65,6 @@
   category: philosophy
 - title: Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)
   url: "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/"
-  date: 2026-12-22
-  source: Simon Willison
-  category: ai
-- title: datasette-export-database 0.3a3
-  url: "https://simonwillison.net/2026/Dec/22/datasette-export-database/"
-  date: 2026-12-22
-  source: Simon Willison
-  category: ai
-- title: llm-anthropic 0.32
-  url: "https://simonwillison.net/2026/Dec/22/llm-anthropic/"
   date: 2026-12-22
   source: Simon Willison
   category: ai
