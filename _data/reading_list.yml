@@ -1,10 +1,40 @@
+- title: "Quoting Sholto Douglas, Anthropic"
+  url: "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+  date: 2026-12-26
+  source: Simon Willison
+  category: ai
+- title: Pelican brass band Christmas carols
+  url: "https://simonwillison.net/2026/Dec/25/pelican-brass-band/"
+  date: 2026-12-25
+  source: Simon Willison
+  category: ai
 - title: How I build and release Datasette plugins (Datasette Advent Day 25)
   url: "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
   date: 2026-12-25
   source: Simon Willison
   category: ai
-- title: Opus had silently removed full protein sequences from our mutation SFT data
-  url: "https://twitter.com/wufang40615703/status/2136311263143874671"
+- title: End of an Era
+  url: "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
+  date: 2026-12-25
+  source: Hacker News Best
+  category: programming
+- title: "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails"
+  url: "https://twitter.com/_sholtodouglas/status/2136543791209455758"
+  date: 2026-12-25
+  source: Hacker News Best
+  category: programming
+- title: "Ask HN: What fiction books have you been reading in 2026?"
+  url: "https://news.ycombinator.com/item?id=51053147"
+  date: 2026-12-25
+  source: Hacker News Best
+  category: programming
+- title: Freenet 1.0
+  url: "https://freenet.org/about/news/freenet-1-0/"
+  date: 2026-12-25
+  source: Hacker News Best
+  category: programming
+- title: Inference Cooperative
+  url: "https://docs.inference.coop/"
   date: 2026-12-25
   source: Hacker News Best
   category: programming
@@ -13,26 +43,6 @@
   date: 2026-12-24
   source: Simon Willison
   category: ai
-- title: "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation"
-  url: "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/"
-  date: 2026-12-24
-  source: Hacker News Best
-  category: programming
-- title: A full 0-click AirDrop chain from a TLS bug
-  url: "https://calif.io/research/airdrop"
-  date: 2026-12-24
-  source: Hacker News Best
-  category: programming
-- title: "OpenAI Codex now refuses to compose original music via MIDI, notation, and code"
-  url: "https://github.com/openai/codex/issues/70477"
-  date: 2026-12-24
-  source: Hacker News Best
-  category: programming
-- title: Backdoor in upstream anacron since Dec 2025
-  url: "https://www.openwall.com/lists/oss-security/2026/12/24/12"
-  date: 2026-12-24
-  source: Hacker News Best
-  category: programming
 - title: Gatorville
   url: "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up"
   date: 2026-12-24
@@ -53,21 +63,11 @@
   date: 2026-12-23
   source: Simon Willison
   category: ai
-- title: Quoting Boris Cherny
-  url: "https://simonwillison.net/2026/Dec/23/boris-cherny/"
-  date: 2026-12-23
-  source: Simon Willison
-  category: ai
 - title: "Penny, here"
   url: "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny"
   date: 2026-12-23
   source: Aeon
   category: philosophy
-- title: Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)
-  url: "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/"
-  date: 2026-12-22
-  source: Simon Willison
-  category: ai
 - title: Mapping our dynamic minds
   url: "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness"
   date: 2026-12-22
