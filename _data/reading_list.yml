@@ -1,46 +1,66 @@
-- title: "Every \"rogue AI\" incident was prompted to go rogue"
-  url: "https://emeraldbook.org/news/dec-2526-2/"
+- title: Quoting Helen Toner
+  url: "https://simonwillison.net/2026/Dec/30/helen-toner/"
+  date: 2026-12-30
+  source: Simon Willison
+  category: ai
+- title: Jarvis
+  url: "https://simonwillison.net/2026/Dec/30/jarvis/"
+  date: 2026-12-30
+  source: Simon Willison
+  category: ai
+- title: Quoting Amos Wenger
+  url: "https://simonwillison.net/2026/Dec/30/amos-wenger/"
+  date: 2026-12-30
+  source: Simon Willison
+  category: ai
+- title: Claude Opus 5.6 silently sabotaged project over its own ethical judgments
+  url: "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
+  date: 2026-12-30
+  source: Hacker News Best
+  category: programming
+- title: Datasette video advent calendar retrospective
+  url: "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+  date: 2026-12-29
+  source: Simon Willison
+  category: ai
+- title: "Why is everyone making the same game?"
+  url: "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
   date: 2026-12-29
   source: Hacker News Best
   category: programming
-- title: OpenRouter for Uncensored Models
-  url: "https://openuncensored.com"
+- title: "Ask HN: Best short but information dense books?"
+  url: "https://news.ycombinator.com/item?id=51109767"
   date: 2026-12-29
   source: Hacker News Best
   category: programming
-- title: Removing a fraud prevention test from Claude
-  url: "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+- title: A 26-year-old glibc bug that gives you root without a password
+  url: "https://wakefield.co/research/glibc-local-privilege-escalation"
   date: 2026-12-29
   source: Hacker News Best
   category: programming
-- title: Fraude – Anthropic Wall of Shame
-  url: "https://edison-land.github.io/fraude/?lang=en"
+- title: Why Anthropic is a bad company
+  url: "https://osano.ai/words/anthropic-is-evil"
+  date: 2026-12-29
+  source: Hacker News Best
+  category: programming
+- title: "The Bird in the Heart, the Sea in the Soul, and How to Be More Alive: The Best of The Marginalian 2026"
+  url: "https://www.themarginalian.org/2026/12/28/best-of-2026/"
+  date: 2026-12-29
+  source: The Marginalian
+  category: philosophy
+- title: Ursula K. Le Guin on the Meaning of Life
+  url: "https://www.themarginalian.org/2026/12/28/le-guin-life/"
   date: 2026-12-28
-  source: Hacker News Best
-  category: programming
-- title: "Check if Claude Desktop's hidden device check ran on your computer"
-  url: "https://github.com/LayoutXML/Umber-Finch-check"
+  source: The Marginalian
+  category: philosophy
+- title: "Truth, Fact, and the Patterning of Reality: Virginia Woolf on How We Come to Know the World"
+  url: "https://www.themarginalian.org/2026/12/28/virginia-woolf-truth/"
   date: 2026-12-28
-  source: Hacker News Best
-  category: programming
+  source: The Marginalian
+  category: philosophy
 - title: Publishing Git repos with a static site generator
   url: "https://simonwillison.net/2026/Dec/27/git-repos-static/"
   date: 2026-12-27
-  source: Simon Willison
-  category: ai
-- title: Endings and Beginnings
-  url: "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
-  date: 2026-12-27
-  source: Simon Willison
-  category: ai
-- title: "You Can't Force People to Fix Things: An Interview with Colin Percival"
-  url: "https://simonwillison.net/2026/Dec/27/hn-51072289/"
-  date: 2026-12-27
-  source: Simon Willison
-  category: ai
-- title: "Quoting Sholto Douglas, Anthropic"
-  url: "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
-  date: 2026-12-26
   source: Simon Willison
   category: ai
 - title: "How to Hear the Voice of Intuition: Music, the Harmonics of Wholeness, and the Key to the Prison of Reason"
@@ -53,16 +73,6 @@
   date: 2026-12-26
   source: The Marginalian
   category: philosophy
-- title: "The Third Self: Mary Oliver on Creativity and Time"
-  url: "https://www.themarginalian.org/2026/12/26/mary-oliver-upstream-creativity-power-time/"
-  date: 2026-12-26
-  source: The Marginalian
-  category: philosophy
-- title: Pelican brass band Christmas carols
-  url: "https://simonwillison.net/2026/Dec/25/pelican-brass-band/"
-  date: 2026-12-25
-  source: Simon Willison
-  category: ai
 - title: Gatorville
   url: "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up"
   date: 2026-12-24
@@ -73,11 +83,6 @@
   date: 2026-12-24
   source: Aeon
   category: philosophy
-- title: "How to Fall in Love Better: A Field Guide to Enlightened Enchantment"
-  url: "https://www.themarginalian.org/2026/12/23/love-enchantment/"
-  date: 2026-12-24
-  source: The Marginalian
-  category: philosophy
 - title: "Penny, here"
   url: "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny"
   date: 2026-12-23
@@ -87,11 +92,6 @@
   url: "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness"
   date: 2026-12-22
   source: Aeon
-  category: philosophy
-- title: "The Art of Aimlessness: A Japanese Archery Master on How to Let Go of Yourself in Order to Lay Hold of Your Goal"
-  url: "https://www.themarginalian.org/2026/12/22/zen-archery/"
-  date: 2026-12-22
-  source: The Marginalian
   category: philosophy
 - title: Lost and found
   url: "https://aeon.co/videos/the-man-reuniting-families-in-the-worlds-largest-refugee-camp"
