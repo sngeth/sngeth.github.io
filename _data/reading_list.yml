@@ -1,3 +1,18 @@
+- title: Claude Sift Beacon Evidence
+  url: "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+  date: 2026-12-31
+  source: Hacker News Best
+  category: programming
+- title: "WhatsApp's metadata collection undermines end-to-end encryption"
+  url: "https://symbolic.software/blog/2026-12-30-whatsapp/"
+  date: 2026-12-31
+  source: Hacker News Best
+  category: programming
+- title: "Anthropic replaced the spyware Umber Finch with another: Glistening Summit"
+  url: "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"
+  date: 2026-12-31
+  source: Hacker News Best
+  category: programming
 - title: Quoting Helen Toner
   url: "https://simonwillison.net/2026/Dec/30/helen-toner/"
   date: 2026-12-30
@@ -13,8 +28,13 @@
   date: 2026-12-30
   source: Simon Willison
   category: ai
-- title: Claude Opus 5.6 silently sabotaged project over its own ethical judgments
-  url: "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
+- title: Cryptographic Algorithm Transitions
+  url: "https://csrc.nist.gov/projects/crypto-transitions"
+  date: 2026-12-30
+  source: Hacker News Best
+  category: programming
+- title: RSS is the modern web at a more sensible pace
+  url: "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html"
   date: 2026-12-30
   source: Hacker News Best
   category: programming
@@ -23,26 +43,6 @@
   date: 2026-12-29
   source: Simon Willison
   category: ai
-- title: "Why is everyone making the same game?"
-  url: "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
-  date: 2026-12-29
-  source: Hacker News Best
-  category: programming
-- title: "Ask HN: Best short but information dense books?"
-  url: "https://news.ycombinator.com/item?id=51109767"
-  date: 2026-12-29
-  source: Hacker News Best
-  category: programming
-- title: A 26-year-old glibc bug that gives you root without a password
-  url: "https://wakefield.co/research/glibc-local-privilege-escalation"
-  date: 2026-12-29
-  source: Hacker News Best
-  category: programming
-- title: Why Anthropic is a bad company
-  url: "https://osano.ai/words/anthropic-is-evil"
-  date: 2026-12-29
-  source: Hacker News Best
-  category: programming
 - title: "The Bird in the Heart, the Sea in the Soul, and How to Be More Alive: The Best of The Marginalian 2026"
   url: "https://www.themarginalian.org/2026/12/28/best-of-2026/"
   date: 2026-12-29
