@@ -1,18 +1,53 @@
-- title: Claude Sift Beacon Evidence
-  url: "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+- title: Quoting Ben Collins
+  url: "https://simonwillison.net/2027/Jan/1/ben-collins/"
+  date: 2027-01-01
+  source: Simon Willison
+  category: ai
+- title: Codex Desktop sends raw Git diffs to analytics with analytics disabled
+  url: "https://github.com/openai/codex/issues/71902"
+  date: 2027-01-01
+  source: Hacker News Best
+  category: programming
+- title: unkernel
+  url: "https://simonwillison.net/2026/Dec/31/unkernel/"
+  date: 2026-12-31
+  source: Simon Willison
+  category: ai
+- title: Grok 5 and River-1-Base
+  url: "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+  date: 2026-12-31
+  source: Simon Willison
+  category: ai
+- title: "Summary of reading: October - December 2026"
+  url: "https://eli.thegreenplace.net/2026/summary-of-reading-october-december-2026/"
+  date: 2026-12-31
+  source: Eli Bendersky
+  category: programming
+- title: "What do people do all day?"
+  url: "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/"
   date: 2026-12-31
   source: Hacker News Best
   category: programming
-- title: "WhatsApp's metadata collection undermines end-to-end encryption"
-  url: "https://symbolic.software/blog/2026-12-30-whatsapp/"
+- title: "Tell HN: Opus 5.5 is aggressively checking licenses"
+  url: "https://news.ycombinator.com/item?id=51139671"
   date: 2026-12-31
   source: Hacker News Best
   category: programming
-- title: "Anthropic replaced the spyware Umber Finch with another: Glistening Summit"
-  url: "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"
+- title: "Ask HN: Good alternatives to Claude?"
+  url: "https://news.ycombinator.com/item?id=51139409"
   date: 2026-12-31
   source: Hacker News Best
   category: programming
+- title: Opus 5.6 refuses to engage in jokes about Anthropic or Dario
+  url: "https://twitter.com/thdxr/status/2138493207973376212"
+  date: 2026-12-31
+  source: Hacker News Best
+  category: programming
+- title: "New Year’s Eve: Astronomer and Poet Rebecca Elson’s Spare, Stunning Meditation on the Mystery of Being"
+  url: "https://www.themarginalian.org/2026/12/30/new-years-eve-rebecca-elson/"
+  date: 2026-12-31
+  source: The Marginalian
+  category: philosophy
 - title: Quoting Helen Toner
   url: "https://simonwillison.net/2026/Dec/30/helen-toner/"
   date: 2026-12-30
@@ -23,26 +58,11 @@
   date: 2026-12-30
   source: Simon Willison
   category: ai
-- title: Quoting Amos Wenger
-  url: "https://simonwillison.net/2026/Dec/30/amos-wenger/"
+- title: C.S. Lewis on How to Structure the Days of a Creative Life and Train the Receptive Imagination
+  url: "https://www.themarginalian.org/2026/12/30/c-s-lewis-schedule/"
   date: 2026-12-30
-  source: Simon Willison
-  category: ai
-- title: Cryptographic Algorithm Transitions
-  url: "https://csrc.nist.gov/projects/crypto-transitions"
-  date: 2026-12-30
-  source: Hacker News Best
-  category: programming
-- title: RSS is the modern web at a more sensible pace
-  url: "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html"
-  date: 2026-12-30
-  source: Hacker News Best
-  category: programming
-- title: Datasette video advent calendar retrospective
-  url: "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
-  date: 2026-12-29
-  source: Simon Willison
-  category: ai
+  source: The Marginalian
+  category: philosophy
 - title: "The Bird in the Heart, the Sea in the Soul, and How to Be More Alive: The Best of The Marginalian 2026"
   url: "https://www.themarginalian.org/2026/12/28/best-of-2026/"
   date: 2026-12-29
@@ -56,21 +76,6 @@
 - title: "Truth, Fact, and the Patterning of Reality: Virginia Woolf on How We Come to Know the World"
   url: "https://www.themarginalian.org/2026/12/28/virginia-woolf-truth/"
   date: 2026-12-28
-  source: The Marginalian
-  category: philosophy
-- title: Publishing Git repos with a static site generator
-  url: "https://simonwillison.net/2026/Dec/27/git-repos-static/"
-  date: 2026-12-27
-  source: Simon Willison
-  category: ai
-- title: "How to Hear the Voice of Intuition: Music, the Harmonics of Wholeness, and the Key to the Prison of Reason"
-  url: "https://www.themarginalian.org/2026/12/26/alice-parker-music/"
-  date: 2026-12-26
-  source: The Marginalian
-  category: philosophy
-- title: "Henry Miller on the Secret to Growth, in Art and in Life"
-  url: "https://www.themarginalian.org/2026/12/26/henry-miller-watercolor/"
-  date: 2026-12-26
   source: The Marginalian
   category: philosophy
 - title: Gatorville
@@ -126,11 +131,6 @@
 - title: Notes on the complex roots of unity
   url: "https://eli.thegreenplace.net/2026/notes-on-the-complex-roots-of-unity/"
   date: 2026-10-17
-  source: Eli Bendersky
-  category: programming
-- title: Monte-Carlo simulations
-  url: "https://eli.thegreenplace.net/2026/monte-carlo-simulations/"
-  date: 2026-10-07
   source: Eli Bendersky
   category: programming
 - title: Replacing the old battery on rechargeable bike lights
