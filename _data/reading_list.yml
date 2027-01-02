@@ -1,10 +1,40 @@
+- title: No more trivial problems
+  url: "https://simonwillison.net/2027/Jan/2/trivial/"
+  date: 2027-01-02
+  source: Simon Willison
+  category: ai
+- title: "Blood language: More sweat and tears than proper benchmarking"
+  url: "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1"
+  date: 2027-01-02
+  source: Hacker News Best
+  category: programming
+- title: Stewart Brand has died
+  url: "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html"
+  date: 2027-01-02
+  source: Hacker News Best
+  category: programming
+- title: 174 new Polymarket accounts bet 18.6x normal before the Iran strike
+  url: "https://www.petervijeh.com/projects/iran-strike"
+  date: 2027-01-02
+  source: Hacker News Best
+  category: programming
+- title: "2026 in LLMs: The year of tools in a loop"
+  url: "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+  date: 2027-01-01
+  source: Simon Willison
+  category: ai
 - title: Quoting Ben Collins
   url: "https://simonwillison.net/2027/Jan/1/ben-collins/"
   date: 2027-01-01
   source: Simon Willison
   category: ai
-- title: Codex Desktop sends raw Git diffs to analytics with analytics disabled
-  url: "https://github.com/openai/codex/issues/71902"
+- title: "Tell HN: Travis CI shutting down by July 2027"
+  url: "https://news.ycombinator.com/item?id=51150413"
+  date: 2027-01-01
+  source: Hacker News Best
+  category: programming
+- title: TRELLIS.3
+  url: "https://microsoft.github.io/TRELLIS.3/"
   date: 2027-01-01
   source: Hacker News Best
   category: programming
@@ -23,59 +53,29 @@
   date: 2026-12-31
   source: Eli Bendersky
   category: programming
-- title: "What do people do all day?"
-  url: "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/"
+- title: "A Spell Against Stagnation: John O’Donohue on Beginnings"
+  url: "https://www.themarginalian.org/2026/12/31/john-odonohue-blessings-beginnings/"
   date: 2026-12-31
-  source: Hacker News Best
-  category: programming
-- title: "Tell HN: Opus 5.5 is aggressively checking licenses"
-  url: "https://news.ycombinator.com/item?id=51139671"
+  source: The Marginalian
+  category: philosophy
+- title: "A Divination for Deeper Living: How to Bless Your Own Life for a New Year or a New Day"
+  url: "https://www.themarginalian.org/2026/12/31/hummingbird-divination/"
   date: 2026-12-31
-  source: Hacker News Best
-  category: programming
-- title: "Ask HN: Good alternatives to Claude?"
-  url: "https://news.ycombinator.com/item?id=51139409"
+  source: The Marginalian
+  category: philosophy
+- title: "Legendary Artist Sheila Hicks, at 92, on the Secret to Creative Vitality"
+  url: "https://www.themarginalian.org/2026/12/31/sheila-hicks/"
   date: 2026-12-31
-  source: Hacker News Best
-  category: programming
-- title: Opus 5.6 refuses to engage in jokes about Anthropic or Dario
-  url: "https://twitter.com/thdxr/status/2138493207973376212"
-  date: 2026-12-31
-  source: Hacker News Best
-  category: programming
+  source: The Marginalian
+  category: philosophy
 - title: "New Year’s Eve: Astronomer and Poet Rebecca Elson’s Spare, Stunning Meditation on the Mystery of Being"
   url: "https://www.themarginalian.org/2026/12/30/new-years-eve-rebecca-elson/"
   date: 2026-12-31
   source: The Marginalian
   category: philosophy
-- title: Quoting Helen Toner
-  url: "https://simonwillison.net/2026/Dec/30/helen-toner/"
-  date: 2026-12-30
-  source: Simon Willison
-  category: ai
-- title: Jarvis
-  url: "https://simonwillison.net/2026/Dec/30/jarvis/"
-  date: 2026-12-30
-  source: Simon Willison
-  category: ai
 - title: C.S. Lewis on How to Structure the Days of a Creative Life and Train the Receptive Imagination
   url: "https://www.themarginalian.org/2026/12/30/c-s-lewis-schedule/"
   date: 2026-12-30
-  source: The Marginalian
-  category: philosophy
-- title: "The Bird in the Heart, the Sea in the Soul, and How to Be More Alive: The Best of The Marginalian 2026"
-  url: "https://www.themarginalian.org/2026/12/28/best-of-2026/"
-  date: 2026-12-29
-  source: The Marginalian
-  category: philosophy
-- title: Ursula K. Le Guin on the Meaning of Life
-  url: "https://www.themarginalian.org/2026/12/28/le-guin-life/"
-  date: 2026-12-28
-  source: The Marginalian
-  category: philosophy
-- title: "Truth, Fact, and the Patterning of Reality: Virginia Woolf on How We Come to Know the World"
-  url: "https://www.themarginalian.org/2026/12/28/virginia-woolf-truth/"
-  date: 2026-12-28
   source: The Marginalian
   category: philosophy
 - title: Gatorville
